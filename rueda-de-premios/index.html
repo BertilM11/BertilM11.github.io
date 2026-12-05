@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="theme-color" content="#0E1320" id="themeColor" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Rueda de premios" />
+  <meta name="description" content="Rueda de premios: gira, sale un nombre y esa persona sale de la rueda hasta que todos tengan premio." />
+  <title>Rueda de premios</title>
+  <link rel="icon" type="image/png" href="icon-192.png" />
+  <link rel="apple-touch-icon" href="icon-180.png" />
+  <link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+    /* Plan: escenario oscuro teñido con el color del logo, la rueda como pieza central con aro de luces discretas,
+       panel sobrio a la derecha. Una sola familia (Archivo) en ancho expandido para los títulos. */
+    @font-face{font-family:"Archivo";font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(../assets/fonts/archivo-var.woff2) format("woff2")}
+    :root{
+      --bg:#0E1320; --bg2:#1A2236; --accent:#C9A04F; --accentInk:#141414; --hi:#E6CF9C; --hiA:rgba(230,207,156,.28);
+      --text:#F5F3EE; --muted:rgba(245,243,238,.62); --line:rgba(245,243,238,.12);
+      --font:"Archivo",-apple-system,system-ui,"Segoe UI",sans-serif;
+    }
+    [hidden]{display:none!important}
+    *{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%;background:var(--bg);color:var(--text);color-scheme:dark}
+    body{margin:0;min-height:100vh;min-height:100dvh;font-family:var(--font);font-size:16px;line-height:1.45;overflow-x:hidden;
+      background:radial-gradient(ellipse 70% 60% at 34% 52%,var(--bg2) 0%,var(--bg) 70%) fixed,var(--bg);transition:background .6s}
+    button,input,textarea{font:inherit;color:inherit}
+    button{cursor:pointer}
+    :focus-visible{outline:2px solid var(--hi);outline-offset:3px}
+
+    .eyebrow{display:block;font-size:12px;font-weight:600;font-stretch:125%;letter-spacing:.26em;text-transform:uppercase;color:var(--hi)}
+
+    /* Barra superior */
+    .top{display:flex;align-items:center;justify-content:space-between;gap:16px;
+      padding:calc(16px + env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) 8px max(24px,env(safe-area-inset-left))}
+    .brand{display:flex;align-items:center;gap:16px;min-width:0}
+    .titles{min-width:0}
+    .titles h1{margin:2px 0 0;font-size:clamp(22px,2.6vw,34px);font-weight:700;font-stretch:118%;letter-spacing:.01em;line-height:1.1;
+      overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .plate{display:grid;place-items:center;background:#fff;border-radius:14px;padding:8px;flex:none;box-shadow:0 6px 24px rgba(0,0,0,.28)}
+    .plate.dark{background:var(--bg2);box-shadow:inset 0 0 0 1px var(--line)}
+    .plate img{display:block;max-width:100%;max-height:100%;object-fit:contain}
+    .top .plate{height:60px;max-width:150px}
+    .top .plate img{max-height:44px}
+    .tools{display:flex;gap:8px;flex:none}
+    .icon{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);transition:background .2s,border-color .2s}
+    .icon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .icon:hover{background:rgba(255,255,255,.09);border-color:var(--hiA)}
+    .icon[aria-pressed="false"] .on,.icon[aria-pressed="true"] .off{display:none}
+
+    /* Escenario */
+    .stage{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,.65fr);gap:clamp(20px,3vw,48px);align-items:center;
+      max-width:1500px;margin:0 auto;padding:8px max(24px,env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left))}
+    .wheelArea{display:grid;place-items:center;min-width:0}
+    .wheelBox{position:relative;width:min(100%,calc(100vh - 130px));aspect-ratio:1;max-width:900px}
+    .wheelBox canvas{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 24px 50px rgba(0,0,0,.45))}
+    .pointer{position:absolute;left:50%;top:-1.5%;width:7.5%;min-width:30px;transform:translateX(-50%);transform-origin:50% 30%;filter:drop-shadow(0 4px 6px rgba(0,0,0,.45));z-index:2}
+    .pointer path{fill:var(--hi);stroke:var(--bg);stroke-width:2}
+    .pointer circle{fill:var(--bg)}
+    .pointer.flick{animation:flick .14s ease-out}
+    @keyframes flick{0%{transform:translateX(-50%) rotate(-16deg)}100%{transform:translateX(-50%) rotate(0)}}
+
+    .panel{display:flex;flex-direction:column;gap:22px;min-width:0}
+    .live{padding:20px 22px;border-radius:18px;background:rgba(255,255,255,.045);border:1px solid var(--line)}
+    .live output{display:block;margin-top:8px;font-size:clamp(22px,2.3vw,32px);font-weight:600;font-stretch:108%;line-height:1.2;min-height:1.2em;
+      overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .controls{display:grid;grid-template-columns:1.4fr 1fr;gap:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 22px;border-radius:14px;border:1px solid transparent;
+      font-weight:700;font-stretch:118%;letter-spacing:.08em;text-transform:uppercase;font-size:15px;transition:transform .12s,background .2s,opacity .2s,box-shadow .2s;position:relative}
+    .btn:active:not(:disabled){transform:scale(.97)}
+    .btn:disabled{opacity:.35;cursor:not-allowed}
+    .btn.primary{background:var(--accent);color:var(--accentInk);box-shadow:0 10px 30px -10px var(--accent)}
+    .btn.primary:hover:not(:disabled){box-shadow:0 14px 38px -10px var(--accent)}
+    .btn.outline{background:transparent;border-color:var(--hi);color:var(--hi)}
+    .btn.outline:hover:not(:disabled){background:var(--hiA)}
+    .controls .btn{min-height:64px;font-size:17px}
+    .hint{margin:-10px 0 0;font-size:13px;color:var(--muted);text-align:center}
+    .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .stats div{padding:14px 18px;border-radius:14px;border:1px solid var(--line)}
+    .stats b{display:block;font-size:30px;font-weight:700;font-stretch:110%;line-height:1.1;font-variant-numeric:tabular-nums}
+    .stats span{font-size:13px;color:var(--muted)}
+    .winners{min-height:0}
+    .wHead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+    .wHead h2{margin:0;font-size:13px;font-weight:600;font-stretch:125%;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+    .link{background:none;border:0;padding:6px 0;color:var(--hi);font-size:14px;font-weight:500;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--hiA)}
+    .link:hover{text-decoration-color:currentColor}
+    #winList{list-style:none;margin:0;padding:0;max-height:min(34vh,360px);overflow:auto}
+    #winList li{display:flex;gap:14px;align-items:baseline;padding:10px 2px;border-bottom:1px solid var(--line);font-size:16px}
+    #winList li span{flex:none;min-width:2.2em;color:var(--hi);font-variant-numeric:tabular-nums;font-size:13px;font-weight:600}
+    #winList li:first-child{animation:slideIn .5s ease-out}
+    @keyframes slideIn{from{opacity:0;transform:translateY(-6px)}}
+    .empty{margin:12px 0 0;color:var(--muted);font-size:14px}
+
+    /* Pantallas de ganador y final */
+    .overlay{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:24px;background:rgba(0,0,0,.55);
+      -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);animation:fade .3s ease-out}
+    @keyframes fade{from{opacity:0}}
+    .card{position:relative;width:min(760px,100%);display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;
+      padding:clamp(28px,5vw,56px) clamp(22px,5vw,60px);border-radius:28px;background:linear-gradient(180deg,var(--bg2),var(--bg));
+      border:1px solid var(--hiA);box-shadow:0 40px 120px -20px rgba(0,0,0,.7);animation:pop .5s cubic-bezier(.2,1.3,.4,1)}
+    @keyframes pop{from{opacity:0;transform:scale(.9) translateY(12px)}}
+    .card .plate{height:88px;max-width:220px;margin-bottom:6px}
+    .card .plate img{max-height:70px}
+    .card h2{margin:0;font-size:clamp(40px,8vw,96px);font-weight:700;font-stretch:112%;line-height:1.02;letter-spacing:-.01em;text-wrap:balance;overflow-wrap:anywhere}
+    .card .sub{margin:0 0 10px;color:var(--muted);font-size:16px}
+    .card .btn{min-width:min(320px,100%);min-height:60px;font-size:17px}
+    .rule{width:72px;height:2px;background:var(--hi);opacity:.7}
+
+    /* Ajustes */
+    .scrim{position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.45);animation:fade .2s}
+    .drawer{position:fixed;z-index:31;top:0;right:0;bottom:0;width:min(440px,100%);overflow:auto;background:var(--bg);border-left:1px solid var(--line);
+      padding:calc(18px + env(safe-area-inset-top)) 24px calc(32px + env(safe-area-inset-bottom));animation:slide .25s ease-out;box-shadow:-30px 0 80px rgba(0,0,0,.5)}
+    @keyframes slide{from{transform:translateX(30px);opacity:0}}
+    .dHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+    .dHead h2{margin:0;font-size:20px;font-weight:700;font-stretch:118%}
+    .drawer section{padding:20px 0;border-bottom:1px solid var(--line)}
+    .drawer h3{margin:0 0 10px;font-size:12px;font-weight:600;font-stretch:125%;letter-spacing:.22em;text-transform:uppercase;color:var(--hi)}
+    .note{margin:0 0 12px;font-size:14px;color:var(--muted)}
+    .field{display:block;font-size:14px;color:var(--muted)}
+    .drawer input[type=text],.drawer textarea{display:block;width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.05);font-size:16px}
+    .drawer textarea{min-height:220px;resize:vertical;line-height:1.5}
+    .drawer input:focus,.drawer textarea:focus{outline:none;border-color:var(--hi)}
+    .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+    .btn.small{min-height:44px;padding:10px 16px;font-size:13px;border-radius:12px}
+    .btn.ghost{background:rgba(255,255,255,.05);border-color:var(--line);color:var(--text)}
+    .btn.ghost:hover:not(:disabled){border-color:var(--hiA)}
+    .btn.danger{background:transparent;border-color:rgba(255,120,110,.55);color:#FF9A90}
+    .file{overflow:hidden}
+    .file input{position:absolute;inset:0;opacity:0;cursor:pointer;font-size:0}
+    .file:focus-within{outline:2px solid var(--hi);outline-offset:3px}
+    .logoRow{display:flex;gap:16px;align-items:center}
+    .logoRow .plate{width:120px;height:120px;border-radius:18px}
+    .logoRow .plate img{max-height:96px}
+    .logoRow .plate.none{background:rgba(255,255,255,.04);border:1px dashed var(--line);box-shadow:none;color:var(--muted);font-size:13px}
+    .col{display:flex;flex-direction:column;gap:10px;flex:1}
+    .colorLbl{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted)}
+    .colorLbl input{width:44px;height:36px;padding:0;border:1px solid var(--line);border-radius:10px;background:none}
+
+    .toast{position:fixed;z-index:40;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;
+      max-width:min(520px,calc(100% - 32px));padding:12px 18px;border-radius:12px;background:var(--text);color:#111;font-size:14px;font-weight:500;transition:opacity .25s,transform .25s}
+    .toast.show{opacity:1;transform:translate(-50%,0)}
+    #confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:25}
+
+    @media (max-width:900px){
+      .stage{grid-template-columns:1fr;gap:22px}
+      .wheelBox{width:min(100%,62vh)}
+      .panel{max-width:560px;width:100%;margin:0 auto}
+    }
+    @media (max-width:520px){
+      .top{padding-left:16px;padding-right:16px}
+      .stage{padding-left:16px;padding-right:16px}
+      .top .plate{height:48px;max-width:96px}
+      .top .plate img{max-height:34px}
+      .icon{width:40px;height:40px}
+    }
+    @media (hover:none) and (pointer:coarse){ .hint.kb{visibility:hidden;height:0;margin:-11px 0 0} }
+    @media (prefers-reduced-motion:reduce){
+      *,*::before,*::after{animation:none!important;transition:none!important}
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="plate" id="topPlate" hidden><img id="topLogo" alt="Logo" /></div>
+      <div class="titles">
+        <span class="eyebrow">Rueda de premios</span>
+        <h1 id="title">Rifa de premios</h1>
+      </div>
+    </div>
+    <div class="tools">
+      <button class="icon" id="btnSound" type="button" aria-label="Sonido" aria-pressed="true" title="Sonido">
+        <svg class="on" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+        <svg class="off" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 9l5 6M22 9l-5 6"/></svg>
+      </button>
+      <button class="icon" id="btnFull" type="button" aria-label="Pantalla completa" title="Pantalla completa">
+        <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+      </button>
+      <button class="icon" id="btnSettings" type="button" aria-label="Ajustes" title="Ajustes">
+        <svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="stage">
+    <div class="wheelArea">
+      <div class="wheelBox" id="wheelBox">
+        <canvas id="wheel" aria-hidden="true"></canvas>
+        <svg class="pointer" id="pointer" viewBox="0 0 40 56" aria-hidden="true"><path d="M20 55L6.5 24A15 15 0 1 1 33.5 24Z"/><circle cx="20" cy="18" r="5"/></svg>
+      </div>
+    </div>
+
+    <aside class="panel">
+      <div class="live">
+        <span class="eyebrow">En la flecha</span>
+        <output id="liveName">—</output>
+      </div>
+      <div class="controls">
+        <button class="btn primary" id="btnSpin" type="button">Girar</button>
+        <button class="btn outline" id="btnStop" type="button" disabled>Parar</button>
+      </div>
+      <p class="hint" id="hint">Tecla espacio: girar y parar</p>
+      <div class="stats">
+        <div><b id="nLeft">0</b><span>en la rueda</span></div>
+        <div><b id="nWon">0</b><span>con premio</span></div>
+      </div>
+      <section class="winners" aria-labelledby="winTitle">
+        <div class="wHead"><h2 id="winTitle">Ganadores</h2><button class="link" id="btnExport" type="button">Descargar lista</button></div>
+        <ol id="winList"></ol>
+        <p class="empty" id="winEmpty">Todavía nadie. ¡A girar!</p>
+      </section>
+    </aside>
+  </main>
+
+  <div class="overlay" id="winOverlay" hidden role="dialog" aria-modal="true" aria-labelledby="winName">
+    <div class="card">
+      <div class="plate" id="winPlate" hidden><img id="winLogo" alt="" /></div>
+      <span class="eyebrow">Le tocó a</span>
+      <h2 id="winName"></h2>
+      <div class="rule"></div>
+      <p class="sub" id="winSub"></p>
+      <button class="btn primary" id="btnContinue" type="button">Listo y continuar</button>
+      <button class="link" id="btnKeep" type="button">No está presente · dejarlo en la rueda</button>
+    </div>
+  </div>
+
+  <div class="overlay" id="endOverlay" hidden role="dialog" aria-modal="true" aria-labelledby="endTitle">
+    <div class="card">
+      <div class="plate" id="endPlate" hidden><img id="endLogo" alt="" /></div>
+      <span class="eyebrow">Rueda terminada</span>
+      <h2 id="endTitle">¡Todos tienen premio!</h2>
+      <div class="rule"></div>
+      <p class="sub" id="endSub"></p>
+      <button class="btn primary" id="btnEndExport" type="button">Descargar lista de ganadores</button>
+      <button class="link" id="btnEndClose" type="button">Cerrar</button>
+    </div>
+  </div>
+
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="setTitle">
+    <div class="dHead"><h2 id="setTitle">Ajustes</h2>
+      <button class="icon" id="btnClose" type="button" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+
+    <section>
+      <h3>Evento</h3>
+      <label class="field">Título que se ve arriba<input type="text" id="inTitle" maxlength="60" autocomplete="off" /></label>
+    </section>
+
+    <section>
+      <h3>Nombres</h3>
+      <p class="note">Uno por línea. Puedes copiar la columna de nombres desde Excel y pegarla aquí.</p>
+      <textarea id="inNames" spellcheck="false" aria-label="Lista de nombres"></textarea>
+      <p class="note" id="namesCount" style="margin:8px 0 0"></p>
+      <div class="row">
+        <button class="btn small primary" id="btnSaveNames" type="button">Usar esta lista</button>
+        <label class="btn small ghost file">Importar .txt o .csv<input type="file" id="inFile" accept=".txt,.csv,text/plain,text/csv" /></label>
+      </div>
+    </section>
+
+    <section>
+      <h3>Logo y colores</h3>
+      <p class="note">Sube el logo de la empresa, la iglesia o el evento y la página toma sus colores. Se guarda solo en este dispositivo.</p>
+      <div class="logoRow">
+        <div class="plate none" id="setPlate"><img id="setLogo" alt="Logo actual" hidden /><span id="noLogo">Sin logo</span></div>
+        <div class="col">
+          <label class="btn small primary file">Subir logo<input type="file" id="inLogo" accept="image/png,image/jpeg,image/webp,image/gif,image/svg+xml" /></label>
+          <button class="btn small ghost" id="btnRemoveLogo" type="button" disabled>Quitar logo</button>
+        </div>
+      </div>
+      <div class="row">
+        <label class="colorLbl">Color principal <input type="color" id="inColor" /></label>
+        <button class="link" id="btnAutoColor" type="button">Usar colores del logo</button>
+      </div>
+    </section>
+
+    <section>
+      <h3>Ronda</h3>
+      <p class="note">Regresa a todos a la rueda y borra la lista de ganadores.</p>
+      <button class="btn small danger" id="btnReset" type="button">Reiniciar ronda</button>
+    </section>
+  </aside>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
