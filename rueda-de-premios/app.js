@@ -466,7 +466,7 @@
     $('btnStop').disabled = !spinning || !canStop;
     $('hint').textContent = n < 1
       ? (state.all.length ? 'Ya salieron todos. Reinicia la ronda en Ajustes.' : 'Agrega los nombres en Ajustes.')
-      : 'Tecla espacio: girar y parar';
+      : 'Tecla espacio: girar y parar · F: pantalla completa';
     $('hint').classList.toggle('kb', n >= 1);
     var list = $('winList');
     if (list.childElementCount !== state.winners.length) {
@@ -645,12 +645,23 @@
   });
 
   var fsOK = document.fullscreenEnabled || document.webkitFullscreenEnabled;
-  if (!fsOK) $('btnFull').hidden = true;
-  $('btnFull').addEventListener('click', function () {
+  function isFull() { return !!(document.fullscreenElement || document.webkitFullscreenElement); }
+  function toggleFull() {
     var d = document, el = d.documentElement;
-    if (d.fullscreenElement || d.webkitFullscreenElement) (d.exitFullscreen || d.webkitExitFullscreen).call(d);
-    else { var req = el.requestFullscreen || el.webkitRequestFullscreen; if (req) { var r = req.call(el); if (r && r.catch) r.catch(function () {}); } }
-  });
+    if (isFull()) (d.exitFullscreen || d.webkitExitFullscreen).call(d);
+    else { var req = el.requestFullscreen || el.webkitRequestFullscreen; if (req) { var r = req.call(el); if (r && r.catch) r.catch(function () { toast('Este navegador no dejó poner pantalla completa.'); }); } }
+  }
+  function onFullChange() {
+    var on = isFull();
+    document.body.classList.toggle('isFull', on);
+    $('fullLabel').textContent = on ? 'Salir de pantalla completa' : 'Pantalla completa';
+    $('btnFull').setAttribute('aria-label', on ? 'Salir de pantalla completa' : 'Pantalla completa');
+  }
+  if (!fsOK) { $('btnFull').hidden = true; $('btnFull2').hidden = true; }
+  $('btnFull').addEventListener('click', toggleFull);
+  $('btnFull2').addEventListener('click', function () { toggleFull(); this.blur(); });
+  document.addEventListener('fullscreenchange', onFullChange);
+  document.addEventListener('webkitfullscreenchange', onFullChange);
 
   var titleT = 0;
   $('inTitle').addEventListener('input', function () {
@@ -704,6 +715,7 @@
     if (e.key === 'Escape') { if (!$('drawer').hidden) closeDrawer(); return; }
     if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
     if (overlayOpen()) return;
+    if ((e.key === 'f' || e.key === 'F') && fsOK && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); toggleFull(); return; }
     if (e.code === 'Space' || e.key === ' ') {
       // Girar y Parar ya responden solos al espacio; en otros botones (Ajustes, sonido…) el espacio también gira.
       if (e.target === $('btnSpin') || e.target === $('btnStop')) return;

@@ -80,6 +80,10 @@
     .btn.outline:hover:not(:disabled){background:var(--hiA)}
     .controls .btn{min-height:64px;font-size:17px}
     .hint{margin:-10px 0 0;font-size:13px;color:var(--muted);text-align:center}
+    .btn.full{width:100%;min-height:52px;font-size:14px}
+    .btn.full svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .btn.full .exit,.isFull .btn.full .enter{display:none}
+    .isFull .btn.full .exit{display:block}
     .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
     .stats div{padding:14px 18px;border-radius:14px;border:1px solid var(--line)}
     .stats b{display:block;font-size:30px;font-weight:700;font-stretch:110%;line-height:1.1;font-variant-numeric:tabular-nums}
@@ -205,6 +209,11 @@
         <button class="btn outline" id="btnStop" type="button" disabled>Parar</button>
       </div>
       <p class="hint" id="hint">Tecla espacio: girar y parar</p>
+      <button class="btn ghost full" id="btnFull2" type="button">
+        <svg class="enter" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+        <svg class="exit" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>
+        <span id="fullLabel">Pantalla completa</span>
+      </button>
       <div class="stats">
         <div><b id="nLeft">0</b><span>en la rueda</span></div>
         <div><b id="nWon">0</b><span>con premio</span></div>
