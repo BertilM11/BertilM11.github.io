@@ -56,7 +56,9 @@ describe('motor con arte premium', () => {
 
   it('tiñe el pelo con el color elegido y respeta el orden de profundidad', () => {
     const { container } = render(<Doll character={c} look={{ ...c.defaultLook, hair: { style: 'waves-long', color: 'pink' } }} registry={reg} />);
-    expect(container.querySelector('feFlood')?.getAttribute('flood-color')).toBe('#f08cc0');
+    // mapa de degradado: el color base del rosa (#f08cc0) está en la tabla de cada canal
+    expect(container.querySelector('feFuncR')?.getAttribute('table-values') ?? container.querySelector('feFuncR')?.getAttribute('tableValues')).toContain((0xf0 / 255).toFixed(3));
+    expect(container.querySelector('feFuncB')?.getAttribute('tableValues') ?? container.querySelector('feFuncB')?.getAttribute('table-values')).toContain((0xc0 / 255).toFixed(3));
     const order = [...container.querySelectorAll('[data-layer]')].map((e) => e.getAttribute('data-layer'));
     expect(order.indexOf('hairBack')).toBeLessThan(order.indexOf('body'));
     expect(order.indexOf('body')).toBeLessThan(order.indexOf('top'));
@@ -68,7 +70,9 @@ describe('motor con arte premium', () => {
     const { container } = render(<Doll character={c} look={look} registry={reg} view="face" onZonePointer={() => {}} />);
     const masked = container.querySelector('[data-layer="makeup"] rect[mask]');
     expect(masked?.getAttribute('fill')).toBe('#c41c3b');
-    expect(Number(masked?.getAttribute('opacity'))).toBeCloseTo(0.95);
+    expect(Number(masked?.getAttribute('opacity'))).toBeCloseTo(0.9);
+    // segunda pasada de cobertura del labial
+    expect(container.querySelectorAll('[data-layer="makeup"] rect[mask]').length).toBe(2);
     expect(container.querySelector('[data-zone="lips"] ellipse')).not.toBeNull();
     // sin rostro vectorial cuando hay cabeza premium
     expect(container.querySelector('[data-zone="eyes"] circle')).toBeNull();
@@ -87,5 +91,15 @@ describe('inventario de recursos', () => {
     expect(empty.required).toBe(inv.filter((e) => e.required).length);
     const one = inventoryStatus(createRegistry({ [P('scenes/wardrobe')]: 'w.webp' }));
     expect(one.present).toBe(1);
+  });
+});
+
+describe('toques sobre arte premium', () => {
+  it('las capas PNG/WebP no capturan toques (las zonas de maquillaje sí)', () => {
+    const c = CHARACTERS[0];
+    const reg = createRegistry({ [`/x/assets-premium/${K.head(c.id)}.webp`]: 'h.webp', [`/x/assets-premium/${K.hairFront('waves-long')}.webp`]: 'hf.webp' });
+    const { container } = render(<Doll character={c} look={c.defaultLook} registry={reg} view="face" onZonePointer={() => {}} />);
+    for (const img of container.querySelectorAll('image[data-premium]')) expect((img as SVGElement).style.pointerEvents).toBe('none');
+    expect(container.querySelector('[data-zone="lips"] ellipse')).not.toBeNull();
   });
 });

@@ -8,7 +8,7 @@ import { Basics, BodyBase, HeadBase, Hands } from './Body';
 import { ItemLayer } from './clothes';
 import { Face } from './Face';
 import { HairBack, HairFront } from './hair';
-import { GlobalDefs } from './paint';
+import { GlobalDefs, shade } from './paint';
 import { MaskedPaint, RasterImage, TintedRaster, ZoneHits, type MakeupBlend } from './RasterLayer';
 
 export { DEPTH, LAYER_ORDER } from './depth';
@@ -22,12 +22,13 @@ const VIEWBOX: Record<DollView, string> = {
 };
 
 /** Modo de fusión e intensidad de cada cosmético sobre su máscara. */
-const MAKEUP_PAINT: Record<Exclude<MakeupType, 'nails'>, { blend: MakeupBlend; base: number; gain: number; white?: boolean }> = {
+const MAKEUP_PAINT: Record<Exclude<MakeupType, 'nails'>, { blend: MakeupBlend; base: number; gain: number; white?: boolean; extra?: { blend: MakeupBlend; base: number; gain: number } }> = {
   eyeshadow: { blend: 'multiply', base: 0.15, gain: 0.8 },
   blush: { blend: 'multiply', base: 0.12, gain: 0.6 },
   highlighter: { blend: 'screen', base: 0.2, gain: 0.75 },
   brows: { blend: 'multiply', base: 0.45, gain: 0.55 },
-  lipstick: { blend: 'normal', base: 0.25, gain: 0.7 },
+  // multiplicar conserva el volumen y los brillos del labio; la pasada normal da cobertura
+  lipstick: { blend: 'multiply', base: 0.2, gain: 0.7, extra: { blend: 'normal', base: 0.08, gain: 0.4 } },
   gloss: { blend: 'screen', base: 0.3, gain: 0.7, white: true },
   eyeliner: { blend: 'normal', base: 0.4, gain: 0.6 },
   lashes: { blend: 'normal', base: 0.6, gain: 0.4 },
@@ -84,14 +85,15 @@ export function Doll({ character, look, view = 'full', className, title, animate
   const hairBackAsset = registry.get(K.hairBack(hairStyle.id), cid);
   const hairFrontAsset = registry.get(K.hairFront(hairStyle.id), cid);
   const hairShine = registry.get(K.hairShine(hairStyle.id), cid);
+  const hairRamp = [shade(hairColor.shade, -0.55), hairColor.shade, hairColor.base, hairColor.shine];
   const hairBack = hairBackAsset ? (
-    <TintedRaster uid={uid} asset={hairBackAsset} color={hairColor.base} layer="hairBack" />
+    <TintedRaster uid={uid} asset={hairBackAsset} color={hairColor.base} ramp={hairRamp} layer="hairBack" />
   ) : (
     <HairBack uid={uid} shape={hairStyle.shape} color={hairColor} />
   );
   const hairFront = hairFrontAsset ? (
     <g>
-      <TintedRaster uid={uid} asset={hairFrontAsset} color={hairColor.base} layer="hairFront" />
+      <TintedRaster uid={uid} asset={hairFrontAsset} color={hairColor.base} ramp={hairRamp} layer="hairFront" />
       {hairShine && <RasterImage asset={hairShine} style={{ mixBlendMode: 'screen' }} />}
     </g>
   ) : (
@@ -126,7 +128,12 @@ export function Doll({ character, look, view = 'full', className, title, animate
           const mask = registry.get(K.mask(cid, makeupMaskName(type, m.variant)));
           if (!mask) return null;
           const cfg = MAKEUP_PAINT[type];
-          return <MaskedPaint key={type} uid={uid} mask={mask} color={cfg.white ? '#ffffff' : m.color} opacity={cfg.base + m.intensity * cfg.gain} blend={cfg.blend} />;
+          return (
+            <g key={type}>
+              <MaskedPaint uid={uid} mask={mask} color={cfg.white ? '#ffffff' : m.color} opacity={cfg.base + m.intensity * cfg.gain} blend={cfg.blend} />
+              {cfg.extra && <MaskedPaint uid={`${uid}x`} mask={mask} color={m.color} opacity={cfg.extra.base + m.intensity * cfg.extra.gain} blend={cfg.extra.blend} />}
+            </g>
+          );
         })}
       </g>
       {onZonePointer && <ZoneHits zones={headAsset.meta.zones} />}
@@ -161,7 +168,8 @@ export function Doll({ character, look, view = 'full', className, title, animate
         {hairBack}
         {backs}
         {bodyAsset ? <RasterImage asset={bodyAsset} layer="body" /> : <BodyBase uid={uid} face={face} />}
-        {underwear ? <RasterImage asset={underwear} layer="basics" /> : <Basics uid={uid} />}
+        {/* un cuerpo premium trae su ropa interior integrada: sin capa vectorial encima */}
+        {underwear ? <RasterImage asset={underwear} layer="basics" /> : bodyAsset ? null : <Basics uid={uid} />}
         {shoesUnder && itemLayer(itemOf(look, 'shoes'), 'shoes')}
         {itemLayer(bottom, 'bottom')}
         {!shoesUnder && itemLayer(itemOf(look, 'shoes'), 'shoes')}
