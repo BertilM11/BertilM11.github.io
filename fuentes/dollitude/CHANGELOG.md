@@ -4,10 +4,11 @@
 
 - `hair/ponytail-high` (coleta alta voluminosa): capas trasera y delantera premium, compartidas por las cuatro muñecas. Es el peinado inicial de Lia. Aprobado.
 - `hair/straight-long` (lacio largo raya al medio): capas trasera y delantera premium, compartidas por las cuatro muñecas. Es el peinado inicial de Vera. Aprobado.
-- `hair/curls-long` (rizos largos con trencitas): capas trasera y delantera premium, compartidas por las cuatro muñecas. Es el peinado inicial de Sofi. Dirección artística aprobada; capa delantera refinada para dejar ver mangas, prendas y bolsos.
-- `hair/bob` (bob pulido): capas trasera y delantera premium, compartidas por las cuatro muñecas.
+- `hair/curls-long` (rizos largos con trencitas): capas trasera y delantera premium, compartidas por las cuatro muñecas. Es el peinado inicial de Sofi. Capa delantera refinada para dejar ver mangas, prendas y bolsos. Aprobado.
+- `hair/bob` (bob pulido): capas trasera y delantera premium, compartidas por las cuatro muñecas. Aprobado.
+- `hair/bangs-long` (flequillo recto largo): capas trasera y delantera premium, compartidas por las cuatro muñecas.
 - Sin cambios en el motor, los personajes aprobados, los tonos de piel ni las máscaras.
-- Registro de peinados y verificación en `docs/PEINADOS_PREMIUM.md`; capturas en `docs/capturas/peinados-ponytail-high/` `docs/capturas/peinados-straight-long/` `docs/capturas/peinados-curls-long/` y `docs/capturas/peinados-bob/`.
+- Registro de peinados y verificación en `docs/PEINADOS_PREMIUM.md`; capturas de cada peinado en `docs/capturas/peinados-<nombre>/`.
 
 ## 0.3.0 — Arte premium de Lia, Vera y Sofi (rama `premium-art-characters`)
 

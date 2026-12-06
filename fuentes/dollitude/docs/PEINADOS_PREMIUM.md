@@ -11,8 +11,9 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 | `waves-long` (ondas largas de lado) | `back.webp`, `front.webp` | `0e61d0e97cdeb50a`, `4c53d784797f6d50` | Aprobado (PR #8) |
 | `ponytail-high` (coleta alta voluminosa) | `back.webp`, `front.webp` | `9e34fc007a660e69`, `ea6fb0080a97576f` | Aprobado (6 dic 2026) |
 | `straight-long` (lacio largo raya al medio) | `back.webp`, `front.webp` | `416282eee510a233`, `e8acc6bc7837bfd7` | Aprobado (6 dic 2026) |
-| `curls-long` (rizos largos con trencitas) | `back.webp`, `front.webp` (refinada) | `32a4af891c44cb60`, `c880bf60ec7c0347` | Dirección artística aprobada; capa delantera refinada pendiente de aprobación visual |
-| `bob` (bob pulido) | `back.webp`, `front.webp` | `3637bc41a0b8b8f2`, `0d173c03bf2fb7be` | Pendiente de aprobación visual |
+| `curls-long` (rizos largos con trencitas) | `back.webp`, `front.webp` (refinada) | `32a4af891c44cb60`, `c880bf60ec7c0347` | Aprobado con la capa delantera refinada (6 dic 2026) |
+| `bob` (bob pulido) | `back.webp`, `front.webp` | `3637bc41a0b8b8f2`, `0d173c03bf2fb7be` | Aprobado (6 dic 2026) |
+| `bangs-long` (flequillo recto largo) | `back.webp`, `front.webp` | `43a27ffcd02f9add`, `22a2767e024f7343` | Pendiente de aprobación visual |
 
 ## ponytail-high
 
@@ -73,9 +74,12 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 - Solo cambia `front.webp`: SHA-256 anterior `c88da5b04b511f7f…`, nuevo `c880bf60ec7c0347…`; ambos coinciden con `validacion.json`. `back.webp` no cambió.
 - La capa delantera es idéntica por encima de y = 1170 (coronilla, raya, sienes y rostro). Desde ahí se estrecha hacia los lados; su cobertura a la altura del torso baja alrededor de la mitad.
 - Verificado: las mangas de las chaquetas, los brazos, los brazaletes y los bolsos ahora se ven completos con las cuatro muñecas y los ocho tintes. El paso a la zona ajustada no deja cortes ni bandas a la altura de los hombros. Los ojos y las cejas no cambian. Maquillaje: 40 de 40 productos por muñeca en celular y escritorio.
-- Observación: las trencitas siguen siendo continuas desde la sien, pero por debajo de los hombros quedan más finas y menos marcadas que en la versión anterior (captura `03_trencitas_antes_despues`).
+- Las trencitas siguen siendo continuas desde la sien; por debajo de los hombros quedan más finas y menos marcadas que en la versión anterior (captura `03_trencitas_antes_despues`).
+- **Decisión (6 dic 2026):** aprobado así. Se conservan las trencitas actuales y se prioriza la visibilidad de la ropa y los accesorios.
 
 ## bob
+
+**Estado:** aprobado el 6 de diciembre de 2026.
 
 **Origen:** paquete `DOLLITUDE_PEINADOS_BOB_Y_RIZOS.zip`. Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el canal alfa y la escala de grises coinciden con su `validacion.json`. Recuadros útiles: trasera x 160–1440, y 245–1650; delantera x 150–1450, y 245–1580. Los peinados anteriores no cambiaron (verificado con SHA-256).
 
@@ -85,4 +89,18 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 - Ocho tintes: mantienen el brillo y las luces del acabado pulido.
 - Accesorios: lentes en la cabeza, diadema, pasadores, pinza estrella y lentes de corazón quedan por encima del cabello. Ropa y bolsos se ven completos.
 - Aretes: los aros se ven parcialmente; las estrellas y las gotas quedan ocultas (orden de capas conservado, según lo acordado).
+- Zonas táctiles: 40 de 40 productos por muñeca en celular y escritorio, sin errores en la consola. Sin desplazamiento vertical.
+
+## bangs-long
+
+**Origen:** paquete `DOLLITUDE_PEINADO_FLEQUILLO.zip`. Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el canal alfa y la escala de grises coinciden con su `validacion.json`. Recuadros útiles: trasera x 119–1481, y 253–2670; delantera x 121–1481, y 251–2521. Los cinco peinados aprobados no cambiaron (verificado con SHA-256).
+
+**Verificado:**
+- Coronilla: la raya central es limpia y el flequillo nace de ella sin bordes ni zonas con doble opacidad.
+- Ojos y cejas: el flequillo termina justo encima de las cejas; las puntas laterales rozan apenas el extremo de la ceja. Los ojos se ven completos en las cuatro muñecas, también con sombra, delineado y pestañas aplicados.
+- Sienes: la oreja queda por delante de la cortina lateral, sin huecos que dejen ver el fondo.
+- Mechones: continuos desde el flequillo hasta las puntas, sin cortes ni bandas.
+- Prendas y bolsos: el torso, las mangas, los brazos y los bolsos quedan visibles con seis conjuntos distintos.
+- Ocho tintes: castaño, rubio, negro, espresso, rosa, lila, platinado y cereza mantienen luces y sombras.
+- Accesorios: lentes en la cabeza, diadema, pasadores y lentes de corazón quedan por encima del cabello. Con este peinado se ven los cuatro tipos de aretes (aros dorados, aros plateados, estrellas y gotas).
 - Zonas táctiles: 40 de 40 productos por muñeca en celular y escritorio, sin errores en la consola. Sin desplazamiento vertical.
