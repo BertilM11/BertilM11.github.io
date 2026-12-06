@@ -1,6 +1,6 @@
 # Peinados premium
 
-Rama de trabajo: `premium-art-hair` (PR #11), creada desde `main` después de fusionar el PR #10. Se mantiene abierta hasta incorporar los peinados restantes; cada peinado se añade como commit propio.
+Rama de trabajo: `premium-art-hair` (PR #11), creada desde `main` después de fusionar el PR #10. Se mantiene abierta hasta completar los diez peinados del catálogo inicial (completo desde el 6 de diciembre de 2026); cada peinado se añade como commit propio.
 
 **Aretes:** se conserva el orden de capas actual (aretes debajo del cabello delantero). No es necesario que todos los aretes se vean con todos los peinados.
 
@@ -15,7 +15,9 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 | `bob` (bob pulido) | `back.webp`, `front.webp` | `3637bc41a0b8b8f2`, `0d173c03bf2fb7be` | Aprobado (6 dic 2026) |
 | `bangs-long` (flequillo recto largo) | `back.webp`, `front.webp` | `43a27ffcd02f9add`, `22a2767e024f7343` | Aprobado (6 dic 2026) |
 | `space-buns` (space buns), refinamiento 1 | `back.webp`, `front.webp` | `fcf3520c90d9f447`, `4661b2c6352cf379` | Aprobado (6 dic 2026) |
-| `braids-twin` (trenzas dobles) | `back.webp`, `front.webp` | `b1b3225ca92071a8`, `25bf42da4cb358dc` | Pendiente de aprobación visual |
+| `braids-twin` (trenzas dobles) | `back.webp`, `front.webp` | `b1b3225ca92071a8`, `25bf42da4cb358dc` | Aprobado (6 dic 2026) |
+| `half-up` (semirecogido ondulado) | `back.webp`, `front.webp` | `f32b61685a4c1377`, `023777af8fba9e22` | Pendiente de aprobación visual |
+| `sleek-bun` (moño alto sleek) | `front.webp` (sin capa trasera, según el inventario) | `c19750810f6ba87c` | Pendiente de aprobación visual |
 
 ## ponytail-high
 
@@ -145,6 +147,8 @@ Corrección sugerida: difuminar el borde inferior de la capa delantera y redonde
 
 ## braids-twin
 
+**Estado:** aprobado el 6 de diciembre de 2026.
+
 **Origen:** paquete `DOLLITUDE_PEINADO_TRENZAS.zip`. Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el canal alfa y la escala de grises coinciden con su `validacion.json`. Recuadros útiles: trasera x 230–1370, y 260–1260 (casquete corto); delantera x 210–1390, y 260–2130 (trenzas y mechones). Los siete peinados aprobados no cambiaron (verificado con SHA-256).
 
 **Verificado:**
@@ -158,3 +162,48 @@ Corrección sugerida: difuminar el borde inferior de la capa delantera y redonde
 - Aretes: los aros se ven en parte; las estrellas y las gotas quedan ocultas bajo el cabello lateral (orden de capas conservado, según lo acordado).
 - Encuadre móvil: el punto más alto (y ≈ 65) es de un peinado normal, así que el ajuste dinámico no reduce la muñeca. Sin desplazamiento vertical.
 - Zonas táctiles: 40 de 40 productos por muñeca en celular y escritorio, sin errores en la consola.
+
+## half-up y sleek-bun (paquete `DOLLITUDE_PEINADOS_FINALES.zip`)
+
+Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el canal alfa y la escala de grises de las tres capas coinciden con su `validacion.json`. Los ocho peinados aprobados no cambiaron (verificado con SHA-256).
+
+| Capa | SHA-256 | Recuadro útil |
+|---|---|---|
+| `half-up/back.webp` | `f32b61685a4c1377ef957a9206eabdbc7ccbbebad1ee298ce28d8030aeb3d409` | x 138–1458, y 267–2650 |
+| `half-up/front.webp` | `023777af8fba9e223c749fabb2f47369e030ff995899f1405bea6c7a48a6b177` | x 160–1438, y 263–1530 |
+| `sleek-bun/front.webp` | `c19750810f6ba87c205c42776131abb8d09263962650b3b477ac23aa71fbacaf` | x 201–1398, y 44–1096 |
+
+El moño alto no tiene capa trasera: el inventario no la pide y el peinado vectorial equivalente tampoco dibuja parte trasera, así que no aparece ninguna pieza provisional.
+
+### half-up (semirecogido ondulado)
+
+**Verificado:**
+- Coronilla y raya central limpias; las sienes y las orejas quedan cubiertas por las ondas, sin huecos.
+- Continuidad entre capas: los mechones cortos de la capa delantera se funden con las ondas de la trasera sin cortes ni bandas. El salto máximo entre filas es de 3,0 niveles en la trasera y 6,4 en la delantera, por debajo de los peinados aprobados.
+- El extremo inferior de la trasera termina con un fundido corto (y ≈ 2600–2650) sin corte recto.
+- Ojos, cejas, prendas, bolsos y accesorios de cabeza visibles en las cuatro muñecas. Ocho tintes correctos.
+- Aretes: los aros se ven; las estrellas y las gotas quedan bajo las ondas (orden de capas conservado, según lo acordado).
+
+**Observación (no bloquea):** la capa trasera tiene cuatro aberturas cerradas entre ondas, transparentes y de borde suave, que dejan ver el fondo como el hueco de un rizo (captura `05_semirecogido_aberturas_entre_ondas`):
+- x 275–296, y 1253–1341 (760 px)
+- x 1368–1406, y 2192–2320 (3392 px)
+- x 184–210, y 2227–2312 (1428 px)
+- x 1258–1270, y 2422–2445 (230 px)
+Si se prefiere una melena compacta, basta con rellenarlas en `back.webp`.
+
+### sleek-bun (moño alto sleek)
+
+**Verificado:**
+- Moño y coronilla: simétricos (reflejo del alfa 97,4 %) y continuos, con la raya central limpia.
+- Orejas: quedan por delante; los extremos laterales terminan en punta detrás de ellas, sin piel fuera de lugar ni huecos.
+- Aretes: los cuatro tipos (aros dorados, aros plateados, estrellas y gotas) se ven completos en las cuatro muñecas.
+- Ojos, cejas, prendas, bolsos y accesorios de cabeza visibles. Ocho tintes correctos. Sin bandas (salto máximo 4,9) ni huecos.
+- Encuadre dinámico móvil: el moño sube hasta y ≈ 11 del lienzo y activa el ajuste (ver `INTERFAZ_ENCUADRE_MOVIL.md`), por lo que queda debajo de la barra de prendas.
+
+## Revisión general de los diez peinados (6 dic 2026)
+
+- Diez peinados premium, 19 capas: todas de 1600 × 4000, RGBA y en escala de grises; las huellas coinciden con este registro.
+- Comparativa de los diez peinados en las cuatro muñecas: `docs/capturas/peinados-finales/00_comparativa_diez_peinados_4_munecas`.
+- Encuadre móvil: solo la coleta alta, los space buns y el moño alto activan el ajuste; los otros siete mantienen el tamaño normal.
+- Aretes: los cuatro tipos se ven completos con flequillo, space buns y moño alto; con los demás, los aros se ven completos o en parte y las estrellas y gotas pueden quedar bajo el cabello (orden de capas conservado, según lo acordado).
+- Zonas táctiles: 40 de 40 productos por muñeca en celular y escritorio con cada peinado verificado.

@@ -40,8 +40,10 @@ Reglas:
 | 390 × 844 | Ondas, lacio, rizos, bob, flequillo | 1 (sin cambio) | — | — |
 | 390 × 844 | Coleta alta | 0,89 | 111 px | 108 px |
 | 390 × 844 | Space buns | 0,92 | 112 px | 108 px |
+| 390 × 844 | Moño alto sleek | 0,90 | 112 px | 108 px |
+| 390 × 844 | Semirecogido, trenzas dobles | 1 (sin cambio) | — | — |
 | 430 × 932 | Coleta alta / Space buns | 0,91 / 0,93 | por debajo de la barra | 108 px |
-| 360 × 640 | Coleta alta / Space buns | 0,85 (mínimo) | por debajo de la primera fila | — |
+| 360 × 640 | Coleta alta / Space buns / Moño alto sleek | 0,85 (mínimo) | por debajo de la primera fila | — |
 | 1440 × 900 | Todos | 1 (sin cambio) | — | — |
 
 En todos los casos: sin desplazamiento vertical, con los pies en la misma posición y con los controles visibles.
