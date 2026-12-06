@@ -1,5 +1,20 @@
 # Cambios
 
+## 0.2.1 — Piloto de arte premium: Nina (rama `premium-art-nina`)
+
+- Integrados 9 recursos premium de Nina: cuerpo, cabeza, manos, peinado «ondas largas» (trasero y delantero) y máscaras de labial, gloss, sombras y rubor.
+- Motor: las capas PNG/WebP ya no capturan toques (antes el pelo premium tapaba las zonas táctiles del maquillaje).
+- Motor: teñido del pelo por mapa de degradado (sombra → base → brillo) en lugar de multiplicar; los rubios, platinados y pasteles ya no salen apagados.
+- Motor: el labial premium se aplica en dos pasadas (multiplicar + cobertura) para conservar el volumen y el brillo del labio.
+- Motor: con cuerpo premium no se dibuja la ropa interior provisional encima (el cuerpo ya la trae integrada).
+- Correcciones del piloto: `body.webp` sin rectángulos de estiramiento, `hair/waves-long/front.webp` con abertura curva, 8 máscaras faciales nuevas (delineados, pestañas, cejas, iluminador) y `nails-mask.webp`.
+- Motor: cejas en modo normal para que también se vean los tonos claros (rubio).
+- Motor: primer plano de la mano (vista `hands`) para aplicar esmalte sobre manos premium, con zona táctil propia; la mano vectorial queda solo para muñecas sin manos premium.
+- Capturas, primeros planos y defectos señalados en `docs/capturas/nina-correcciones/`.
+- Ajuste final de Nina: `body.webp` con sostén sin tirantes, `hands.webp` sin cortes en los dedos, `nails-mask.webp` para las diez uñas y `hair/waves-long/front.webp` sin líneas horizontales. Verificación en `docs/capturas/nina-ajuste-final/`.
+- `hair/waves-long/front.webp`: corregido el zigzag junto a la raya derecha (mismo alfa y contorno). Verificación en `docs/capturas/nina-pelo-final/`.
+- Pendiente para la versión premium de las prendas: el centro del sostén asoma levemente en los escotes en V de Mini Disco Glitter y Top Chrome Liquid.
+
 ## 0.2.0 — V2: rediseño visual (rama `visual-overhaul-v2`)
 
 ### Motor gráfico

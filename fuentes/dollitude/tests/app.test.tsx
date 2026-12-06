@@ -63,7 +63,7 @@ describe('flujo del juego', () => {
     const slider = screen.getByRole('slider');
     expect(slider).toBeDisabled();
     await user.click(screen.getByRole('button', { name: /Labial Cereza/ }));
-    const lips = document.querySelector('[data-zone="lips"] path')!;
+    const lips = document.querySelector('[data-zone="lips"] path, [data-zone="lips"] ellipse')!;
     act(() => {
       fireEvent.pointerDown(lips, { button: 0, clientX: 5, clientY: 5 });
     });
