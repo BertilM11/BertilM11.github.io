@@ -128,7 +128,7 @@ Los zapatos usan `shoesUnder` cuando la prenda inferior es un pantalón ancho, r
 | `assets-premium/characters/sofi/head.webp` | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | head (110) | Solo Sofi | Sí | Cabeza y cuello SIN maquillaje, sin pelo (calva bajo el peinado) y con orejas. Ojos almendrados con pestaña natural mínima. |
 | `assets-premium/characters/sofi/hands.webp` | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | hands (90) | Solo Sofi | Sí | Solo las dos manos (van sobre las mangas), uñas al natural. |
 | `assets-premium/characters/sofi/nails-mask.webp` | 1600 × 4000 px (lienzo completo 2:5) | WebP o PNG en escala de grises | Sólido | máscara en gris | nails (92) | Solo Sofi | Sí | Fondo negro, uñas en blanco. La tiñe el esmalte. |
-| `assets-premium/characters/base/underwear.webp` | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | basics (30) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Ropa interior neutra (top y short), siempre visible bajo la ropa. |
+| `assets-premium/characters/base/underwear.webp` | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | basics (30) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Ropa interior neutra (top y short), siempre visible bajo la ropa. No hace falta si cada cuerpo premium ya la trae integrada (como el piloto de Nina): con cuerpo premium el motor no dibuja la ropa interior provisional. |
 
 ### Máscaras de maquillaje (48 obligatorios)
 
