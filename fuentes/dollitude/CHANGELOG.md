@@ -1,5 +1,11 @@
 # Cambios
 
+## 0.3.0 — Arte premium de Lia, Vera y Sofi (rama `premium-art-characters`)
+
+- Integrados 48 recursos (16 por personaje): cuerpo, cabeza, manos, máscara de uñas y 12 máscaras faciales, derivados de la base aprobada de Nina.
+- Sin cambios en el motor ni en los recursos de Nina.
+- Verificación y capturas en `docs/capturas/personajes-premium/`.
+
 ## 0.2.1 — Piloto de arte premium: Nina (rama `premium-art-nina`)
 
 - Integrados 9 recursos premium de Nina: cuerpo, cabeza, manos, peinado «ondas largas» (trasero y delantero) y máscaras de labial, gloss, sombras y rubor.
