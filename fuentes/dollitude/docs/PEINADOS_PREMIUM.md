@@ -8,6 +8,7 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 |---|---|---|---|
 | `waves-long` (ondas largas de lado) | `back.webp`, `front.webp` | `0e61d0e97cdeb50a`, `4c53d784797f6d50` | Aprobado (PR #8) |
 | `ponytail-high` (coleta alta voluminosa) | `back.webp`, `front.webp` | `9e34fc007a660e69`, `ea6fb0080a97576f` | Pendiente de aprobación visual |
+| `straight-long` (lacio largo raya al medio) | `back.webp`, `front.webp` | `416282eee510a233`, `e8acc6bc7837bfd7` | Pendiente de aprobación visual |
 
 ## ponytail-high
 
@@ -24,3 +25,18 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 **Observaciones (no bloquean):**
 - Aretes de estrella: los mechones delanteros los tapan casi por completo (con `waves-long` quedan ocultos del todo). Los aros y las gotas se ven bien.
 - Celular: la punta de la coleta pasa por debajo de la barra de prendas equipadas, igual que con la coleta vectorial anterior (captura 09). No se cambió el diseño de la pantalla.
+
+## straight-long
+
+**Origen:** paquete `DOLLITUDE_PEINADO_VERA.zip`. Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el canal alfa y la escala de grises coinciden con su `validacion.json`. Recuadros útiles: trasera x 190–1410, y 255–2805; delantera x 115–1485, y 263–2520. Es el peinado inicial de Vera. Las capas de `waves-long` y `ponytail-high` no cambiaron (verificado con SHA-256).
+
+**Verificado:**
+- Coronilla: la raya al medio es continua y la capa delantera se funde con la trasera sin bordes ni doble opacidad.
+- Sienes: el cabello cubre las sienes y la línea del cabello sigue la frente en los cuatro rostros de la revisión 1, sin huecos.
+- Ocho tintes: castaño, rubio, negro, espresso, rosa, lila, platinado y cereza mantienen luces y sombras.
+- Accesorios: lentes en la cabeza, diadema, pasadores, pinza estrella y lentes de corazón quedan por encima del cabello.
+- Zonas táctiles: 40 de 40 productos por muñeca en celular y escritorio, sin errores en la consola.
+- Encuadre: sin desplazamiento vertical; la parte superior del cabello queda debajo de la barra de prendas en celular.
+
+**Observaciones (no bloquean):**
+- Aretes: con este peinado, los aros dorados y plateados solo muestran el arco delantero sobre la mejilla; las estrellas y las gotas quedan ocultas por completo bajo los mechones (como con `waves-long`). El orden de capas es del motor y no se cambió (captura 05).
