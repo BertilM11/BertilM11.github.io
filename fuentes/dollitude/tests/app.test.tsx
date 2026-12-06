@@ -1,0 +1,75 @@
+import { act, fireEvent, render, screen, within } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import { describe, expect, it } from 'vitest';
+import App from '../src/App';
+import { createInitialState } from '../src/state/game';
+import { GameProvider } from '../src/state/store';
+
+async function start() {
+  const user = userEvent.setup();
+  render(
+    <GameProvider initial={createInitialState()}>
+      <App />
+    </GameProvider>,
+  );
+  await user.click(screen.getByRole('button', { name: /JUGAR/ }));
+  return user;
+}
+
+describe('flujo del juego', () => {
+  it('la pantalla principal da acceso a todas las secciones', async () => {
+    await start();
+    for (const name of ['Vestidor', 'Maquillaje', 'Compras', 'Personajes', 'Favoritos', 'Configuración']) {
+      expect(screen.getByRole('button', { name: new RegExp(name) })).toBeInTheDocument();
+    }
+  });
+
+  it('vestidor: tocar una prenda la pone y guardar un favorito', async () => {
+    const user = await start();
+    await user.click(screen.getByRole('button', { name: 'Vestidor' }));
+    const card = screen.getByRole('button', { name: 'Cami Heart Candy' });
+    expect(card).toHaveAttribute('aria-pressed', 'false');
+    fireEvent.pointerDown(card, { button: 0, clientX: 10, clientY: 10, pointerType: 'mouse' });
+    fireEvent.pointerUp(card, { button: 0, clientX: 10, clientY: 10, pointerType: 'mouse' });
+    expect(screen.getByRole('button', { name: 'Cami Heart Candy' })).toHaveAttribute('aria-pressed', 'true');
+    await user.click(screen.getByRole('button', { name: 'Guardar look favorito' }));
+    await user.type(screen.getByLabelText('Nombre del look'), 'Mi look test');
+    await user.click(screen.getByRole('button', { name: /Guardar$/ }));
+    await user.click(screen.getByRole('button', { name: 'Volver al inicio' }));
+    await user.click(screen.getByRole('button', { name: /Favoritos/ }));
+    expect(screen.getByText('Mi look test')).toBeInTheDocument();
+  });
+
+  it('compras: probador, carrito, confirmación e inventario', async () => {
+    const user = await start();
+    await user.click(screen.getByRole('button', { name: 'Compras' }));
+    await user.click(screen.getByRole('button', { name: /Fashion Boutique/ }));
+    await user.click(screen.getByRole('button', { name: /Mini Disco Glitter/ }));
+    await user.click(screen.getByRole('button', { name: /Añadir al carrito/ }));
+    await user.click(screen.getByRole('button', { name: /Carrito \(1\)/ }));
+    const drawer = screen.getByRole('complementary', { name: 'Carrito' });
+    await user.click(within(drawer).getByRole('button', { name: 'Comprar' }));
+    await user.click(screen.getByRole('button', { name: 'Confirmar' }));
+    expect(screen.getByText(/ya está en tu inventario/)).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Ir al vestidor' }));
+    await user.click(screen.getByRole('button', { name: 'Vestidos' }));
+    expect(screen.getByRole('button', { name: 'Mini Disco Glitter' })).toBeInTheDocument();
+  });
+
+  it('maquillaje: aplicar en la zona correcta, deshacer y limpiar', async () => {
+    const user = await start();
+    await user.click(screen.getByRole('button', { name: 'Maquillaje' }));
+    await user.click(screen.getByRole('button', { name: /Limpiar todo/ }));
+    const slider = screen.getByRole('slider');
+    expect(slider).toBeDisabled();
+    await user.click(screen.getByRole('button', { name: /Labial Cereza/ }));
+    const lips = document.querySelector('[data-zone="lips"] path')!;
+    act(() => {
+      fireEvent.pointerDown(lips, { button: 0, clientX: 5, clientY: 5 });
+    });
+    expect(screen.getByRole('slider')).not.toBeDisabled();
+    expect(screen.getByRole('slider')).toHaveValue('55');
+    await user.click(screen.getByRole('button', { name: /Deshacer/ }));
+    expect(screen.getByRole('slider')).toBeDisabled();
+  });
+});
