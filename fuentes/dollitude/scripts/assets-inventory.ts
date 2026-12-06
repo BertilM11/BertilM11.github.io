@@ -2,16 +2,34 @@
  * Genera ASSETS_REQUIRED.md a partir del inventario del motor.
  * Uso: npm run assets:inventory
  */
-import { writeFileSync } from 'node:fs';
+import { readdirSync, statSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { ANCHORS } from '../src/engine/geometry';
 import { DEPTH } from '../src/engine/depth';
-import { buildInventory, DOLL_SIZE, type AssetGroup } from '../src/engine/inventory';
+import { createRegistry } from '../src/engine/assets';
+import { buildInventory, DOLL_SIZE, inventoryStatus, type AssetGroup } from '../src/engine/inventory';
 
 const inv = buildInventory();
 const groups: AssetGroup[] = ['Personajes', 'Máscaras de maquillaje', 'Peinados', 'Prendas y accesorios', 'Diseños de uñas', 'Escenarios', 'Miniaturas'];
 const req = inv.filter((e) => e.required);
 const opt = inv.filter((e) => !e.required);
 const n = (x: number) => (Math.round(x * 10000) / 10000).toFixed(4);
+
+// Estado de entrega: recursos que ya existen en assets-premium/ (misma lógica que el juego).
+const root = fileURLToPath(new URL('../assets-premium', import.meta.url));
+const files: Record<string, string> = {};
+const walk = (dir: string) => {
+  for (const name of readdirSync(dir)) {
+    const p = join(dir, name);
+    if (statSync(p).isDirectory()) walk(p);
+    else if (/\.(webp|png|avif)$/i.test(name)) files[p] = p;
+  }
+};
+walk(root);
+const registry = createRegistry(files);
+const status = inventoryStatus(registry);
+const done = (key: string) => registry.has(key);
 
 let md = `# DOLLITUDE V2 — Recursos gráficos requeridos
 
@@ -22,6 +40,14 @@ let md = `# DOLLITUDE V2 — Recursos gráficos requeridos
 | Grupo | Obligatorios | Opcionales |
 |---|---:|---:|
 ${groups.map((g) => `| ${g} | ${req.filter((e) => e.group === g).length} | ${opt.filter((e) => e.group === g).length} |`).join('\n')}
+
+### Estado de entrega
+
+**${status.present} de ${status.required} obligatorios entregados** (${opt.filter((e) => done(e.key)).length} de ${opt.length} opcionales).
+
+| Grupo | Entregados | Obligatorios | Pendientes |
+|---|---:|---:|---:|
+${status.groups.map((g) => `| ${g.group} | ${g.present} | ${g.required} | ${g.required - g.present} |`).join('\n')}
 
 Mientras un recurso no exista, el juego usa el **arte vectorial provisional** (no es arte final). En Configuración → *Recursos gráficos* se ve cuántos están cargados.
 
@@ -86,9 +112,9 @@ Los zapatos usan \`shoesUnder\` cuando la prenda inferior es un pantalón ancho,
 for (const g of groups) {
   const rows = inv.filter((e) => e.group === g);
   md += `\n### ${g} (${rows.filter((e) => e.required).length} obligatorios${rows.some((e) => !e.required) ? `, ${rows.filter((e) => !e.required).length} opcionales` : ''})\n\n`;
-  md += '| Archivo | Dimensiones | Formato | Fondo | Tipo | Capa (prof.) | Compatibilidad | Oblig. | Notas |\n|---|---|---|---|---|---|---|:-:|---|\n';
+  md += '| Archivo | Entregado | Dimensiones | Formato | Fondo | Tipo | Capa (prof.) | Compatibilidad | Oblig. | Notas |\n|---|:-:|---|---|---|---|---|---|:-:|---|\n';
   for (const e of rows) {
-    md += `| \`${e.file}\` | ${e.size} | ${e.format} | ${e.background} | ${e.kind} | ${e.layer}${e.depth !== null ? ` (${e.depth})` : ''} | ${e.compat} | ${e.required ? 'Sí' : 'No'} | ${e.notes.replace(/\|/g, '/')} |\n`;
+    md += `| \`${e.file}\` | ${done(e.key) ? '✔' : '—'} | ${e.size} | ${e.format} | ${e.background} | ${e.kind} | ${e.layer}${e.depth !== null ? ` (${e.depth})` : ''} | ${e.compat} | ${e.required ? 'Sí' : 'No'} | ${e.notes.replace(/\|/g, '/')} |\n`;
   }
 }
 
@@ -104,4 +130,4 @@ Estas no son recursos del inventario actual (el catálogo todavía no los incluy
 `;
 
 writeFileSync(new URL('../ASSETS_REQUIRED.md', import.meta.url), md);
-console.log(`ASSETS_REQUIRED.md: ${req.length} obligatorios, ${opt.length} opcionales`);
+console.log(`ASSETS_REQUIRED.md: ${req.length} obligatorios, ${opt.length} opcionales; entregados ${status.present}/${status.required}`);
