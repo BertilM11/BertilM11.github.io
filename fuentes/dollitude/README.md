@@ -54,7 +54,7 @@ docs/          documentación técnica
 
 **V2 (rediseño visual):** el motor ya usa recursos PNG/WebP premium que se colocan en `assets-premium/`; mientras falten, se ve el arte vectorial provisional. Inventario exacto en [ASSETS_REQUIRED.md](ASSETS_REQUIRED.md) (`npm run assets:inventory`). Cambios en [CHANGELOG.md](CHANGELOG.md).
 
-Personaje base oficial del arte premium: [docs/BASE_PERSONAJES.md](docs/BASE_PERSONAJES.md) (Nina).
+Base oficial de personajes del arte premium (revisión 1, las cuatro muñecas): [docs/BASE_PERSONAJES.md](docs/BASE_PERSONAJES.md).
 
 Más detalles en [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md), [docs/PRUEBAS.md](docs/PRUEBAS.md) y [ASSETS_REQUIRED.md](ASSETS_REQUIRED.md).
 
