@@ -9,6 +9,7 @@
 - `hair/bangs-long` (flequillo recto largo): capas trasera y delantera premium, compartidas por las cuatro muñecas. Aprobado.
 - `hair/space-buns` (space buns): capas trasera y delantera premium, compartidas por las cuatro muñecas. Contorno de las sienes refinado (refinamiento 1).
 - Sin cambios en el motor, los personajes aprobados, los tonos de piel ni las máscaras.
+- Interfaz (cambio autorizado, documentado aparte en `docs/INTERFAZ_ENCUADRE_MOVIL.md`): en el vestidor móvil, los peinados altos (coleta, moños) reducen ligeramente la muñeca con origen en los pies para no quedar ocultos tras la barra de prendas. Los peinados normales y el escritorio no cambian.
 - Registro de peinados y verificación en `docs/PEINADOS_PREMIUM.md`; capturas de cada peinado en `docs/capturas/peinados-<nombre>/`.
 
 ## 0.3.0 — Arte premium de Lia, Vera y Sofi (rama `premium-art-characters`)
