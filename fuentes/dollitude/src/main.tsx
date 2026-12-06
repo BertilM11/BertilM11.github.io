@@ -6,6 +6,7 @@ import '@fontsource/dancing-script/latin-600.css';
 import '@fontsource/quicksand/latin-500.css';
 import '@fontsource/quicksand/latin-700.css';
 import './styles/global.css';
+import './styles/game.css';
 import App from './App';
 import { GameProvider } from './state/store';
 

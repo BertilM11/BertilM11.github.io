@@ -4,6 +4,7 @@ import { Icon } from '../components/Icon';
 import { Logo } from '../components/Logo';
 import { CHARACTERS } from '../data/characters';
 import { Doll } from '../engine/Doll';
+import { Scene } from '../components/Scene';
 import { useActive, useGame } from '../state/store';
 
 const MAIN: Array<{ id: Screen; label: string; icon: string }> = [
@@ -22,10 +23,13 @@ export function Home() {
   const { state, dispatch } = useGame();
   const { character, look } = useActive();
   return (
+    <div className="game-screen home-screen">
+      <Scene name="home" dim={0.5} />
     <div className="home">
-      <section className="home-stage glass">
-        <div className="stage-glow" />
-        <Doll character={character} look={look} className="home-doll" />
+      <section className="home-stage">
+        <div className="stage-light" aria-hidden="true" />
+        <div className="stage-platform" aria-hidden="true" />
+        <Doll character={character} look={look} className="home-doll" animated />
         <div className="home-name">
           <b>{character.name}</b>
           <span>{character.style}</span>
@@ -72,6 +76,7 @@ export function Home() {
           </button>
         ))}
       </section>
+    </div>
     </div>
   );
 }

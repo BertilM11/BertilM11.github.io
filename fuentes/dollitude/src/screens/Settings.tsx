@@ -5,6 +5,9 @@ import { Icon } from '../components/Icon';
 import { Modal, ScreenHeader, Slider, useToast } from '../components/ui';
 import { ALL_PRODUCTS_COUNT } from '../state/game';
 import { useGame } from '../state/store';
+import { Scene } from '../components/Scene';
+import { premium } from '../engine/premium';
+import { inventoryStatus } from '../engine/inventory';
 
 function Toggle({ label, checked, onChange, desc }: { label: string; checked: boolean; onChange: (v: boolean) => void; desc?: string }) {
   return (
@@ -29,9 +32,10 @@ export function SettingsScreen() {
   const owned = state.owned;
 
   return (
-    <div className="page settings">
+    <div className="game-screen settings">
+      <Scene name="home" dim={0.7} />
       <ScreenHeader title="Configuración" icon="gear" onBack={() => go('home')} />
-      <div className="settings-grid">
+      <div className="settings-grid scroll-area">
         <section className="glass card">
           <h2>Sonido y efectos</h2>
           <Toggle label="Sonidos de interacción" checked={s.sound} onChange={(v) => (set({ sound: v }), v && sfx.play('sparkle'))} />
@@ -63,6 +67,7 @@ export function SettingsScreen() {
             <Icon name="trash" size={18} /> Borrar progreso
           </button>
         </section>
+        <AssetStatus />
         <section className="glass card">
           <h2>Instalar la app</h2>
           <p>
@@ -104,5 +109,31 @@ export function SettingsScreen() {
         </Modal>
       )}
     </div>
+  );
+}
+
+function AssetStatus() {
+  const st = inventoryStatus(premium);
+  const pct = st.required ? Math.round((st.present / st.required) * 100) : 0;
+  return (
+    <section className="glass card" aria-label="Recursos gráficos">
+      <h2>Recursos gráficos</h2>
+      <p>
+        Arte premium cargado: <b>{st.present}</b> de <b>{st.required}</b> recursos obligatorios ({pct}%).
+      </p>
+      <div className="meter" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct}>
+        <i style={{ width: `${pct}%` }} />
+      </div>
+      <ul className="stats">
+        {st.groups.map((g) => (
+          <li key={g.group}>
+            {g.group}: <b>{g.present}</b> / {g.required}
+          </li>
+        ))}
+      </ul>
+      <p className="muted">
+        Lo que falta se dibuja con el arte vectorial provisional. Cada archivo nuevo en <code>assets-premium/</code> se activa solo al compilar (ver ASSETS_REQUIRED.md).
+      </p>
+    </section>
   );
 }
