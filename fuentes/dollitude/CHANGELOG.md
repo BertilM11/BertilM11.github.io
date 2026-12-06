@@ -7,7 +7,10 @@
 - Motor: teñido del pelo por mapa de degradado (sombra → base → brillo) en lugar de multiplicar; los rubios, platinados y pasteles ya no salen apagados.
 - Motor: el labial premium se aplica en dos pasadas (multiplicar + cobertura) para conservar el volumen y el brillo del labio.
 - Motor: con cuerpo premium no se dibuja la ropa interior provisional encima (el cuerpo ya la trae integrada).
-- Capturas y verificaciones en `docs/capturas/nina-piloto/`.
+- Correcciones del piloto: `body.webp` sin rectángulos de estiramiento, `hair/waves-long/front.webp` con abertura curva, 8 máscaras faciales nuevas (delineados, pestañas, cejas, iluminador) y `nails-mask.webp`.
+- Motor: cejas en modo normal para que también se vean los tonos claros (rubio).
+- Motor: primer plano de la mano (vista `hands`) para aplicar esmalte sobre manos premium, con zona táctil propia; la mano vectorial queda solo para muñecas sin manos premium.
+- Capturas, primeros planos y defectos señalados en `docs/capturas/nina-correcciones/`.
 
 ## 0.2.0 — V2: rediseño visual (rama `visual-overhaul-v2`)
 
