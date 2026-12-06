@@ -103,3 +103,15 @@ describe('toques sobre arte premium', () => {
     expect(container.querySelector('[data-zone="lips"] ellipse')).not.toBeNull();
   });
 });
+
+describe('uñas sobre manos premium', () => {
+  it('la vista de manos tiene zona táctil de uñas y pinta la máscara', () => {
+    const c = CHARACTERS[0];
+    const reg = createRegistry({ [`/x/assets-premium/${K.hands(c.id)}.webp`]: 'hands.webp', [`/x/assets-premium/${K.nailsMask(c.id)}.webp`]: 'nm.webp' });
+    const look = { ...c.defaultLook, makeup: { nails: { productId: 'nail-black-solid', color: '#17111a', variant: 'solid', intensity: 1 } } };
+    const { container } = render(<Doll character={c} look={look} registry={reg} view="hands" onZonePointer={() => {}} />);
+    expect(container.querySelector('svg')?.getAttribute('viewBox')).toBe('60 584 116 116');
+    expect(container.querySelector('[data-zone="nails"] rect[fill-opacity="0"]')).not.toBeNull();
+    expect(container.querySelector('[data-layer="nails"] rect[mask]')?.getAttribute('fill')).toBe('#17111a');
+  });
+});

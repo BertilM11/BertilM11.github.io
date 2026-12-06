@@ -13,12 +13,13 @@ import { MaskedPaint, RasterImage, TintedRaster, ZoneHits, type MakeupBlend } fr
 
 export { DEPTH, LAYER_ORDER } from './depth';
 
-export type DollView = 'full' | 'face' | 'portrait';
+export type DollView = 'full' | 'face' | 'portrait' | 'hands';
 
 const VIEWBOX: Record<DollView, string> = {
   full: '0 -30 400 1030',
   face: '78 70 244 280',
   portrait: '40 20 320 400',
+  hands: '60 584 116 116', // primer plano de una mano (el esmalte se aplica a las dos)
 };
 
 /** Modo de fusión e intensidad de cada cosmético sobre su máscara. */
@@ -26,7 +27,8 @@ const MAKEUP_PAINT: Record<Exclude<MakeupType, 'nails'>, { blend: MakeupBlend; b
   eyeshadow: { blend: 'multiply', base: 0.15, gain: 0.8 },
   blush: { blend: 'multiply', base: 0.12, gain: 0.6 },
   highlighter: { blend: 'screen', base: 0.2, gain: 0.75 },
-  brows: { blend: 'multiply', base: 0.45, gain: 0.55 },
+  // normal para que también se vean colores más claros que la ceja (rubio)
+  brows: { blend: 'normal', base: 0.2, gain: 0.55 },
   // multiplicar conserva el volumen y los brillos del labio; la pasada normal da cobertura
   lipstick: { blend: 'multiply', base: 0.2, gain: 0.7, extra: { blend: 'normal', base: 0.08, gain: 0.4 } },
   gloss: { blend: 'screen', base: 0.3, gain: 0.7, white: true },
@@ -178,7 +180,16 @@ export function Doll({ character, look, view = 'full', className, title, animate
         {itemLayer(itemOf(look, 'belt'), 'belt')}
         {itemLayer(itemOf(look, 'necklace'), 'necklace')}
         {itemLayer(itemOf(look, 'jacket'), 'jacket')}
-        <g data-zone="nails">{handsLayer}</g>
+        <g data-zone="nails">
+          {handsLayer}
+          {/* manos premium: las imágenes no reciben toques, así que se añade una zona invisible */}
+          {handsAsset && onZonePointer && (
+            <g data-layer="zones">
+              <rect x="94" y="600" width="34" height="86" rx="14" fill="#fff" fillOpacity="0" />
+              <rect x="272" y="600" width="34" height="86" rx="14" fill="#fff" fillOpacity="0" />
+            </g>
+          )}
+        </g>
         {itemLayer(itemOf(look, 'bracelet'), 'bracelet')}
         {itemLayer(itemOf(look, 'bag'), 'bag')}
         {headLayer}

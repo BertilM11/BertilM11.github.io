@@ -9,6 +9,8 @@ import { Sheet } from '../components/Stage';
 import { MAKEUP_BY_ID, MAKEUP_PRODUCTS, MAKEUP_TOOLS } from '../data/beauty';
 import type { Character, MakeupState, MakeupType } from '../data/types';
 import { Doll } from '../engine/Doll';
+import { K } from '../engine/assets';
+import { premium } from '../engine/premium';
 import { GlobalDefs, shade } from '../engine/paint';
 import { useActive, useGame } from '../state/store';
 
@@ -104,7 +106,11 @@ export function MakeupStudio() {
         <section className={`stage face-stage ${compare ? 'comparing' : ''}`} ref={stageRef} aria-label={`Rostro de ${character.name}`}>
           <div className="stage-light" aria-hidden="true" />
           {toolType === 'nails' && !compare ? (
-            <NailsView character={character} makeup={look.makeup} onNail={(e) => applyAt('nails', e)} />
+            premium.has(K.hands(character.id)) ? (
+              <Doll character={character} look={look} view="hands" className="face-doll" title={`Manos de ${character.name}`} onZonePointer={applyAt} />
+            ) : (
+              <NailsView character={character} makeup={look.makeup} onNail={(e) => applyAt('nails', e)} />
+            )
           ) : compare ? (
             <div className="compare">
               <Doll character={character} look={look} view="face" className="face-doll" />
