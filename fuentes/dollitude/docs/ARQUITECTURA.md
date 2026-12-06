@@ -20,6 +20,8 @@ Todo se dibuja en un lienzo común de **400 × 1000 unidades** (`src/engine/geom
 
 ### Orden de superposición (de atrás hacia delante)
 
+La fuente de verdad es `DEPTH` en `src/engine/depth.ts` (valores numéricos de profundidad).
+
 | # | Capa | Notas |
 |---|------|-------|
 | 1 | `hairBack` | masa trasera del peinado |
@@ -44,12 +46,22 @@ Todo se dibuja en un lienzo común de **400 × 1000 unidades** (`src/engine/geom
 
 `ANCHORS` en `geometry.ts` fija los puntos de referencia (centro de la cabeza, ojos, boca, orejas, cuello, hombros, cintura, cadera, manos y tobillos). Las miniaturas de la tienda usan recortes (`viewBox`) por tipo de prenda sobre el mismo lienzo.
 
-### Arte vectorial y arte final en mapa de bits
+### Arte premium (V2) y respaldo vectorial
 
-Cada objeto del catálogo tiene un campo `art`:
+`src/engine/premium.ts` busca al compilar todos los archivos de `assets-premium/` (`import.meta.glob`). `Doll` pide cada capa al registro por su clave (`K.body('nina')`, `K.item('top-heart-cami')`, `K.hairFront('bob')`, `K.mask('lia','lips')`…) y, si no existe, dibuja el respaldo vectorial provisional. Por eso el arte final se incorpora **sin reprogramar mecánicas**:
 
-- `{ kind: 'vector', shape, params }`: lo dibuja un generador procedural (`src/engine/clothes.tsx`, `hair.tsx`).
-- `{ kind: 'raster', src, x, y, w, h }`: una capa PNG/WebP transparente colocada en el lienzo de 400 × 1000. Así, cuando existan ilustraciones finales, se sustituyen **sin tocar el motor**. Ver [ASSETS_REQUIRED.md](../ASSETS_REQUIRED.md).
+| Capa | Recurso premium | Cómo se pinta |
+|---|---|---|
+| Cuerpo, manos, ropa interior | `characters/<id>/body`, `hands`, `characters/base/underwear` | imagen directa |
+| Cabeza | `characters/<id>/head` (sin maquillaje ni pelo) | imagen + máscaras de maquillaje + zonas táctiles |
+| Maquillaje | `masks/<id>/<lips/gloss/eyeshadow/…>` | color del producto a través de la máscara (`MaskedPaint`), intensidad y modo de fusión por tipo |
+| Uñas | `characters/<id>/nails-mask` + `nail-designs/<variante>` | máscara teñida + calcomanía |
+| Pelo | `hair/<estilo>/back`, `front`, `front-shine` | gris teñido por multiplicación (`TintedRaster`) |
+| Prendas y accesorios | `items/<id>` (+ `items/<id>-back` opcional) | imagen directa; `@<personaje>` para variantes |
+| Escenarios | `scenes/<nombre>` | `<img>` a pantalla completa (`Scene`) |
+| Miniaturas | `thumbs/...` (opcional) | si faltan se recorta la capa premium o el dibujo provisional |
+
+Todas las capas usan el lienzo normalizado 2:5 (`NormBox` 0–1, por defecto el lienzo completo). El inventario exacto vive en `src/engine/inventory.ts` y genera [ASSETS_REQUIRED.md](../ASSETS_REQUIRED.md).
 
 Texturas disponibles (`Fabric`): `solid`, `denim`, `glitter`, `leopard`, `satin`, `leather`, `fur`, `stars`, `plaid`, `knit`, `chrome`. Los metales de herrajes usan degradados `gold` y `chrome`.
 
@@ -70,3 +82,10 @@ Texturas disponibles (`Fabric`): `solid`, `denim`, `glitter`, `leopard`, `satin`
 - Todo se guarda solo en el dispositivo (IndexedDB). Configuración → «Borrar progreso» lo reinicia.
 - El único texto que escribe el usuario (nombres de looks) se renderiza con React, que lo escapa, y se limita a 40 caracteres.
 - Las dependencias de producción son mínimas: `react`, `react-dom`, `idb-keyval` y las fuentes `@fontsource` (licencia SIL OFL).
+
+## Interfaz V2
+
+- Cada pantalla es un `game-screen` a pantalla completa: `Scene` (fondo) + barra superior + `game-body`.
+- `Stage` muestra la muñeca sobre una tarima iluminada, con luz de foco, respiración y destellos al cambiar de look; es también la zona donde se sueltan las prendas.
+- `Sheet` es el panel de catálogo: lateral en escritorio y **inferior expandible** en celular, con categorías compactas y **carruseles horizontales de 2 filas**, así la página nunca se desplaza verticalmente.
+- En celulares en horizontal, escenario y panel se colocan lado a lado.
