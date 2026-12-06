@@ -7,7 +7,7 @@
 - `hair/curls-long` (rizos largos con trencitas): capas trasera y delantera premium, compartidas por las cuatro muñecas. Es el peinado inicial de Sofi. Capa delantera refinada para dejar ver mangas, prendas y bolsos. Aprobado.
 - `hair/bob` (bob pulido): capas trasera y delantera premium, compartidas por las cuatro muñecas. Aprobado.
 - `hair/bangs-long` (flequillo recto largo): capas trasera y delantera premium, compartidas por las cuatro muñecas. Aprobado.
-- `hair/space-buns` (space buns): capas trasera y delantera premium, compartidas por las cuatro muñecas. Pendiente de corregir el contorno de las sienes.
+- `hair/space-buns` (space buns): capas trasera y delantera premium, compartidas por las cuatro muñecas. Contorno de las sienes refinado (refinamiento 1).
 - Sin cambios en el motor, los personajes aprobados, los tonos de piel ni las máscaras.
 - Registro de peinados y verificación en `docs/PEINADOS_PREMIUM.md`; capturas de cada peinado en `docs/capturas/peinados-<nombre>/`.
 

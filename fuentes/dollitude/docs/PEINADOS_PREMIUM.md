@@ -14,7 +14,7 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 | `curls-long` (rizos largos con trencitas) | `back.webp`, `front.webp` (refinada) | `32a4af891c44cb60`, `c880bf60ec7c0347` | Aprobado con la capa delantera refinada (6 dic 2026) |
 | `bob` (bob pulido) | `back.webp`, `front.webp` | `3637bc41a0b8b8f2`, `0d173c03bf2fb7be` | Aprobado (6 dic 2026) |
 | `bangs-long` (flequillo recto largo) | `back.webp`, `front.webp` | `43a27ffcd02f9add`, `22a2767e024f7343` | Aprobado (6 dic 2026) |
-| `space-buns` (space buns) | `back.webp`, `front.webp` | `f0c6d63d6c528c5e`, `aec25bf0efdfd06c` | Pendiente: defecto en las sienes (ver abajo) |
+| `space-buns` (space buns), refinamiento 1 | `back.webp`, `front.webp` | `fcf3520c90d9f447`, `4661b2c6352cf379` | Pendiente de aprobación visual |
 
 ## ponytail-high
 
@@ -126,3 +126,16 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 - B. Borde exterior recto: x ≈255–285 y 1315–1345, y 585–907.
 - C. Corte diagonal de `back.webp`: x 300–390 y 1180–1300, y 906–1024. Contorno recto a 45°.
 Corrección sugerida: difuminar el borde inferior de la capa delantera y redondear el contorno trasero alrededor de la oreja, sin tocar los moños ni la coronilla.
+
+### Refinamiento 1 (paquete `DOLLITUDE_SPACE_BUNS_REFINADO.zip`)
+
+| Capa | SHA-256 original (verificado en la rama) | SHA-256 nuevo (verificado en el paquete) |
+|---|---|---|
+| `back.webp` | `f0c6d63d6c528c5e8f3c7b11603d0042a48edf67fd3ce9c484729c20a18525a0` | `fcf3520c90d9f447a269979ca4eb53d1508362b223ed877d620d72a2083dd92b` |
+| `front.webp` | `aec25bf0efdfd06ce909fa684d37adedb55b12649e810d2df7528c29d187648d` | `4661b2c6352cf3797b63cb94f27991637e22112fb81233a2ec75c636494566a0` |
+
+- Ambas capas son idénticas por encima de y = 675: coronilla y moños sin cambios. Cambios visibles solo en x 265–1335, y 676–1145 (trasera) y x 262–1339, y 758–872 (delantera).
+- Verificado: la banda horizontal (A) desapareció; el borde exterior (B) y el corte diagonal (C) ahora son un contorno redondeado alrededor de la oreja. La transición entre las capas es continua.
+- Sin huecos ni transparencias artificiales: los únicos píxeles sueltos son los mismos 15 (trasera) y 4 (delantera) que ya había fuera de la zona reparada.
+- Se ven los cuatro tipos de aretes en las cuatro muñecas; los ocho tintes, diademas, lentes y pasadores siguen bien.
+- Zonas táctiles: 40 de 40 productos por muñeca en celular y escritorio, sin errores en la consola.
