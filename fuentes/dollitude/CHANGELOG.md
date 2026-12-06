@@ -6,7 +6,8 @@
 - `hair/straight-long` (lacio largo raya al medio): capas trasera y delantera premium, compartidas por las cuatro muñecas. Es el peinado inicial de Vera. Aprobado.
 - `hair/curls-long` (rizos largos con trencitas): capas trasera y delantera premium, compartidas por las cuatro muñecas. Es el peinado inicial de Sofi. Capa delantera refinada para dejar ver mangas, prendas y bolsos. Aprobado.
 - `hair/bob` (bob pulido): capas trasera y delantera premium, compartidas por las cuatro muñecas. Aprobado.
-- `hair/bangs-long` (flequillo recto largo): capas trasera y delantera premium, compartidas por las cuatro muñecas.
+- `hair/bangs-long` (flequillo recto largo): capas trasera y delantera premium, compartidas por las cuatro muñecas. Aprobado.
+- `hair/space-buns` (space buns): capas trasera y delantera premium, compartidas por las cuatro muñecas. Pendiente de corregir el contorno de las sienes.
 - Sin cambios en el motor, los personajes aprobados, los tonos de piel ni las máscaras.
 - Registro de peinados y verificación en `docs/PEINADOS_PREMIUM.md`; capturas de cada peinado en `docs/capturas/peinados-<nombre>/`.
 

@@ -13,7 +13,8 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 | `straight-long` (lacio largo raya al medio) | `back.webp`, `front.webp` | `416282eee510a233`, `e8acc6bc7837bfd7` | Aprobado (6 dic 2026) |
 | `curls-long` (rizos largos con trencitas) | `back.webp`, `front.webp` (refinada) | `32a4af891c44cb60`, `c880bf60ec7c0347` | Aprobado con la capa delantera refinada (6 dic 2026) |
 | `bob` (bob pulido) | `back.webp`, `front.webp` | `3637bc41a0b8b8f2`, `0d173c03bf2fb7be` | Aprobado (6 dic 2026) |
-| `bangs-long` (flequillo recto largo) | `back.webp`, `front.webp` | `43a27ffcd02f9add`, `22a2767e024f7343` | Pendiente de aprobación visual |
+| `bangs-long` (flequillo recto largo) | `back.webp`, `front.webp` | `43a27ffcd02f9add`, `22a2767e024f7343` | Aprobado (6 dic 2026) |
+| `space-buns` (space buns) | `back.webp`, `front.webp` | `f0c6d63d6c528c5e`, `aec25bf0efdfd06c` | Pendiente: defecto en las sienes (ver abajo) |
 
 ## ponytail-high
 
@@ -93,6 +94,8 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 
 ## bangs-long
 
+**Estado:** aprobado el 6 de diciembre de 2026.
+
 **Origen:** paquete `DOLLITUDE_PEINADO_FLEQUILLO.zip`. Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el canal alfa y la escala de grises coinciden con su `validacion.json`. Recuadros útiles: trasera x 119–1481, y 253–2670; delantera x 121–1481, y 251–2521. Los cinco peinados aprobados no cambiaron (verificado con SHA-256).
 
 **Verificado:**
@@ -104,3 +107,22 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 - Ocho tintes: castaño, rubio, negro, espresso, rosa, lila, platinado y cereza mantienen luces y sombras.
 - Accesorios: lentes en la cabeza, diadema, pasadores y lentes de corazón quedan por encima del cabello. Con este peinado se ven los cuatro tipos de aretes (aros dorados, aros plateados, estrellas y gotas).
 - Zonas táctiles: 40 de 40 productos por muñeca en celular y escritorio, sin errores en la consola. Sin desplazamiento vertical.
+
+## space-buns
+
+**Origen:** paquete `DOLLITUDE_PEINADO_SPACE_BUNS.zip`. Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el canal alfa y la escala de grises coinciden con su `validacion.json`. Recuadros útiles: trasera x 122–1479, y 130–1326; delantera x 122–1479, y 130–873. Los seis peinados aprobados no cambiaron (verificado con SHA-256).
+
+**Verificado:**
+- Moños: simétricos y continuos. El reflejo horizontal del alfa coincide en un 99,7 % (trasera) y 99,2 % (delantera); a y = 200 ocupan x 224–539 y 1061–1377.
+- Coronilla: la raya central es limpia y los moños nacen de ella sin cortes.
+- Orejas: quedan despejadas y sin restos de la ilustración fuente; el cuello y los hombros quedan libres.
+- Aretes: los cuatro tipos (aros dorados, aros plateados, estrellas y gotas) se ven completos en las cuatro muñecas.
+- Accesorios de cabeza: diadema, pinza estrella, pasadores, lentes en la cabeza y lentes de corazón quedan por encima del cabello sin chocar con los moños.
+- Ocho tintes: mantienen luces y sombras en los moños y en el cabello recogido.
+- Zonas táctiles: 40 de 40 productos por muñeca en celular y escritorio, sin errores en la consola. Sin desplazamiento vertical; los moños quedan por debajo de la barra superior en celular.
+
+**Defecto (contorno inferior de las sienes, detrás de las orejas):** visible en los primeros planos de maquillaje; en la vista de cuerpo completo apenas se nota. Coordenadas en el lienzo de 1600 × 4000 (captura `05_defecto_sienes`):
+- A. Borde inferior de `front.webp`: x 270–390 y 1180–1330, y 822–858. Termina en línea casi horizontal sobre la capa trasera y se ve como una banda.
+- B. Borde exterior recto: x ≈255–285 y 1315–1345, y 585–907.
+- C. Corte diagonal de `back.webp`: x 300–390 y 1180–1300, y 906–1024. Contorno recto a 45°.
+Corrección sugerida: difuminar el borde inferior de la capa delantera y redondear el contorno trasero alrededor de la oreja, sin tocar los moños ni la coronilla.
