@@ -1,5 +1,14 @@
 # Cambios
 
+## 0.2.1 — Piloto de arte premium: Nina (rama `premium-art-nina`)
+
+- Integrados 9 recursos premium de Nina: cuerpo, cabeza, manos, peinado «ondas largas» (trasero y delantero) y máscaras de labial, gloss, sombras y rubor.
+- Motor: las capas PNG/WebP ya no capturan toques (antes el pelo premium tapaba las zonas táctiles del maquillaje).
+- Motor: teñido del pelo por mapa de degradado (sombra → base → brillo) en lugar de multiplicar; los rubios, platinados y pasteles ya no salen apagados.
+- Motor: el labial premium se aplica en dos pasadas (multiplicar + cobertura) para conservar el volumen y el brillo del labio.
+- Motor: con cuerpo premium no se dibuja la ropa interior provisional encima (el cuerpo ya la trae integrada).
+- Capturas y verificaciones en `docs/capturas/nina-piloto/`.
+
 ## 0.2.0 — V2: rediseño visual (rama `visual-overhaul-v2`)
 
 ### Motor gráfico
