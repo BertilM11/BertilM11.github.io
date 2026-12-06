@@ -15,4 +15,6 @@ canal privado».
   (inicio de sesión con Google y reglas de Firestore que rechazan todo lo demás). La configuración web
   de Firebase que está en el código es pública por diseño: no da acceso a los datos.
 - Los textos que se escriben (nombres de equipos) se escapan antes de mostrarse.
+- Dollitude: no usa red, cuentas ni servidores; guarda la partida solo en el dispositivo (IndexedDB) y
+  tiene una política de seguridad de contenido (CSP) que solo permite cargar archivos del propio sitio.
 - El código se revisa con CodeQL en cada cambio y cada lunes; GitHub bloquea la subida de secretos.
