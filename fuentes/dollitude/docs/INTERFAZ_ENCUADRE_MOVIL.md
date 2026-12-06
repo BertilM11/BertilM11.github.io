@@ -1,6 +1,6 @@
 # Cambio de interfaz: encuadre móvil para peinados altos
 
-Autorizado el 6 de diciembre de 2026. Es un cambio de interfaz independiente de los recursos de arte: no modifica el motor de la muñeca (`src/engine/`), los personajes, las máscaras ni los peinados.
+Autorizado el 6 de diciembre de 2026. **Aprobado** el mismo día tras la revisión visual. Es un cambio de interfaz independiente de los recursos de arte: no modifica el motor de la muñeca (`src/engine/`), los personajes, las máscaras ni los peinados.
 
 ## Problema
 

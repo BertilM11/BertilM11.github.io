@@ -14,7 +14,8 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 | `curls-long` (rizos largos con trencitas) | `back.webp`, `front.webp` (refinada) | `32a4af891c44cb60`, `c880bf60ec7c0347` | Aprobado con la capa delantera refinada (6 dic 2026) |
 | `bob` (bob pulido) | `back.webp`, `front.webp` | `3637bc41a0b8b8f2`, `0d173c03bf2fb7be` | Aprobado (6 dic 2026) |
 | `bangs-long` (flequillo recto largo) | `back.webp`, `front.webp` | `43a27ffcd02f9add`, `22a2767e024f7343` | Aprobado (6 dic 2026) |
-| `space-buns` (space buns), refinamiento 1 | `back.webp`, `front.webp` | `fcf3520c90d9f447`, `4661b2c6352cf379` | Pendiente de aprobación visual |
+| `space-buns` (space buns), refinamiento 1 | `back.webp`, `front.webp` | `fcf3520c90d9f447`, `4661b2c6352cf379` | Aprobado (6 dic 2026) |
+| `braids-twin` (trenzas dobles) | `back.webp`, `front.webp` | `b1b3225ca92071a8`, `25bf42da4cb358dc` | Pendiente de aprobación visual |
 
 ## ponytail-high
 
@@ -110,6 +111,8 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 
 ## space-buns
 
+**Estado:** aprobado el 6 de diciembre de 2026 con el refinamiento 1.
+
 **Origen:** paquete `DOLLITUDE_PEINADO_SPACE_BUNS.zip`. Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el canal alfa y la escala de grises coinciden con su `validacion.json`. Recuadros útiles: trasera x 122–1479, y 130–1326; delantera x 122–1479, y 130–873. Los seis peinados aprobados no cambiaron (verificado con SHA-256).
 
 **Verificado:**
@@ -138,4 +141,20 @@ Corrección sugerida: difuminar el borde inferior de la capa delantera y redonde
 - Verificado: la banda horizontal (A) desapareció; el borde exterior (B) y el corte diagonal (C) ahora son un contorno redondeado alrededor de la oreja. La transición entre las capas es continua.
 - Sin huecos ni transparencias artificiales: los únicos píxeles sueltos son los mismos 15 (trasera) y 4 (delantera) que ya había fuera de la zona reparada.
 - Se ven los cuatro tipos de aretes en las cuatro muñecas; los ocho tintes, diademas, lentes y pasadores siguen bien.
+- Zonas táctiles: 40 de 40 productos por muñeca en celular y escritorio, sin errores en la consola.
+
+## braids-twin
+
+**Origen:** paquete `DOLLITUDE_PEINADO_TRENZAS.zip`. Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el canal alfa y la escala de grises coinciden con su `validacion.json`. Recuadros útiles: trasera x 230–1370, y 260–1260 (casquete corto); delantera x 210–1390, y 260–2130 (trenzas y mechones). Los siete peinados aprobados no cambiaron (verificado con SHA-256).
+
+**Verificado:**
+- Trenzas: simétricas (el reflejo del alfa coincide en un 98,4 % en la trasera y un 95,2 % en la delantera) y continuas desde la nuca hasta las puntas, con las ligas a la misma altura.
+- Coronilla y raya central limpias. Las sienes y las orejas quedan cubiertas por el cabello lateral, sin huecos.
+- Textura sin bandas: los únicos saltos marcados entre filas (y 1823–1851) son las ligas de las trenzas, un detalle del dibujo.
+- Ojos y cejas visibles en las cuatro muñecas, también con maquillaje; el cabello lateral roza apenas el extremo de la ceja.
+- Prendas y bolsos visibles con seis conjuntos; las trenzas caen sobre los hombros de las chaquetas.
+- Ocho tintes: mantienen luces, sombras y el trenzado.
+- Accesorios de cabeza: diadema, pinza estrella, pasadores, lentes en la cabeza y lentes de corazón quedan por encima del cabello.
+- Aretes: los aros se ven en parte; las estrellas y las gotas quedan ocultas bajo el cabello lateral (orden de capas conservado, según lo acordado).
+- Encuadre móvil: el punto más alto (y ≈ 65) es de un peinado normal, así que el ajuste dinámico no reduce la muñeca. Sin desplazamiento vertical.
 - Zonas táctiles: 40 de 40 productos por muñeca en celular y escritorio, sin errores en la consola.
