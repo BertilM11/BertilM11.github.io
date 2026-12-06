@@ -1,6 +1,6 @@
 # Peinados premium
 
-Rama de trabajo: `premium-art-hair` (PR #11), creada desde `main` después de fusionar el PR #10. Se mantiene abierta hasta incorporar los seis estilos restantes; cada peinado se añade como commit propio.
+Rama de trabajo: `premium-art-hair` (PR #11), creada desde `main` después de fusionar el PR #10. Se mantiene abierta hasta incorporar los peinados restantes; cada peinado se añade como commit propio.
 
 **Aretes:** se conserva el orden de capas actual (aretes debajo del cabello delantero). No es necesario que todos los aretes se vean con todos los peinados.
 
@@ -9,11 +9,14 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 | Peinado | Capas | SHA-256 (16) | Estado |
 |---|---|---|---|
 | `waves-long` (ondas largas de lado) | `back.webp`, `front.webp` | `0e61d0e97cdeb50a`, `4c53d784797f6d50` | Aprobado (PR #8) |
-| `ponytail-high` (coleta alta voluminosa) | `back.webp`, `front.webp` | `9e34fc007a660e69`, `ea6fb0080a97576f` | Pendiente de aprobación visual |
+| `ponytail-high` (coleta alta voluminosa) | `back.webp`, `front.webp` | `9e34fc007a660e69`, `ea6fb0080a97576f` | Aprobado (6 dic 2026) |
 | `straight-long` (lacio largo raya al medio) | `back.webp`, `front.webp` | `416282eee510a233`, `e8acc6bc7837bfd7` | Aprobado (6 dic 2026) |
-| `curls-long` (rizos largos con trencitas) | `back.webp`, `front.webp` | `32a4af891c44cb60`, `c88da5b04b511f7f` | Pendiente de aprobación visual |
+| `curls-long` (rizos largos con trencitas) | `back.webp`, `front.webp` (refinada) | `32a4af891c44cb60`, `c880bf60ec7c0347` | Dirección artística aprobada; capa delantera refinada pendiente de aprobación visual |
+| `bob` (bob pulido) | `back.webp`, `front.webp` | `3637bc41a0b8b8f2`, `0d173c03bf2fb7be` | Pendiente de aprobación visual |
 
 ## ponytail-high
+
+**Estado:** aprobado el 6 de diciembre de 2026.
 
 **Origen:** paquete `DOLLITUDE_PEINADO_LIA.zip`. Las huellas SHA-256 completas coinciden con su `validacion.json`. Recuadros útiles: trasera x 265–1335, y 5–2670; delantera x 235–1365, y 75–1450.
 
@@ -48,6 +51,8 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 
 ## curls-long
 
+**Estado:** dirección artística aprobada el 6 de diciembre de 2026. La capa delantera se refinó después (ver «Refinamiento de la capa delantera»).
+
 **Origen:** paquete `DOLLITUDE_PEINADO_SOFI.zip`. Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el canal alfa y la escala de grises coinciden con su `validacion.json`. Recuadros útiles: trasera x 69–1530, y 238–2786; delantera x 55–1543, y 249–2653. Es el peinado inicial de Sofi. Los peinados anteriores no cambiaron (verificado con SHA-256).
 
 **Verificado:**
@@ -62,3 +67,22 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 **Observaciones (no bloquean):**
 - Ropa: por el volumen, la melena tapa las mangas de las chaquetas (se ven como chalecos) y casi todo el bolso. Es el orden de capas actual; no se cambió.
 - Aretes: los aros se ven completos por delante; las estrellas y las gotas quedan casi ocultas (orden de capas conservado, según lo acordado).
+
+### Refinamiento de la capa delantera (paquete `DOLLITUDE_PEINADOS_BOB_Y_RIZOS.zip`)
+
+- Solo cambia `front.webp`: SHA-256 anterior `c88da5b04b511f7f…`, nuevo `c880bf60ec7c0347…`; ambos coinciden con `validacion.json`. `back.webp` no cambió.
+- La capa delantera es idéntica por encima de y = 1170 (coronilla, raya, sienes y rostro). Desde ahí se estrecha hacia los lados; su cobertura a la altura del torso baja alrededor de la mitad.
+- Verificado: las mangas de las chaquetas, los brazos, los brazaletes y los bolsos ahora se ven completos con las cuatro muñecas y los ocho tintes. El paso a la zona ajustada no deja cortes ni bandas a la altura de los hombros. Los ojos y las cejas no cambian. Maquillaje: 40 de 40 productos por muñeca en celular y escritorio.
+- Observación: las trencitas siguen siendo continuas desde la sien, pero por debajo de los hombros quedan más finas y menos marcadas que en la versión anterior (captura `03_trencitas_antes_despues`).
+
+## bob
+
+**Origen:** paquete `DOLLITUDE_PEINADOS_BOB_Y_RIZOS.zip`. Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el canal alfa y la escala de grises coinciden con su `validacion.json`. Recuadros útiles: trasera x 160–1440, y 245–1650; delantera x 150–1450, y 245–1580. Los peinados anteriores no cambiaron (verificado con SHA-256).
+
+**Verificado:**
+- Encaje con las cuatro cabezas: la raya central y la línea del cabello siguen la frente; las puntas curvadas terminan a la altura de los hombros, sin huecos en las sienes.
+- Ojos y cejas: completamente visibles en las cuatro muñecas, también con maquillaje aplicado.
+- Ocho tintes: mantienen el brillo y las luces del acabado pulido.
+- Accesorios: lentes en la cabeza, diadema, pasadores, pinza estrella y lentes de corazón quedan por encima del cabello. Ropa y bolsos se ven completos.
+- Aretes: los aros se ven parcialmente; las estrellas y las gotas quedan ocultas (orden de capas conservado, según lo acordado).
+- Zonas táctiles: 40 de 40 productos por muñeca en celular y escritorio, sin errores en la consola. Sin desplazamiento vertical.
