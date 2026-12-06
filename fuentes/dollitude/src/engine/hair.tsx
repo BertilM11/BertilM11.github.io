@@ -17,6 +17,7 @@ interface HairPaint {
   uid: string;
   color: HairColor;
   fill: string; // url del degradado
+  tex: string; // url de la textura de mechones
 }
 
 /* ---------- utilidades ---------- */
@@ -93,6 +94,7 @@ function Mass({ c, d, outline = true }: { c: HairPaint; d: string; outline?: boo
   return (
     <g>
       <path d={d} fill={c.fill} />
+      <path d={d} fill={c.tex} />
       {outline && <path d={d} fill="none" stroke={c.color.shade} strokeWidth="1.3" strokeOpacity="0.8" />}
     </g>
   );
@@ -320,9 +322,22 @@ const HAIR_DEFS: Record<string, HairDef> = {
 
 export const HAIR_SHAPES = Object.keys(HAIR_DEFS);
 
+/** Textura de mechones finos (brillo y sombra) para dar sensación de pelo. */
+function HairTexture({ id, color }: { id: string; color: HairColor }) {
+  return (
+    <pattern id={id} width="18" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(4)">
+      <path d="M2,0 C5,15 0,30 3,45 S4,60 2,60" stroke={color.shine} strokeOpacity="0.35" strokeWidth="1" fill="none" />
+      <path d="M8,0 C11,18 6,34 9,60" stroke={color.shade} strokeOpacity="0.45" strokeWidth="1.2" fill="none" />
+      <path d="M13,0 C15,20 12,40 14,60" stroke={color.shine} strokeOpacity="0.2" strokeWidth="0.8" fill="none" />
+      <path d="M16,0 C17,16 15,30 17,60" stroke={color.shade} strokeOpacity="0.3" strokeWidth="0.8" fill="none" />
+    </pattern>
+  );
+}
+
 function HairGradient({ uid, color }: { uid: string; color: HairColor }) {
   return (
     <defs>
+      <HairTexture id={`${uid}-hairTexB`} color={color} />
       <linearGradient id={`${uid}-hair`} x1="0" x2="0.3" y1="0" y2="1" gradientUnits="objectBoundingBox">
         <stop offset="0" stopColor={color.shine} />
         <stop offset="0.18" stopColor={color.base} />
@@ -336,7 +351,7 @@ function HairGradient({ uid, color }: { uid: string; color: HairColor }) {
 export function HairBack({ uid, shape, color }: { uid: string; shape: string; color: HairColor }) {
   const def = HAIR_DEFS[shape] ?? HAIR_DEFS['waves-long'];
   if (!def.back) return null;
-  const c: HairPaint = { uid, color, fill: `url(#${uid}-hair)` };
+  const c: HairPaint = { uid, color, fill: `url(#${uid}-hair)`, tex: `url(#${uid}-hairTexB)` };
   return (
     <g data-layer="hairBack">
       <HairGradient uid={uid} color={color} />
@@ -347,10 +362,11 @@ export function HairBack({ uid, shape, color }: { uid: string; shape: string; co
 
 export function HairFront({ uid, shape, color }: { uid: string; shape: string; color: HairColor }) {
   const def = HAIR_DEFS[shape] ?? HAIR_DEFS['waves-long'];
-  const c: HairPaint = { uid, color, fill: `url(#${uid}-hairF)` };
+  const c: HairPaint = { uid, color, fill: `url(#${uid}-hairF)`, tex: `url(#${uid}-hairTexF)` };
   return (
     <g data-layer="hairFront">
       <defs>
+        <HairTexture id={`${uid}-hairTexF`} color={color} />
         <linearGradient id={`${uid}-hairF`} x1="0" x2="0.2" y1="0" y2="1">
           <stop offset="0" stopColor={color.shine} />
           <stop offset="0.25" stopColor={color.base} />

@@ -4,6 +4,8 @@ import { sfx } from '../audio/sfx';
 import { Icon } from '../components/Icon';
 import { HairThumb, ItemThumb, ProductSwatch } from '../components/Thumbs';
 import { Coins, Modal, ScreenHeader, useToast } from '../components/ui';
+import { Scene, type SceneName } from '../components/Scene';
+import { Sheet, Stage } from '../components/Stage';
 import { HAIR_COLORS, HAIR_STYLES, MAKEUP_PRODUCTS, MAKEUP_TOOLS } from '../data/beauty';
 import { CATALOG, ITEM_BY_ID } from '../data/catalog';
 import type { Character, CharacterLook, StoreId } from '../data/types';
@@ -117,7 +119,8 @@ export function Shop({ initialStore }: { initialStore?: StoreId }) {
   );
 
   return (
-    <div className="page shop">
+    <div className="game-screen shop">
+      <Scene name={store ? (`store-${store}` as SceneName) : 'mall'} dim={store ? 0.4 : 0.25} />
       <ScreenHeader
         title={storeDef ? storeDef.name : 'Compras'}
         icon="bag"
@@ -132,92 +135,23 @@ export function Shop({ initialStore }: { initialStore?: StoreId }) {
 
       {!store ? (
         <div className="mall">
-          <div className="boutique glass" aria-hidden="true">
-            <svg viewBox="0 0 600 340" className="boutique-art">
-              <defs>
-                <linearGradient id="bq-floor" x1="0" x2="0" y1="0" y2="1">
-                  <stop offset="0" stopColor="#5b2350" />
-                  <stop offset="1" stopColor="#f3b6d6" />
-                </linearGradient>
-                <filter id="bq-glow">
-                  <feGaussianBlur stdDeviation="4" result="b" />
-                  <feMerge>
-                    <feMergeNode in="b" />
-                    <feMergeNode in="SourceGraphic" />
-                  </feMerge>
-                </filter>
-              </defs>
-              <rect width="600" height="340" fill="#2a0f2b" />
-              <path d="M0,250 L600,250 L600,340 L0,340 Z" fill="url(#bq-floor)" opacity="0.6" />
-              <path d="M150,30 Q300,0 450,30" stroke="#ffb3e0" strokeWidth="4" fill="none" filter="url(#bq-glow)" />
-              {[40, 470].map((x) => (
-                <g key={x}>
-                  <rect x={x} y="70" width="90" height="170" rx="8" fill="#3d1640" stroke="#ff9ad2" strokeOpacity="0.5" />
-                  <line x1={x + 6} y1="90" x2={x + 84} y2="90" stroke="#e6c6ee" strokeWidth="3" />
-                  {[0, 1, 2, 3, 4].map((k) => (
-                    <path key={k} d={`M${x + 12 + k * 15},90 l-6,60 l18,0 Z`} fill={['#f49ac6', '#f3d6e6', '#b79be0', '#e25aa0', '#ffffff'][k]} opacity="0.9" />
-                  ))}
-                  <rect x={x + 10} y="180" width="70" height="8" fill="#e6c6ee" opacity="0.7" />
-                  <rect x={x + 16} y="160" width="20" height="20" rx="4" fill="#f49ac6" />
-                  <rect x={x + 50} y="164" width="22" height="16" rx="4" fill="#d7d0e3" />
-                </g>
-              ))}
-              <ellipse cx="300" cy="262" rx="110" ry="22" fill="#e8c6dc" />
-              <rect x="200" y="200" width="200" height="62" rx="10" fill="#f6d9ea" />
-              <rect x="200" y="200" width="200" height="14" rx="7" fill="#fff" opacity="0.7" />
-              <g filter="url(#bq-glow)" stroke="#ff7bc4" strokeWidth="4" fill="none">
-                <path d="M265,120 h70 l-6,58 h-58 Z" />
-                <path d="M282,120 v-10 a18,18 0 0 1 36,0 v10" />
-                <path d="M300,136 l5,10 11,1 -8,8 2,11 -10,-6 -10,6 2,-11 -8,-8 11,-1 Z" strokeWidth="3" />
-              </g>
-            </svg>
-          </div>
-          <div className="store-list">
-            {STORES.map((s) => (
-              <button key={s.id} className="store-btn glass" onClick={() => (sfx.play('tap'), setStore(s.id), setCat('Todo'))}>
-                <Icon name={s.icon} size={30} strokeWidth={1.5} />
-                <span>
-                  <b>{s.name}</b>
-                  <small>{s.blurb}</small>
-                </span>
-              </button>
-            ))}
-          </div>
+          {STORES.map((s) => (
+            <button key={s.id} className="storefront glass" onClick={() => (sfx.play('tap'), setStore(s.id), setCat('Todo'))}>
+              <span className="storefront-sign">
+                <Icon name={s.icon} size={34} strokeWidth={1.5} />
+              </span>
+              <b>{s.name}</b>
+              <small>{s.blurb}</small>
+            </button>
+          ))}
         </div>
       ) : (
-        <div className="store">
-          <div className="tabs" role="tablist">
-            {cats.map((c) => (
-              <button key={c} role="tab" aria-selected={cat === c} className={`tab ${cat === c ? 'on' : ''}`} onClick={() => (sfx.play('tap'), setCat(c))}>
-                {c}
-              </button>
-            ))}
-          </div>
-          <div className="store-body">
-            <section className="catalog glass">
-              <div className="item-grid shop-grid">
-                {shown.map((e) => {
-                  const own = isOwned(state, e.line);
-                  const cart = inCart(e.line);
-                  const sel = fitting?.kind === e.line.kind && fitting.id === e.line.id;
-                  return (
-                    <button key={e.line.kind + e.line.id} className={`item-card ${sel ? 'on' : ''}`} onClick={() => (sfx.play('tap'), setFitting(e.line))} title={e.name}>
-                      {e.thumb(character, look)}
-                      <span className="item-name">{e.name}</span>
-                      <span className="price">{own ? 'Tuyo' : <Coins value={priceOf(e.line)} />}</span>
-                      {cart && <span className="badge-on"><Icon name="cart" size={12} /></span>}
-                    </button>
-                  );
-                })}
-              </div>
-            </section>
-            <aside className="fitting glass" aria-label="Probador">
-              <h2 className="catalog-title">Probador</h2>
-              <div className="fitting-doll">
-                <Doll character={character} look={preview} view={faceView ? 'face' : 'full'} />
-              </div>
+        <div className="game-body">
+          <Stage className="fitting" sparkleKey={fitting ? fitting.kind + fitting.id : ''} label="Probador">
+            <Doll character={character} look={preview} view={faceView ? 'face' : 'full'} className={faceView ? 'face-doll' : 'stage-doll'} animated={!faceView} />
+            <div className="fitting-info glass">
               {fittingEntry && fitting ? (
-                <div className="fitting-info">
+                <>
                   <b>{fittingEntry.name}</b>
                   <Coins value={priceOf(fitting)} />
                   {isOwned(state, fitting) ? (
@@ -231,12 +165,40 @@ export function Shop({ initialStore }: { initialStore?: StoreId }) {
                       <Icon name="cart" size={18} /> Añadir al carrito
                     </button>
                   )}
-                </div>
+                </>
               ) : (
-                <p className="muted">Toca un producto para probárselo a {character.name}.</p>
+                <span className="muted">Probador: toca un producto para probárselo a {character.name}.</span>
               )}
-            </aside>
-          </div>
+            </div>
+          </Stage>
+          <Sheet title="Catálogo">
+            <div className="tabs" role="tablist">
+              {cats.map((c) => (
+                <button key={c} role="tab" aria-selected={cat === c} className={`tab ${cat === c ? 'on' : ''}`} onClick={() => (sfx.play('tap'), setCat(c))}>
+                  {c}
+                </button>
+              ))}
+            </div>
+            <div className="carousel">
+              {shown.map((e) => {
+                const own = isOwned(state, e.line);
+                const cart = inCart(e.line);
+                const sel = fitting?.kind === e.line.kind && fitting.id === e.line.id;
+                return (
+                  <button key={e.line.kind + e.line.id} className={`item-card ${sel ? 'on' : ''}`} onClick={() => (sfx.play('tap'), setFitting(e.line))} title={e.name}>
+                    {e.thumb(character, look)}
+                    <span className="item-name">{e.name}</span>
+                    <span className="price">{own ? 'Tuyo' : <Coins value={priceOf(e.line)} />}</span>
+                    {cart && (
+                      <span className="badge-on">
+                        <Icon name="cart" size={12} />
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          </Sheet>
         </div>
       )}
 

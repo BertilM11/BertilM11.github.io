@@ -1,0 +1,91 @@
+import { render } from '@testing-library/react';
+import { describe, expect, it } from 'vitest';
+import { CHARACTERS } from '../src/data/characters';
+import { createRegistry, K, keyOf } from '../src/engine/assets';
+import { Doll } from '../src/engine/Doll';
+import { buildInventory, inventoryStatus, MASK_NAMES, USED_MASKS } from '../src/engine/inventory';
+
+const P = (k: string, ext = 'webp') => `/x/assets-premium/${k}.${ext}`;
+
+describe('registro de recursos premium', () => {
+  it('convierte rutas en claves', () => {
+    expect(keyOf('../../assets-premium/items/top-heart-cami.webp')).toBe('items/top-heart-cami');
+    expect(keyOf('C:\\a\\assets-premium\\hair\\bob\\front.png')).toBe('hair/bob/front');
+    expect(keyOf('/otra/carpeta/x.webp')).toBeNull();
+  });
+
+  it('prefiere AVIF > WebP > PNG, aplica variantes por personaje y cajas del .json', () => {
+    const r = createRegistry(
+      {
+        [P('items/a', 'png')]: 'a.png',
+        [P('items/a', 'webp')]: 'a.webp',
+        [P('items/a@lia')]: 'a-lia.webp',
+        [P('items/b')]: 'b.webp',
+      },
+      { [P('items/b', 'json')]: { box: { x: 0.1, y: 0.2, w: 0.3, h: 0.4 } } },
+    );
+    expect(r.get('items/a')?.src).toBe('a.webp');
+    expect(r.get('items/a', 'lia')?.src).toBe('a-lia.webp');
+    expect(r.get('items/a', 'nina')?.src).toBe('a.webp');
+    expect(r.get('items/b')?.box).toEqual({ x: 0.1, y: 0.2, w: 0.3, h: 0.4 });
+    expect(r.get('items/a')?.box).toEqual({ x: 0, y: 0, w: 1, h: 1 });
+    expect(r.has('items/zzz')).toBe(false);
+  });
+});
+
+describe('motor con arte premium', () => {
+  const c = CHARACTERS[0];
+  const reg = createRegistry({
+    [P(K.body(c.id))]: 'body.webp',
+    [P(K.head(c.id))]: 'head.webp',
+    [P(K.hairFront('waves-long'))]: 'hf.webp',
+    [P(K.hairBack('waves-long'))]: 'hb.webp',
+    [P(K.item('top-butterfly-cami'))]: 'top.webp',
+    [P(K.mask(c.id, 'lips'))]: 'lips.webp',
+  });
+
+  it('usa las capas PNG/WebP cuando existen y el vector como respaldo', () => {
+    const { container } = render(<Doll character={c} look={c.defaultLook} registry={reg} />);
+    const premiumLayers = [...container.querySelectorAll('[data-premium] ')].map((e) => e.getAttribute('data-layer')).filter(Boolean);
+    expect(premiumLayers).toEqual(expect.arrayContaining(['hairBack', 'body', 'top', 'head', 'hairFront']));
+    expect(container.querySelector('image[href="top.webp"]')).not.toBeNull();
+    // la blusa premium reemplaza a la vectorial; el pantalón sigue siendo vectorial
+    expect(container.querySelectorAll('[data-layer="top"]').length).toBe(1);
+    expect(container.querySelector('[data-layer="bottom"]:not([data-premium])')).not.toBeNull();
+  });
+
+  it('tiñe el pelo con el color elegido y respeta el orden de profundidad', () => {
+    const { container } = render(<Doll character={c} look={{ ...c.defaultLook, hair: { style: 'waves-long', color: 'pink' } }} registry={reg} />);
+    expect(container.querySelector('feFlood')?.getAttribute('flood-color')).toBe('#f08cc0');
+    const order = [...container.querySelectorAll('[data-layer]')].map((e) => e.getAttribute('data-layer'));
+    expect(order.indexOf('hairBack')).toBeLessThan(order.indexOf('body'));
+    expect(order.indexOf('body')).toBeLessThan(order.indexOf('top'));
+    expect(order.indexOf('head')).toBeLessThan(order.indexOf('hairFront'));
+  });
+
+  it('aplica maquillaje con máscaras sobre la cabeza premium y crea zonas táctiles', () => {
+    const look = { ...c.defaultLook, makeup: { lipstick: { productId: 'lip-cherry', color: '#c41c3b', intensity: 1 } } };
+    const { container } = render(<Doll character={c} look={look} registry={reg} view="face" onZonePointer={() => {}} />);
+    const masked = container.querySelector('[data-layer="makeup"] rect[mask]');
+    expect(masked?.getAttribute('fill')).toBe('#c41c3b');
+    expect(Number(masked?.getAttribute('opacity'))).toBeCloseTo(0.95);
+    expect(container.querySelector('[data-zone="lips"] ellipse')).not.toBeNull();
+    // sin rostro vectorial cuando hay cabeza premium
+    expect(container.querySelector('[data-zone="eyes"] circle')).toBeNull();
+  });
+});
+
+describe('inventario de recursos', () => {
+  const inv = buildInventory();
+  it('no repite archivos y cubre todas las máscaras que usa el motor', () => {
+    expect(new Set(inv.map((e) => e.file)).size).toBe(inv.length);
+    for (const m of USED_MASKS) expect(MASK_NAMES).toContain(m);
+  });
+  it('cuenta lo cargado frente a lo requerido', () => {
+    const empty = inventoryStatus(createRegistry({}));
+    expect(empty.present).toBe(0);
+    expect(empty.required).toBe(inv.filter((e) => e.required).length);
+    const one = inventoryStatus(createRegistry({ [P('scenes/wardrobe')]: 'w.webp' }));
+    expect(one.present).toBe(1);
+  });
+});

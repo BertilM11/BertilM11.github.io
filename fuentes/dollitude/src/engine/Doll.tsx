@@ -1,39 +1,17 @@
-import { useId, type PointerEvent as RPointerEvent } from 'react';
+import { useId, type PointerEvent as RPointerEvent, type ReactNode } from 'react';
 import { HAIR_COLOR_BY_ID, HAIR_STYLE_BY_ID } from '../data/beauty';
 import { ITEM_BY_ID } from '../data/catalog';
-import type { Character, CharacterLook, ClothingItem, Slot } from '../data/types';
+import type { Character, CharacterLook, ClothingItem, MakeupType, Slot } from '../data/types';
+import { K, makeupMaskName, type Registry } from './assets';
+import { premium } from './premium';
 import { Basics, BodyBase, HeadBase, Hands } from './Body';
 import { ItemLayer } from './clothes';
 import { Face } from './Face';
 import { HairBack, HairFront } from './hair';
 import { GlobalDefs } from './paint';
+import { MaskedPaint, RasterImage, TintedRaster, ZoneHits, type MakeupBlend } from './RasterLayer';
 
-/**
- * Orden de superposición (de atrás hacia delante). Documentado también en
- * docs/ARQUITECTURA.md y ASSETS_REQUIRED.md.
- */
-export const LAYER_ORDER = [
-  'hairBack',
-  'body',
-  'basics',
-  'shoes(bajo pantalón ancho)',
-  'bottom',
-  'shoes(sobre pierna/falda)',
-  'top',
-  'dress',
-  'belt',
-  'necklace',
-  'jacket',
-  'hands+nails',
-  'bracelet',
-  'bag',
-  'head',
-  'face+makeup',
-  'earrings',
-  'hairFront',
-  'hairAccessory',
-  'glasses',
-] as const;
+export { DEPTH, LAYER_ORDER } from './depth';
 
 export type DollView = 'full' | 'face' | 'portrait';
 
@@ -43,36 +21,122 @@ const VIEWBOX: Record<DollView, string> = {
   portrait: '40 20 320 400',
 };
 
+/** Modo de fusión e intensidad de cada cosmético sobre su máscara. */
+const MAKEUP_PAINT: Record<Exclude<MakeupType, 'nails'>, { blend: MakeupBlend; base: number; gain: number; white?: boolean }> = {
+  eyeshadow: { blend: 'multiply', base: 0.15, gain: 0.8 },
+  blush: { blend: 'multiply', base: 0.12, gain: 0.6 },
+  highlighter: { blend: 'screen', base: 0.2, gain: 0.75 },
+  brows: { blend: 'multiply', base: 0.45, gain: 0.55 },
+  lipstick: { blend: 'normal', base: 0.25, gain: 0.7 },
+  gloss: { blend: 'screen', base: 0.3, gain: 0.7, white: true },
+  eyeliner: { blend: 'normal', base: 0.4, gain: 0.6 },
+  lashes: { blend: 'normal', base: 0.6, gain: 0.4 },
+};
+const MAKEUP_ORDER: Array<Exclude<MakeupType, 'nails'>> = ['eyeshadow', 'blush', 'highlighter', 'brows', 'lipstick', 'gloss', 'eyeliner', 'lashes'];
+
 interface DollProps {
   character: Character;
   look: CharacterLook;
   view?: DollView;
   className?: string;
   title?: string;
+  /** Respiración suave e iluminación de contorno. */
+  animated?: boolean;
+  /** Registro de recursos (se puede inyectar en pruebas). */
+  registry?: Registry;
   /** Para el estudio de maquillaje: zona tocada. */
   onZonePointer?: (zone: string, e: RPointerEvent<SVGSVGElement>) => void;
 }
 
-function item(look: CharacterLook, slot: Slot): ClothingItem | undefined {
+function itemOf(look: CharacterLook, slot: Slot): ClothingItem | undefined {
   const id = look.outfit[slot];
   return id ? ITEM_BY_ID[id] : undefined;
 }
 
-export function Doll({ character, look, view = 'full', className, title, onZonePointer }: DollProps) {
+export function Doll({ character, look, view = 'full', className, title, animated, registry = premium, onZonePointer }: DollProps) {
   const uid = 'd' + useId().replace(/[^a-zA-Z0-9]/g, '');
+  const cid = character.id;
   const face = character.face;
   const hairStyle = HAIR_STYLE_BY_ID[look.hair.style] ?? HAIR_STYLE_BY_ID['waves-long'];
   const hairColor = HAIR_COLOR_BY_ID[look.hair.color] ?? HAIR_COLOR_BY_ID['chestnut'];
-  const L = (slot: Slot) => {
-    const it = item(look, slot);
-    return it ? <ItemLayer key={slot} uid={uid} item={it} /> : null;
+
+  /* ---- capas de objetos: premium si existe, si no vectorial ---- */
+  const itemLayer = (it: ClothingItem | undefined, layerName: string) => {
+    if (!it) return null;
+    const a = registry.get(K.item(it.id), cid);
+    return a ? <RasterImage key={it.id} asset={a} layer={layerName} /> : <ItemLayer key={it.id} uid={uid} item={it} />;
   };
-  const dress = item(look, 'dress');
-  const bottom = dress ? undefined : item(look, 'bottom');
-  const top = dress ? undefined : item(look, 'top');
+  const dress = itemOf(look, 'dress');
+  const bottom = dress ? undefined : itemOf(look, 'bottom');
+  const top = dress ? undefined : itemOf(look, 'top');
   const fit = bottom?.art.kind === 'vector' ? bottom.art.params?.fit : undefined;
   const shoesUnder = bottom?.art.kind === 'vector' && bottom.art.shape === 'pants' && fit !== 'skinny';
+
+  const backs: ReactNode[] = (['jacket', 'bag'] as Slot[])
+    .map((s) => itemOf(look, s))
+    .filter((it): it is ClothingItem => !!it)
+    .map((it) => {
+      const a = registry.get(K.itemBack(it.id), cid);
+      return a ? <RasterImage key={`${it.id}-back`} asset={a} layer="itemBack" /> : null;
+    });
+
+  /* ---- pelo ---- */
+  const hairBackAsset = registry.get(K.hairBack(hairStyle.id), cid);
+  const hairFrontAsset = registry.get(K.hairFront(hairStyle.id), cid);
+  const hairShine = registry.get(K.hairShine(hairStyle.id), cid);
+  const hairBack = hairBackAsset ? (
+    <TintedRaster uid={uid} asset={hairBackAsset} color={hairColor.base} layer="hairBack" />
+  ) : (
+    <HairBack uid={uid} shape={hairStyle.shape} color={hairColor} />
+  );
+  const hairFront = hairFrontAsset ? (
+    <g>
+      <TintedRaster uid={uid} asset={hairFrontAsset} color={hairColor.base} layer="hairFront" />
+      {hairShine && <RasterImage asset={hairShine} style={{ mixBlendMode: 'screen' }} />}
+    </g>
+  ) : (
+    <HairFront uid={uid} shape={hairStyle.shape} color={hairColor} />
+  );
+
+  /* ---- cuerpo, manos y cabeza ---- */
+  const bodyAsset = registry.get(K.body(cid));
+  const underwear = registry.get(K.underwear(), cid);
+  const handsAsset = registry.get(K.hands(cid));
+  const nailsMask = registry.get(K.nailsMask(cid));
+  const headAsset = registry.get(K.head(cid));
   const nails = look.makeup.nails;
+
+  const handsLayer = handsAsset ? (
+    <g>
+      <RasterImage asset={handsAsset} layer="hands" />
+      {nails && nailsMask && <MaskedPaint uid={uid} mask={nailsMask} color={nails.color} opacity={0.55 + nails.intensity * 0.45} layer="nails" />}
+      {nails && nails.variant && registry.get(K.nailDesign(nails.variant), cid) && <RasterImage asset={registry.get(K.nailDesign(nails.variant), cid)!} layer="nails" />}
+    </g>
+  ) : (
+    <Hands uid={uid} face={face} nailColor={nails ? nails.color : undefined} />
+  );
+
+  const headLayer = headAsset ? (
+    <g>
+      <RasterImage asset={headAsset} layer="head" />
+      <g data-layer="makeup">
+        {MAKEUP_ORDER.map((type) => {
+          const m = look.makeup[type];
+          if (!m) return null;
+          const mask = registry.get(K.mask(cid, makeupMaskName(type, m.variant)));
+          if (!mask) return null;
+          const cfg = MAKEUP_PAINT[type];
+          return <MaskedPaint key={type} uid={uid} mask={mask} color={cfg.white ? '#ffffff' : m.color} opacity={cfg.base + m.intensity * cfg.gain} blend={cfg.blend} />;
+        })}
+      </g>
+      {onZonePointer && <ZoneHits zones={headAsset.meta.zones} />}
+    </g>
+  ) : (
+    <g>
+      <HeadBase uid={uid} face={face} />
+      <Face uid={uid} face={face} makeup={look.makeup} />
+    </g>
+  );
 
   const handlePointer = (e: RPointerEvent<SVGSVGElement>) => {
     if (!onZonePointer) return;
@@ -84,36 +148,37 @@ export function Doll({ character, look, view = 'full', className, title, onZoneP
   return (
     <svg
       viewBox={VIEWBOX[view]}
-      className={className}
+      className={`doll ${animated ? 'doll-animated' : ''} ${className ?? ''}`}
       role="img"
-      aria-label={title ?? `${character.name}`}
+      aria-label={title ?? character.name}
       onPointerDown={onZonePointer ? handlePointer : undefined}
       onPointerMove={onZonePointer ? (e) => e.buttons && handlePointer(e) : undefined}
       preserveAspectRatio="xMidYMid meet"
+      data-premium-count={registry.keys().length}
     >
       <GlobalDefs uid={uid} />
-      <HairBack uid={uid} shape={hairStyle.shape} color={hairColor} />
-      <BodyBase uid={uid} face={face} />
-      <Basics uid={uid} />
-      {shoesUnder && L('shoes')}
-      {bottom && <ItemLayer uid={uid} item={bottom} />}
-      {!shoesUnder && L('shoes')}
-      {top && <ItemLayer uid={uid} item={top} />}
-      {dress && <ItemLayer uid={uid} item={dress} />}
-      {L('belt')}
-      {L('necklace')}
-      {L('jacket')}
-      <g data-zone="nails">
-        <Hands uid={uid} face={face} nailColor={nails ? nails.color : undefined} />
+      <g className="doll-body">
+        {hairBack}
+        {backs}
+        {bodyAsset ? <RasterImage asset={bodyAsset} layer="body" /> : <BodyBase uid={uid} face={face} />}
+        {underwear ? <RasterImage asset={underwear} layer="basics" /> : <Basics uid={uid} />}
+        {shoesUnder && itemLayer(itemOf(look, 'shoes'), 'shoes')}
+        {itemLayer(bottom, 'bottom')}
+        {!shoesUnder && itemLayer(itemOf(look, 'shoes'), 'shoes')}
+        {itemLayer(top, 'top')}
+        {itemLayer(dress, 'dress')}
+        {itemLayer(itemOf(look, 'belt'), 'belt')}
+        {itemLayer(itemOf(look, 'necklace'), 'necklace')}
+        {itemLayer(itemOf(look, 'jacket'), 'jacket')}
+        <g data-zone="nails">{handsLayer}</g>
+        {itemLayer(itemOf(look, 'bracelet'), 'bracelet')}
+        {itemLayer(itemOf(look, 'bag'), 'bag')}
+        {headLayer}
+        {itemLayer(itemOf(look, 'earrings'), 'earrings')}
+        {hairFront}
+        {itemLayer(itemOf(look, 'hairAccessory'), 'hairAccessory')}
+        {itemLayer(itemOf(look, 'glasses'), 'glasses')}
       </g>
-      {L('bracelet')}
-      {L('bag')}
-      <HeadBase uid={uid} face={face} />
-      <Face uid={uid} face={face} makeup={look.makeup} />
-      {L('earrings')}
-      <HairFront uid={uid} shape={hairStyle.shape} color={hairColor} />
-      {L('hairAccessory')}
-      {L('glasses')}
     </svg>
   );
 }

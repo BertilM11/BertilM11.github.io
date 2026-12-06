@@ -5,6 +5,7 @@ import { Icon } from '../components/Icon';
 import { Modal, ScreenHeader, useToast } from '../components/ui';
 import { CHARACTER_BY_ID } from '../data/characters';
 import { Doll } from '../engine/Doll';
+import { Scene } from '../components/Scene';
 import { useGame } from '../state/store';
 
 export function Favorites() {
@@ -15,7 +16,8 @@ export function Favorites() {
   const [deleting, setDeleting] = useState<string | null>(null);
 
   return (
-    <div className="page">
+    <div className="game-screen">
+      <Scene name="wardrobe" dim={0.6} />
       <ScreenHeader title="Conjuntos favoritos" icon="heart" onBack={() => go('home')} />
       {state.favorites.length === 0 ? (
         <div className="empty glass">
@@ -26,7 +28,7 @@ export function Favorites() {
           </button>
         </div>
       ) : (
-        <div className="fav-grid">
+        <div className="fav-grid snap-row">
           {state.favorites.map((f) => {
             const c = CHARACTER_BY_ID[f.characterId];
             return (

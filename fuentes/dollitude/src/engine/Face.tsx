@@ -3,12 +3,12 @@ import { seeded } from './geometry';
 import { mix, shade } from './paint';
 
 /* Ojo izquierdo (del espectador). El derecho se dibuja reflejado. */
-const EYE_WHITE = 'M122,213 C137,199 173,198 187,233 C170,247 141,245 122,213 Z';
-const LID_LINE = 'M118,212 C136,197 174,195 189,234';
-const CREASE = 'M120,200 C140,181 178,181 193,214';
+const EYE_WHITE = 'M120,214 C137,203 172,201 188,232 C170,243 140,242 120,214 Z';
+const LID_LINE = 'M116,213 C135,200 174,198 190,233';
+const CREASE = 'M118,203 C138,186 178,185 194,216';
 const SHADOW_ZONE = 'M114,212 C130,176 182,170 196,226 C188,204 174,196 156,196 C138,196 124,202 114,212 Z';
 const BROW = 'M114,190 C126,169 160,160 189,177 C188,182 186,184 183,184 C160,172 135,175 114,190 Z';
-const LOWER_LID = 'M124,218 C140,244 168,247 186,234';
+const LOWER_LID = 'M122,218 C140,241 168,244 187,234';
 
 export const UPPER_LIP =
   'M171,296 C179,285 191,281 200,289 C209,281 221,285 229,296 C217,300 208,301 200,301 C192,301 183,300 171,296 Z';
@@ -25,8 +25,8 @@ function lashClumps(count: number, length: number): string {
   let d = '';
   for (let i = 0; i < count; i++) {
     const t = 0.02 + (0.5 * i) / Math.max(1, count - 1);
-    const x = bezier(t, 118, 136, 174, 189);
-    const y = bezier(t, 212, 197, 195, 234);
+    const x = bezier(t, 116, 135, 174, 190);
+    const y = bezier(t, 213, 200, 198, 233);
     const outer = 1 - t / 0.52;
     const len = length * (0.55 + outer * 0.6);
     const ang = (-168 + (t / 0.52) * 72) * (Math.PI / 180);
@@ -83,6 +83,7 @@ function Eye({ uid, face, makeup, side }: EyeProps) {
       {shadow && shadow.variant === 'shimmer' && (
         <path d={SHADOW_ZONE} fill={`url(#${uid}-shimmer)`} opacity={shadow.intensity} />
       )}
+      <path d="M116,213 C134,186 178,184 194,224 C182,200 140,198 116,213 Z" fill={face.skinShade} opacity="0.35" filter={`url(#${uid}-soft2)`} />
       <path d={CREASE} stroke={face.skinShade} strokeWidth="1.6" fill="none" opacity="0.8" />
       {/* globo ocular */}
       <path d={EYE_WHITE} fill="#fbf6f8" />
@@ -90,13 +91,14 @@ function Eye({ uid, face, makeup, side }: EyeProps) {
         <circle cx="157" cy="226" r="18.5" fill={`url(#${uid}-iris-${side})`} />
         <circle cx="157" cy="226" r="18.5" fill="none" stroke={shade(face.iris, -0.7)} strokeWidth="1.6" />
         <circle cx="157" cy="227" r="8" fill="#120a0f" />
-        <path d="M118,212 C136,197 174,195 189,234 L189,222 C172,206 140,204 118,214 Z" fill="#3b1c2c" opacity="0.35" />
+        <path d="M116,213 C135,200 174,198 190,233 L190,220 C172,208 140,207 116,216 Z" fill="#3b1c2c" opacity="0.42" />
+        <path d="M120,214 C140,236 170,240 188,232" stroke="#000" strokeOpacity="0.08" strokeWidth="5" fill="none" />
         <circle cx="149" cy="218" r="5" fill="#fff" />
         <circle cx="165" cy="233" r="2.2" fill="#fff" opacity="0.85" />
       </g>
       {/* línea del párpado (base de muñeca) */}
       <path d={LID_LINE} stroke="#1d0f17" strokeWidth={3.6 + linerI * 2.4} fill="none" strokeLinecap="round" />
-      <path d="M121,210 L110,203 L122,215 Z" fill="#1d0f17" />
+      <path d="M119,211 L106,203 L120,216 Z" fill="#1d0f17" />
       <path d={LOWER_LID} stroke={face.skinShade} strokeWidth="1.2" fill="none" opacity="0.9" />
       {/* delineador */}
       {liner && (
@@ -153,6 +155,21 @@ export function Face({ uid, face, makeup }: FaceProps) {
           <stop offset="1" stopColor="#000" stopOpacity="0.25" />
         </linearGradient>
       </defs>
+      {/* volumen del rostro (provisional): sienes, pómulos, mandíbula, puente nasal */}
+      <g filter={`url(#${uid}-soft)`} opacity="0.5">
+        <path d="M104,250 C116,284 138,300 160,306 C142,290 124,272 116,246 Z" fill={face.skinShade} />
+        <path d="M296,250 C284,284 262,300 240,306 C258,290 276,272 284,246 Z" fill={face.skinShade} />
+        <ellipse cx="200" cy="334" rx="40" ry="8" fill={face.skinShade} />
+        <ellipse cx="110" cy="170" rx="12" ry="40" fill={face.skinShade} opacity="0.6" />
+        <ellipse cx="290" cy="170" rx="12" ry="40" fill={face.skinShade} opacity="0.6" />
+      </g>
+      <g filter={`url(#${uid}-soft)`} opacity="0.55">
+        <ellipse cx="200" cy="150" rx="40" ry="20" fill={face.skinLight} />
+        <ellipse cx="200" cy="322" rx="12" ry="5" fill={face.skinLight} />
+        <ellipse cx="150" cy="252" rx="20" ry="8" fill={face.skinLight} />
+        <ellipse cx="250" cy="252" rx="20" ry="8" fill={face.skinLight} />
+      </g>
+      <path d="M192,236 C190,250 189,262 190,268 M208,236 C210,250 211,262 210,268" stroke={face.skinShade} strokeWidth="4" opacity="0.28" fill="none" filter={`url(#${uid}-soft2)`} />
       {/* rubor */}
       <g data-zone="cheeks">
         <ellipse cx="136" cy="270" rx="34" ry="24" fill="transparent" />
@@ -207,6 +224,7 @@ export function Face({ uid, face, makeup }: FaceProps) {
       {/* labios */}
       <g data-zone="lips" transform={`translate(200 300) scale(${face.lipScale}) translate(-200 -300)`}>
         <path d="M168,298 C186,305 214,305 232,298" stroke={face.skinShade} strokeWidth="5" opacity="0.25" fill="none" filter={`url(#${uid}-soft2)`} />
+        <ellipse cx="200" cy="328" rx="18" ry="4" fill={face.skinShade} opacity="0.35" filter={`url(#${uid}-soft2)`} />
         <path d={UPPER_LIP} fill={shade(lipColor, -0.08)} />
         <path d={LOWER_LIP} fill={lipColor} />
         <path d={UPPER_LIP} fill={`url(#${uid}-lipShade)`} />

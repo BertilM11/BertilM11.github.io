@@ -4,6 +4,8 @@ import { sfx } from '../audio/sfx';
 import { Icon } from '../components/Icon';
 import { NailDesign, ProductSwatch } from '../components/Thumbs';
 import { ScreenHeader, Slider, useToast } from '../components/ui';
+import { Scene } from '../components/Scene';
+import { Sheet } from '../components/Stage';
 import { MAKEUP_BY_ID, MAKEUP_PRODUCTS, MAKEUP_TOOLS } from '../data/beauty';
 import type { Character, MakeupState, MakeupType } from '../data/types';
 import { Doll } from '../engine/Doll';
@@ -86,7 +88,8 @@ export function MakeupStudio() {
   };
 
   return (
-    <div className="page makeup">
+    <div className="game-screen makeup">
+      <Scene name="makeup" dim={0.45} />
       <ScreenHeader
         title="Maquillaje"
         icon="brush"
@@ -97,24 +100,9 @@ export function MakeupStudio() {
           </button>
         }
       />
-      <div className="studio">
-        <nav className="rail" aria-label="Herramientas">
-          {MAKEUP_TOOLS.map((t) => (
-            <button
-              key={t.type}
-              className={`rail-btn ${toolType === t.type ? 'on' : ''}`}
-              onClick={() => (sfx.play('tap'), setToolType(t.type))}
-              aria-label={t.label}
-              title={t.label}
-            >
-              <Icon name={TOOL_ICON[t.type]} size={26} strokeWidth={1.5} />
-              <small>{t.label}</small>
-            </button>
-          ))}
-        </nav>
-
-        <section className={`stage face-stage glass ${compare ? 'comparing' : ''}`} ref={stageRef}>
-          <div className="stage-glow" />
+      <div className="game-body">
+        <section className={`stage face-stage ${compare ? 'comparing' : ''}`} ref={stageRef} aria-label={`Rostro de ${character.name}`}>
+          <div className="stage-light" aria-hidden="true" />
           {toolType === 'nails' && !compare ? (
             <NailsView character={character} makeup={look.makeup} onNail={(e) => applyAt('nails', e)} />
           ) : compare ? (
@@ -137,12 +125,27 @@ export function MakeupStudio() {
           {!compare && <p className="stage-hint">Toca o desliza sobre {ZONE_LABEL[tool.zone]}</p>}
         </section>
 
-        <section className="catalog glass">
-          <h2 className="catalog-title">{tool.label}</h2>
-          <div className="item-grid products">
+        <Sheet title={tool.label}>
+          <nav className="cats tools" aria-label="Herramientas">
+            {MAKEUP_TOOLS.map((t) => (
+              <button
+                key={t.type}
+                className={`cat ${toolType === t.type ? 'on' : ''}`}
+                onClick={() => (sfx.play('tap'), setToolType(t.type))}
+                aria-label={t.label}
+                aria-pressed={toolType === t.type}
+                title={t.label}
+              >
+                <Icon name={TOOL_ICON[t.type]} size={22} strokeWidth={1.6} />
+                <small>{t.label}</small>
+              </button>
+            ))}
+          </nav>
+          <div className="carousel products one-row">
             {owned.map((p) => (
               <button
                 key={p.id}
+               
                 className={`item-card ${productId === p.id ? 'on' : ''} ${layer?.productId === p.id ? 'applied' : ''}`}
                 onClick={() => (sfx.play('tap'), setSelected((s) => ({ ...s, [toolType]: p.id })))}
                 aria-pressed={productId === p.id}
@@ -153,32 +156,34 @@ export function MakeupStudio() {
               </button>
             ))}
             <button className="item-card more" onClick={() => go('shop', { store: 'beauty' })}>
-              <Icon name="plus" size={30} />
+              <Icon name="plus" size={28} />
               <span className="item-name">Más productos</span>
             </button>
           </div>
-          <Slider
-            label="Intensidad"
-            value={layer?.intensity ?? 0}
-            disabled={!layer}
-            onStart={() => dispatch({ type: 'makeupCheckpoint' })}
-            onChange={(v) => dispatch({ type: 'setMakeupIntensity', makeupType: toolType, intensity: v })}
-          />
-          <div className="tool-actions">
-            <button className="pill-btn" disabled={!hist.length} onClick={() => (dispatch({ type: 'undoMakeup' }), sfx.play('unequip'))}>
-              <Icon name="undo" size={16} /> Deshacer
-            </button>
-            <button className="pill-btn" disabled={!layer} onClick={() => (dispatch({ type: 'removeMakeup', makeupType: toolType }), sfx.play('unequip'))}>
-              <Icon name="minus" size={16} /> Quitar {tool.label.toLowerCase()}
-            </button>
-            <button className="pill-btn" onClick={() => (dispatch({ type: 'clearMakeup' }), sfx.play('whoosh'), toast('Rostro limpio'))}>
-              <Icon name="trash" size={16} /> Limpiar todo
-            </button>
-            <button className="pill-btn" onClick={() => (dispatch({ type: 'resetMakeup' }), sfx.play('sparkle'))}>
-              <Icon name="reset" size={16} /> Look original
-            </button>
+          <div className="controls">
+            <Slider
+              label="Intensidad"
+              value={layer?.intensity ?? 0}
+              disabled={!layer}
+              onStart={() => dispatch({ type: 'makeupCheckpoint' })}
+              onChange={(v) => dispatch({ type: 'setMakeupIntensity', makeupType: toolType, intensity: v })}
+            />
+            <div className="tool-actions">
+              <button className="pill-btn" aria-label="Deshacer" title="Deshacer" disabled={!hist.length} onClick={() => (dispatch({ type: 'undoMakeup' }), sfx.play('unequip'))}>
+                <Icon name="undo" size={16} /> <span className="lbl">Deshacer</span>
+              </button>
+              <button className="pill-btn" aria-label={`Quitar ${tool.label.toLowerCase()}`} title={`Quitar ${tool.label.toLowerCase()}`} disabled={!layer} onClick={() => (dispatch({ type: 'removeMakeup', makeupType: toolType }), sfx.play('unequip'))}>
+                <Icon name="minus" size={16} /> <span className="lbl">Quitar</span>
+              </button>
+              <button className="pill-btn" aria-label="Limpiar todo" title="Limpiar todo" onClick={() => (dispatch({ type: 'clearMakeup' }), sfx.play('whoosh'), toast('Rostro limpio'))}>
+                <Icon name="trash" size={16} /> <span className="lbl">Limpiar</span>
+              </button>
+              <button className="pill-btn" aria-label="Look original" title="Look original" onClick={() => (dispatch({ type: 'resetMakeup' }), sfx.play('sparkle'))}>
+                <Icon name="reset" size={16} /> <span className="lbl">Original</span>
+              </button>
+            </div>
           </div>
-        </section>
+        </Sheet>
       </div>
     </div>
   );

@@ -39,8 +39,10 @@ Luego se sube el cambio del repositorio del sitio con una rama y un pull request
 ## Estructura
 
 ```
+assets-premium/  recursos gráficos finales (PNG/WebP) que activan el arte premium
+scripts/         generador del inventario de recursos
 src/
-  engine/      motor gráfico vectorial por capas (cuerpo, rostro, maquillaje, pelo, ropa)
+  engine/      motor por capas: registro premium, máscaras, teñido, profundidad y respaldo vectorial
   data/        catálogo: personajes, prendas, peinados, maquillaje y tipos
   state/       reductor puro del juego + persistencia en IndexedDB
   screens/     pantallas: portada, inicio, personajes, vestidor, maquillaje, compras, favoritos, configuración
@@ -49,6 +51,8 @@ src/
 tests/         pruebas funcionales
 docs/          documentación técnica
 ```
+
+**V2 (rediseño visual):** el motor ya usa recursos PNG/WebP premium que se colocan en `assets-premium/`; mientras falten, se ve el arte vectorial provisional. Inventario exacto en [ASSETS_REQUIRED.md](ASSETS_REQUIRED.md) (`npm run assets:inventory`). Cambios en [CHANGELOG.md](CHANGELOG.md).
 
 Más detalles en [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md), [docs/PRUEBAS.md](docs/PRUEBAS.md) y [ASSETS_REQUIRED.md](ASSETS_REQUIRED.md).
 

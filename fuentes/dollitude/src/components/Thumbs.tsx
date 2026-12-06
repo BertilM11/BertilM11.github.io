@@ -3,6 +3,13 @@ import type { Character, ClothingItem, MakeupProduct, Slot } from '../data/types
 import { ItemLayer } from '../engine/clothes';
 import { Doll } from '../engine/Doll';
 import { GlobalDefs, mix, shade, starPath } from '../engine/paint';
+import { K } from '../engine/assets';
+import { premium } from '../engine/premium';
+import { RasterImage } from '../engine/RasterLayer';
+
+function PremiumThumb({ src }: { src: string }) {
+  return <img className="thumb-svg thumb-img" src={src} alt="" draggable={false} />;
+}
 
 const THUMB_BOX: Record<Slot, string> = {
   top: '120 365 160 150',
@@ -22,9 +29,18 @@ const THUMB_BOX: Record<Slot, string> = {
 /** Miniatura de una prenda dibujada sola (sin cuerpo). */
 export const ItemThumb = memo(function ItemThumb({ item }: { item: ClothingItem }) {
   const uid = 't' + useId().replace(/[^a-zA-Z0-9]/g, '');
+  const pt = premium.get(K.thumbItem(item.id));
+  if (pt) return <PremiumThumb src={pt.src} />;
   let box = THUMB_BOX[item.slot];
   if (item.art.kind === 'vector' && item.art.params?.onHead) box = '84 -20 232 180';
   if (item.art.kind === 'vector' && item.art.shape === 'skirt') box = '125 560 150 112';
+  const pa = premium.get(K.item(item.id));
+  if (pa)
+    return (
+      <svg viewBox={box} className="thumb-svg" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
+        <RasterImage asset={pa} />
+      </svg>
+    );
   return (
     <svg viewBox={box} className="thumb-svg" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
       <GlobalDefs uid={uid} />
@@ -34,12 +50,16 @@ export const ItemThumb = memo(function ItemThumb({ item }: { item: ClothingItem 
 });
 
 export const HairThumb = memo(function HairThumb({ character, style, color }: { character: Character; style: string; color: string }) {
+  const pt = premium.get(K.thumbHair(style));
+  if (pt) return <PremiumThumb src={pt.src} />;
   return <Doll character={character} look={{ outfit: {}, makeup: character.defaultLook.makeup, hair: { style, color } }} view="portrait" className="thumb-svg" />;
 });
 
 /** Muestra de producto de maquillaje dibujada en SVG. */
 export const ProductSwatch = memo(function ProductSwatch({ product }: { product: MakeupProduct }) {
   const uid = 'p' + useId().replace(/[^a-zA-Z0-9]/g, '');
+  const pt = premium.get(K.thumbMakeup(product.id));
+  if (pt) return <PremiumThumb src={pt.src} />;
   const c = product.color;
   const dark = shade(c, -0.35);
   let art;
