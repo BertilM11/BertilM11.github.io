@@ -12,6 +12,8 @@
 - Motor: primer plano de la mano (vista `hands`) para aplicar esmalte sobre manos premium, con zona táctil propia; la mano vectorial queda solo para muñecas sin manos premium.
 - Capturas, primeros planos y defectos señalados en `docs/capturas/nina-correcciones/`.
 - Ajuste final de Nina: `body.webp` con sostén sin tirantes, `hands.webp` sin cortes en los dedos, `nails-mask.webp` para las diez uñas y `hair/waves-long/front.webp` sin líneas horizontales. Verificación en `docs/capturas/nina-ajuste-final/`.
+- `hair/waves-long/front.webp`: corregido el zigzag junto a la raya derecha (mismo alfa y contorno). Verificación en `docs/capturas/nina-pelo-final/`.
+- Pendiente para la versión premium de las prendas: el centro del sostén asoma levemente en los escotes en V de Mini Disco Glitter y Top Chrome Liquid.
 
 ## 0.2.0 — V2: rediseño visual (rama `visual-overhaul-v2`)
 
