@@ -53,6 +53,19 @@
     linear-gradient(180deg, rgba(18, 4, 18, 0.55), transparent 22%, transparent 70%, rgba(18, 4, 18, 0.7));
 }
 
+/* Ajuste de interfaz del escenario premium de inicio (docs/INTERFAZ_ESCENARIO_INICIO.md):
+   el fondo ilustrado es más claro que el provisional, así que el logotipo lleva
+   una sombra oscura adicional para mantener el contraste. Solo actúa con el arte premium. */
+.scene[data-scene='home'][data-premium='true'] ~ .logo .logo-word,
+.scene[data-scene='home'][data-premium='true'] ~ .home .logo .logo-word {
+  filter: drop-shadow(0 3px 0 #6a1550) drop-shadow(0 0 3px rgba(42, 4, 36, 0.9)) drop-shadow(0 0 16px rgba(42, 4, 36, 0.75));
+}
+.scene[data-scene='home'][data-premium='true'] ~ .logo .logo-sub,
+.scene[data-scene='home'][data-premium='true'] ~ .home .logo .logo-sub {
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(42, 4, 36, 0.95), 0 0 10px rgba(42, 4, 36, 0.85);
+}
+
 /* ---------- HUD ---------- */
 .screen-header {
   flex: none;
