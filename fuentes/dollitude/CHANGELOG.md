@@ -1,6 +1,6 @@
 # Cambios
 
-## 0.6.1 — Intensidad de uñas y probador de manos (rama `premium-nails-intensity`, pendiente de aprobación)
+## 0.6.1 — Intensidad de uñas y probador de manos (aprobados el 7 de diciembre de 2026)
 
 - La intensidad del esmalte aplica la misma opacidad al color base y al diseño: 0 % = uña natural, 50 % = parcial, 100 % = completo.
 - Probador del Beauty Studio: los esmaltes se prueban en la vista de manos; el maquillaje facial vuelve al rostro.

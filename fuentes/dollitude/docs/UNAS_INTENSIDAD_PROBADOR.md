@@ -1,6 +1,6 @@
 # Uñas: intensidad del diseño y probador de manos
 
-Rama `premium-nails-intensity` (desde `main`). Cambio funcional autorizado expresamente el 7 de diciembre de 2026. **Pendiente de aprobación; no fusionar sin ella.**
+Rama `premium-nails-intensity` (desde `main`). Cambio funcional autorizado expresamente el 7 de diciembre de 2026. **Aprobado el 7 de diciembre de 2026 y fusionado (PR #16).**
 
 No se modificó ningún recurso gráfico: los 149 archivos de `assets-premium/` tienen las mismas huellas SHA-256 que en `main`.
 
