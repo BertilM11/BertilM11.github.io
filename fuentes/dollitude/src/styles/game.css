@@ -579,7 +579,9 @@
   font-weight: 600;
 }
 .storefront small {
-  color: var(--muted);
+  /* Ajuste de interfaz (7 dic 2026): antes var(--muted); rosa claro para ≥ 4,5:1 sobre el fondo
+     premium del centro comercial. Ver docs/INTERFAZ_DESCRIPCIONES_CENTRO_COMERCIAL.md */
+  color: var(--pink-200);
   font-size: 12.5px;
 }
 .fitting-info {
