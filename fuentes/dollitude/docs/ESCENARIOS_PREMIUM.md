@@ -104,6 +104,8 @@ Capturas comparativas (escenario provisional y `wardrobe.webp`): `docs/capturas/
 
 ## Lote 09D — estudio de maquillaje (paquete `DOLLITUDE_ESCENARIO_MAQUILLAJE.zip`, 7 dic 2026)
 
+**Estado: aprobado el 7 de diciembre de 2026.**
+
 - **Uso:** pantalla Maquillaje (`<Scene name="makeup" dim={0.45} />`), tanto en la vista de rostro como en la de manos.
 - **Sin cambios de código ni de interfaz.**
 - **Inventario:** 150 de 155 recursos obligatorios entregados.
