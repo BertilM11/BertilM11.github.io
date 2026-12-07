@@ -1,5 +1,21 @@
 # Cambios
 
+## 0.5.0 — Prendas y accesorios premium (aprobados el 7 de diciembre de 2026)
+
+- Piloto 01: `items/top-butterfly-cami` y `items/top-heart-cami` (capas premium de las blusas iniciales de Nina y Lia). Refinamiento 1: costados ajustados al contorno del torso. Aprobadas.
+- Lote 02: las seis blusas restantes del catálogo inicial (`top-star-tank`, `top-leopard-corset`, `top-baby-tee`, `top-lilac-puff`, `top-chrome-halter`, `top-knit-long`). Baby Tee, Lila Puff y Tejido Rosé aprobadas; refinamiento 1 del tank (tirantes) y de los costados derechos del tank, el corset y el chrome. Sin cambios en el catálogo, los personajes, los peinados, las máscaras ni las mecánicas.
+- Las ocho blusas premium quedaron aprobadas.
+- Lote 03: cinco pantalones y cuatro faldas (`pants-cargo-denim`, `pants-cargo-black`, `pants-flare-pink`, `pants-skinny-leather`, `pants-straight-light`, `skirt-pleated-pink`, `skirt-olive-utility`, `skirt-plaid`, `skirt-denim-mini`). Faldas aprobadas. Refinamiento 1 de los cinco pantalones: la pretina cubre la ropa interior en las caderas (cambios solo por encima de y 2352); pendientes de aprobación visual.
+- Los cinco pantalones refinados quedaron aprobados: 17 prendas premium aprobadas (8 blusas, 5 pantalones y 4 faldas).
+- Lote 04: cuatro vestidos (`dress-slip-satin`, `dress-star-bodycon`, `dress-babydoll`, `dress-glitter-mini`). El escote de Mini Disco Glitter ya cubre el sostén. Bodycon Star Night aprobado. Refinamiento 1 (solo alfa) del slip, el babydoll y el glitter: las puntas de los tirantes ya terminan sobre el hombro; pendientes de aprobación visual.
+- Los cuatro vestidos quedaron aprobados: 21 prendas premium aprobadas.
+- Lote 05: cinco chaquetas (`jacket-fur-pink`, `jacket-fur-black`, `jacket-moto`, `jacket-denim`, `jacket-bomber-lilac`). Refinamiento 1: los puños terminan por encima de la capa de manos (sin píxeles visibles desde y 2468) y se ensancharon los puños de la Bomber y la Denim. Pendientes de aprobación visual.
+- Las cinco chaquetas quedaron aprobadas: 26 prendas premium aprobadas.
+- Lote 06: nueve pares de calzado premium. Las botas altas ya no asoman con el Flare Rosa Satín y el orden de capas del motor actual funciona sin cambios. Pendientes de aprobación visual.
+- Los nueve pares de calzado quedaron aprobados: 35 artículos premium aprobados.
+- Lote 07: los 23 accesorios premium obligatorios (bolsos, lentes, aretes, collares, pulseras, accesorios de cabello y cinturones). Aprobados el 7 de diciembre de 2026: los 58 artículos del catálogo inicial tienen arte premium aprobado. Las variantes de cinturón para el Babydoll se integran por separado (PR #13).
+- Registro de prendas, revisiones y aprobaciones en `docs/PRENDAS_PREMIUM.md`.
+
 ## 0.4.0 — Peinados premium (aprobados el 6 de diciembre de 2026)
 
 - `hair/ponytail-high` (coleta alta voluminosa): capas trasera y delantera premium, compartidas por las cuatro muñecas. Es el peinado inicial de Lia. Aprobado.
