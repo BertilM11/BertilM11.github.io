@@ -1,6 +1,6 @@
-# Variantes de cinturón para el Babydoll (opcional, en revisión)
+# Variantes de cinturón para el Babydoll (aprobadas el 7 de diciembre de 2026)
 
-Rama: `premium-art-belt-babydoll`, creada desde `premium-art-clothing` después del lote 07. Es un cambio **separado** para revisión: no forma parte del PR #12 y no debe fusionarse hasta su aprobación.
+Rama: `premium-art-belt-babydoll` (PR #13), creada desde `premium-art-clothing` después del lote 07 y llevada después a `main`, una vez fusionado el PR #12. Las variantes y el cambio del motor quedaron aprobados el 7 de diciembre de 2026.
 
 ## Problema
 
