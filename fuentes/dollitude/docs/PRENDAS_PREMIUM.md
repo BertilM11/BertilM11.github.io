@@ -7,16 +7,24 @@ Rama de trabajo: `premium-art-clothing`, creada desde `main` después de fusiona
 - Las prendas se dibujan sobre la [base oficial de personajes](BASE_PERSONAJES.md): cuatro cuerpos premium con la ropa interior integrada, los diez peinados aprobados ([PEINADOS_PREMIUM.md](PEINADOS_PREMIUM.md)) y el encuadre móvil ([INTERFAZ_ENCUADRE_MOVIL.md](INTERFAZ_ENCUADRE_MOVIL.md)).
 - Cada prenda es una capa a color RGBA de 1600 × 4000 px en la ruta `assets-premium/items/<id>.webp`, compartida por las cuatro muñecas (silueta común). Se conservan sus identificadores, nombres, precios, categorías, ranura y orden de profundidad del catálogo.
 - No se genera arte provisional nuevo ni se modifican personajes, peinados, máscaras, motor o mecánicas.
-- Pendiente acordado desde la base: el centro del sostén asoma en los escotes en V profundos de Mini Disco Glitter y Top Chrome Liquid; se revisará cuando lleguen sus versiones premium.
+- Pendiente acordado desde la base: el centro del sostén asomaba en los escotes en V profundos de Mini Disco Glitter y Top Chrome Liquid. **Top Chrome Liquid: resuelto en su versión premium (lote 02).** Mini Disco Glitter sigue pendiente.
 
 ## Registro
 
 | Prenda | Archivo | SHA-256 | Recuadro útil | Estado |
 |---|---|---|---|---|
-| Cami Butterfly Noir (`top-butterfly-cami`, Blusas, 120, capa `top`) | `items/top-butterfly-cami.webp` (refinamiento 1) | `ec87a63eba210b71e685b4223f7da5438a2ea9c20759c2c6996fab2fdfa6d6ae` | x 535–1066, y 1545–1919 | Pendiente de aprobación visual |
-| Cami Heart Candy (`top-heart-cami`, Blusas, 110, capa `top`) | `items/top-heart-cami.webp` (refinamiento 1) | `f9c84504a5e7c7ac6c019e1705bcf19feafbe992cb26c2bc5132680fa4a1de1f` | x 533–1067, y 1545–1906 | Pendiente de aprobación visual |
+| Cami Butterfly Noir (`top-butterfly-cami`, Blusas, 120, capa `top`) | `items/top-butterfly-cami.webp` (refinamiento 1) | `ec87a63eba210b71e685b4223f7da5438a2ea9c20759c2c6996fab2fdfa6d6ae` | x 535–1066, y 1545–1919 | Aprobado (6 dic 2026) |
+| Cami Heart Candy (`top-heart-cami`, Blusas, 110, capa `top`) | `items/top-heart-cami.webp` (refinamiento 1) | `f9c84504a5e7c7ac6c019e1705bcf19feafbe992cb26c2bc5132680fa4a1de1f` | x 533–1067, y 1545–1906 | Aprobado (6 dic 2026) |
+| Tank Rock Star (`top-star-tank`, Blusas, 100) | `items/top-star-tank.webp` | `18505d59d1bbcdc52aea229a090def56d9494b589244dab9b95f580c24176c0d` | x 559–1042, y 1540–1966 | Pendiente · defecto en los tirantes |
+| Corset Leopardo (`top-leopard-corset`, Blusas, 160) | `items/top-leopard-corset.webp` | `e00497f4c556c202a7b4ead9f1b25ff7fe80cb378f3865e106998c45347ce7be` | x 559–1042, y 1550–2011 | Pendiente · franja derecha menor |
+| Baby Tee Glitter (`top-baby-tee`, Blusas, 90) | `items/top-baby-tee.webp` | `d3e7b7a3d6a4836250c2173ac63e6400b682f1815d058afd78f85ec8a8c091fa` | x 464–1137, y 1505–1976 | Pendiente de aprobación visual |
+| Top Lila Puff (`top-lilac-puff`, Blusas, 130) | `items/top-lilac-puff.webp` | `922eb9b3588eb946b8bfaef8e7277a6a72c693a3106568bcb6f6b500ebd8ca02` | x 450–1151, y 1550–1971 | Pendiente de aprobación visual |
+| Top Chrome Liquid (`top-chrome-halter`, Blusas, 180) | `items/top-chrome-halter.webp` | `079844c7a02f867791eb10bd6d1a5b09662eff33bbef9845261bb296a7529e77` | x 558–1043, y 1425–1971 | Pendiente · franja derecha menor |
+| Crop Tejido Rosé (`top-knit-long`, Blusas, 140) | `items/top-knit-long.webp` | `b3794bb18ce4a62e13e6643f622d2a5585ede7aecf95875bfb1ea06ab002c064` | x 410–1190, y 1530–2501 | Pendiente de aprobación visual |
 
 ## Piloto 01 — blusas (paquete `DOLLITUDE_ROPA_PILOTO.zip`, 6 dic 2026)
+
+**Estado:** Cami Butterfly Noir y Cami Heart Candy aprobadas el 6 de diciembre de 2026 con el refinamiento 1.
 
 Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA y los recuadros coinciden con su `validacion.json`. Personajes, peinados y máscaras sin cambios (verificado con SHA-256). Catálogo sin cambios: mismos identificadores, precios, categoría y profundidad.
 
@@ -52,3 +60,23 @@ Capturas: `docs/capturas/prendas-piloto-01/`.
 - Verificado en el juego: axilas despejadas y cintura ajustada en las cuatro muñecas; costuras y textura continuas hasta el borde; la ropa interior no asoma; compatibles con las cinco chaquetas, bolsos y cinturones; miniaturas, probador, vestidor (toque, arrastre, inventario, recarga) y compra correctos en celular y escritorio, sin desplazamiento vertical ni errores en la consola.
 
 Capturas: `docs/capturas/prendas-piloto-01/refinamiento-1/`.
+
+## Lote 02 — seis blusas (paquete `DOLLITUDE_BLUSAS_LOTE_02.zip`, 6 dic 2026)
+
+Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA y las cajas alfa de las seis capas coinciden con su `validacion.json`. Las dos camis aprobadas, los personajes, los peinados y las máscaras no cambiaron (85 de 85 huellas iguales). Catálogo sin cambios.
+
+**Verificado:**
+- Ajuste: las seis siguen el torso, las axilas, los hombros y la cintura de las cuatro muñecas (las cuatro comparten el mismo alfa de cuerpo).
+- Texturas y costuras continuas, sin bandas ni cortes; sin huecos indebidos: las únicas zonas cerradas transparentes son, en el corset, el espacio entre cada tirante y el borde de la copa (x 584–639 y 961–1017, y 1558–1641) y, en el halter, la abertura entre el collar y el escote (x 648–950, y 1463–1681), ambas propias del diseño.
+- Crop Tejido Rosé: las mangas largas se unen a los hombros sin costura visible y terminan en puños limpios a la altura de la muñeca. Bajo las chaquetas, las mangas quedan ocultas sin solaparse.
+- Top Lila Puff: mangas abullonadas con volumen y frunce, simétricas, sin cortes en el hombro.
+- Top Chrome Liquid: el escote en V con collar halter cubre por completo el sostén en las cuatro muñecas (resuelve el pendiente acordado para esta prenda). El collar rodea el cuello por diseño.
+- Baby Tee Glitter: mangas cortas y cuello redondo limpios. Es algo más rosa que el color del catálogo, como indica el paquete.
+- Compatibilidad: chaquetas, pantalones, faldas, bolsos, cinturones y los diez peinados, sin choques.
+- Juego (celular y escritorio): miniaturas premium en tienda y vestidor; probador con la versión premium; compra de las cuatro blusas que no vienen en el kit inicial; inventario, toque y arrastre en las cuatro muñecas; el conjunto se conserva al recargar; sin desplazamiento vertical ni errores en la consola.
+
+**Defectos (captura `lote-02/03_defectos`), coordenadas en el lienzo de 1600 × 4000:**
+- **Tank Rock Star — tirantes:** la parte superior de los dos tirantes termina en un corte recto que sobresale del hombro y se ve sobre el cabello o el fondo: x 584–609 (izquierdo) y x 988–1017 (derecho), y 1540–1562. Corrección sugerida: redondear la punta del tirante siguiendo la curva del hombro o prolongarla por detrás del hombro.
+- **Tank Rock Star, Corset Leopardo y Top Chrome Liquid — franja derecha:** el costado derecho sobresale 1–2 px del torso en la cintura: x 958–1041, y 1700–1960 (tank 259 px, corset 289 px, chrome 260 px). El costado izquierdo es correcto. Casi imperceptible en el juego.
+
+Capturas: `docs/capturas/prendas-lote-02/` (incluye la comparativa de las ocho blusas premium sobre las cuatro muñecas).

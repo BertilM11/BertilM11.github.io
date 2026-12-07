@@ -16,14 +16,14 @@
 
 ### Estado de entrega
 
-**85 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
+**91 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
 
 | Grupo | Entregados | Obligatorios | Pendientes |
 |---|---:|---:|---:|
 | Personajes | 16 | 16 | 0 |
 | Máscaras de maquillaje | 48 | 48 | 0 |
 | Peinados | 19 | 19 | 0 |
-| Prendas y accesorios | 2 | 58 | 56 |
+| Prendas y accesorios | 8 | 58 | 50 |
 | Diseños de uñas | 0 | 6 | 6 |
 | Escenarios | 0 | 8 | 8 |
 
@@ -236,12 +236,12 @@ Los zapatos usan `shoesUnder` cuando la prenda inferior es un pantalón ancho, r
 |---|:-:|---|---|---|---|---|---|:-:|---|
 | `assets-premium/items/top-butterfly-cami.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cami Butterfly Noir (Blusas). |
 | `assets-premium/items/top-heart-cami.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cami Heart Candy (Blusas). |
-| `assets-premium/items/top-star-tank.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Tank Rock Star (Blusas). |
-| `assets-premium/items/top-leopard-corset.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Corset Leopardo (Blusas). |
-| `assets-premium/items/top-baby-tee.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Baby Tee Glitter (Blusas). |
-| `assets-premium/items/top-lilac-puff.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Top Lila Puff (Blusas). |
-| `assets-premium/items/top-chrome-halter.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Top Chrome Liquid (Blusas). |
-| `assets-premium/items/top-knit-long.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Crop Tejido Rosé (Blusas). |
+| `assets-premium/items/top-star-tank.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Tank Rock Star (Blusas). |
+| `assets-premium/items/top-leopard-corset.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Corset Leopardo (Blusas). |
+| `assets-premium/items/top-baby-tee.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Baby Tee Glitter (Blusas). |
+| `assets-premium/items/top-lilac-puff.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Top Lila Puff (Blusas). |
+| `assets-premium/items/top-chrome-halter.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Top Chrome Liquid (Blusas). |
+| `assets-premium/items/top-knit-long.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Crop Tejido Rosé (Blusas). |
 | `assets-premium/items/pants-cargo-denim.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bottom (50) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cargo Denim Y2K (Pantalones). |
 | `assets-premium/items/pants-cargo-black.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bottom (50) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cargo Rock Chains (Pantalones). |
 | `assets-premium/items/pants-flare-pink.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bottom (50) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Flare Rosa Satín (Pantalones). |
