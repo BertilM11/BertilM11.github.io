@@ -16,14 +16,14 @@
 
 ### Estado de entrega
 
-**118 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
+**141 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
 
 | Grupo | Entregados | Obligatorios | Pendientes |
 |---|---:|---:|---:|
 | Personajes | 16 | 16 | 0 |
 | Máscaras de maquillaje | 48 | 48 | 0 |
 | Peinados | 19 | 19 | 0 |
-| Prendas y accesorios | 35 | 58 | 23 |
+| Prendas y accesorios | 58 | 58 | 0 |
 | Diseños de uñas | 0 | 6 | 6 |
 | Escenarios | 0 | 8 | 8 |
 
@@ -274,34 +274,34 @@ Los zapatos usan `shoesUnder` cuando la prenda inferior es un pantalón ancho, r
 | `assets-premium/items/shoes-heels-chrome.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Tacones Chrome (Tacones). |
 | `assets-premium/items/shoes-heels-pink.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Tacones Strappy Rosa (Tacones). |
 | `assets-premium/items/shoes-maryjane.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Mary Jane Plataforma (Plataformas). |
-| `assets-premium/items/bag-baguette-pink.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bag (100) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Baguette Rosa (Bolsos). |
+| `assets-premium/items/bag-baguette-pink.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bag (100) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Baguette Rosa (Bolsos). |
 | `assets-premium/items/bag-baguette-pink-back.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | itemBack (15) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | No | Opcional: parte trasera de Baguette Rosa (interior del cuello, correa por la espalda). |
-| `assets-premium/items/bag-baguette-cream.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bag (100) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Baguette Crema (Bolsos). |
+| `assets-premium/items/bag-baguette-cream.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bag (100) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Baguette Crema (Bolsos). |
 | `assets-premium/items/bag-baguette-cream-back.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | itemBack (15) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | No | Opcional: parte trasera de Baguette Crema (interior del cuello, correa por la espalda). |
-| `assets-premium/items/bag-baguette-black.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bag (100) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Baguette Noir (Bolsos). |
+| `assets-premium/items/bag-baguette-black.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bag (100) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Baguette Noir (Bolsos). |
 | `assets-premium/items/bag-baguette-black-back.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | itemBack (15) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | No | Opcional: parte trasera de Baguette Noir (interior del cuello, correa por la espalda). |
-| `assets-premium/items/bag-heart-chrome.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bag (100) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Bolso Corazón Chrome (Bolsos). |
+| `assets-premium/items/bag-heart-chrome.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bag (100) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Bolso Corazón Chrome (Bolsos). |
 | `assets-premium/items/bag-heart-chrome-back.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | itemBack (15) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | No | Opcional: parte trasera de Bolso Corazón Chrome (interior del cuello, correa por la espalda). |
-| `assets-premium/items/bag-tote-glitter.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bag (100) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Tote Glitter (Bolsos). |
+| `assets-premium/items/bag-tote-glitter.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bag (100) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Tote Glitter (Bolsos). |
 | `assets-premium/items/bag-tote-glitter-back.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | itemBack (15) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | No | Opcional: parte trasera de Tote Glitter (interior del cuello, correa por la espalda). |
-| `assets-premium/items/glasses-cat-pink.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | glasses (160) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cat-Eye Rosa (Lentes). |
-| `assets-premium/items/glasses-cat-pink-head.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | glasses (160) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cat-Eye Rosa (en la cabeza) (Lentes). |
-| `assets-premium/items/glasses-heart.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | glasses (160) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Lentes Corazón (Lentes). |
-| `assets-premium/items/glasses-round-chrome.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | glasses (160) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Redondos Chrome (Lentes). |
-| `assets-premium/items/earrings-hoops-gold.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | earrings (130) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Aros Dorados XL (Joyería). |
-| `assets-premium/items/earrings-hoops-silver.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | earrings (130) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Aros Plateados XL (Joyería). |
-| `assets-premium/items/earrings-stars.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | earrings (130) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Estrellas Chrome (Joyería). |
-| `assets-premium/items/earrings-drops.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | earrings (130) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Gotas Rosé (Joyería). |
-| `assets-premium/items/necklace-heart.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | necklace (75) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Collar Corazón (Joyería). |
-| `assets-premium/items/necklace-choker.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | necklace (75) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Choker Terciopelo (Joyería). |
-| `assets-premium/items/necklace-pearls.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | necklace (75) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Perlas Clásicas (Joyería). |
-| `assets-premium/items/bracelet-bangles.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bracelet (95) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Pulseras Doradas (Joyería). |
-| `assets-premium/items/bracelet-studded.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bracelet (95) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Brazaletes Rock (Joyería). |
-| `assets-premium/items/hair-clips-gold.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | hairAccessory (150) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Pasadores Dorados (Accesorios). |
-| `assets-premium/items/hair-star-clip.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | hairAccessory (150) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Pinza Estrella (Accesorios). |
-| `assets-premium/items/hair-headband-pink.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | hairAccessory (150) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Diadema Rosa (Accesorios). |
-| `assets-premium/items/belt-studded.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | belt (70) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cinturón Tachas (Accesorios). |
-| `assets-premium/items/belt-brown-gold.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | belt (70) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cinturón Café Oro (Accesorios). |
+| `assets-premium/items/glasses-cat-pink.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | glasses (160) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cat-Eye Rosa (Lentes). |
+| `assets-premium/items/glasses-cat-pink-head.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | glasses (160) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cat-Eye Rosa (en la cabeza) (Lentes). |
+| `assets-premium/items/glasses-heart.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | glasses (160) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Lentes Corazón (Lentes). |
+| `assets-premium/items/glasses-round-chrome.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | glasses (160) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Redondos Chrome (Lentes). |
+| `assets-premium/items/earrings-hoops-gold.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | earrings (130) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Aros Dorados XL (Joyería). |
+| `assets-premium/items/earrings-hoops-silver.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | earrings (130) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Aros Plateados XL (Joyería). |
+| `assets-premium/items/earrings-stars.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | earrings (130) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Estrellas Chrome (Joyería). |
+| `assets-premium/items/earrings-drops.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | earrings (130) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Gotas Rosé (Joyería). |
+| `assets-premium/items/necklace-heart.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | necklace (75) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Collar Corazón (Joyería). |
+| `assets-premium/items/necklace-choker.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | necklace (75) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Choker Terciopelo (Joyería). |
+| `assets-premium/items/necklace-pearls.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | necklace (75) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Perlas Clásicas (Joyería). |
+| `assets-premium/items/bracelet-bangles.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bracelet (95) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Pulseras Doradas (Joyería). |
+| `assets-premium/items/bracelet-studded.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bracelet (95) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Brazaletes Rock (Joyería). |
+| `assets-premium/items/hair-clips-gold.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | hairAccessory (150) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Pasadores Dorados (Accesorios). |
+| `assets-premium/items/hair-star-clip.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | hairAccessory (150) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Pinza Estrella (Accesorios). |
+| `assets-premium/items/hair-headband-pink.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | hairAccessory (150) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Diadema Rosa (Accesorios). |
+| `assets-premium/items/belt-studded.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | belt (70) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cinturón Tachas (Accesorios). |
+| `assets-premium/items/belt-brown-gold.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | belt (70) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cinturón Café Oro (Accesorios). |
 
 ### Diseños de uñas (6 obligatorios)
 

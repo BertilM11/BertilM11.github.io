@@ -12,6 +12,8 @@
 - Lote 05: cinco chaquetas (`jacket-fur-pink`, `jacket-fur-black`, `jacket-moto`, `jacket-denim`, `jacket-bomber-lilac`). Refinamiento 1: los puños terminan por encima de la capa de manos (sin píxeles visibles desde y 2468) y se ensancharon los puños de la Bomber y la Denim. Pendientes de aprobación visual.
 - Las cinco chaquetas quedaron aprobadas: 26 prendas premium aprobadas.
 - Lote 06: nueve pares de calzado premium. Las botas altas ya no asoman con el Flare Rosa Satín y el orden de capas del motor actual funciona sin cambios. Pendientes de aprobación visual.
+- Los nueve pares de calzado quedaron aprobados: 35 artículos premium aprobados.
+- Lote 07: los 23 accesorios premium obligatorios (bolsos, lentes, aretes, collares, pulseras, accesorios de cabello y cinturones). Pendientes de aprobación visual. Las variantes opcionales de cinturón para el Babydoll van en una rama y un PR aparte.
 - Registro de prendas, revisiones y aprobaciones en `docs/PRENDAS_PREMIUM.md`.
 
 ## 0.4.0 — Peinados premium (aprobados el 6 de diciembre de 2026)

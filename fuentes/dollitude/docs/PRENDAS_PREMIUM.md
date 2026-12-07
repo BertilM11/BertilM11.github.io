@@ -39,15 +39,38 @@ Rama de trabajo: `premium-art-clothing`, creada desde `main` después de fusiona
 | Moto Leather (`jacket-moto`, Chaquetas, 300) | `items/jacket-moto.webp` (refinamiento 1) | `b05202c6742525772b966763b892355553e8029c86291e2806fef08dd83c852f` | x 376–1204, y 1466–2467 | Aprobado (6 dic 2026) |
 | Denim Crop (`jacket-denim`, Chaquetas, 230) | `items/jacket-denim.webp` (refinamiento 1) | `2ee47101091fab6b331aaa980115823778c1e5369d35ac3aab02ec4392c1b970` | x 383–1201, y 1447–2467 | Aprobado (6 dic 2026) |
 | Bomber Satín Lila (`jacket-bomber-lilac`, Chaquetas, 260) | `items/jacket-bomber-lilac.webp` (refinamiento 1) | `713424d9507131a8fe807d9b06a2c4856a13e64f2f3e27a881950c72a46e60c6` | x 350–1238, y 1448–2467 | Aprobado (6 dic 2026) |
-| Plataformas Noir (`shoes-platform-black`, Plataformas, 260, capa `shoes`) | `items/shoes-platform-black.webp` | `72c7bbd49e2b2e801245983ac36f58a941764e2b3f09d95d065b495c03cc8d9d` | x 611–988, y 3440–3959 | Pendiente de aprobación visual |
-| Botas Buckle Blancas (`shoes-boots-white`, Botas, 290) | `items/shoes-boots-white.webp` | `30dc9ebef364cf332e12381f39b6fc4b08d9609f42949846ec87fddf747adbe0` | x 622–977, y 3050–3959 | Pendiente de aprobación visual |
-| Botas Noir + Calentadores (`shoes-boots-black-warm`, Botas, 290) | `items/shoes-boots-black-warm.webp` | `057dadd25bbbbe4244e87107e5c9e154d64585e976932f78d2627a98ef978320` | x 622–977, y 3100–3959 | Pendiente de aprobación visual |
-| Botas Altas Rosa Charol (`shoes-knee-pink`, Botas, 310) | `items/shoes-knee-pink.webp` | `0d60acc04760902e87d3291abc358c56b99af4a24eff1497f43b2bb3c638ae5f` | x 617–979, y 3080–3959 | Pendiente de aprobación visual |
-| Sneakers Chunky (`shoes-sneaker-chunky`, Tenis, 180) | `items/shoes-sneaker-chunky.webp` | `63992d0c4ceed9b141a67c01b1b36696f2ce6b1ec1a7ef74a39fa35910513cfd` | x 610–989, y 3650–3959 | Pendiente de aprobación visual |
-| Sneakers Lila Glow (`shoes-sneaker-lilac`, Tenis, 190) | `items/shoes-sneaker-lilac.webp` | `ced4045a5f358c27680b02e905efbce779686999e4e90ac98923d7fd9afcbd00` | x 610–989, y 3650–3959 | Pendiente de aprobación visual |
-| Tacones Chrome (`shoes-heels-chrome`, Tacones, 240) | `items/shoes-heels-chrome.webp` | `59634289ba7f92c4ce18897976e36e6a855c3e03d6baa5903cf61c3d6e67d4eb` | x 613–986, y 3615–3959 | Pendiente de aprobación visual |
-| Tacones Strappy Rosa (`shoes-heels-pink`, Tacones, 220) | `items/shoes-heels-pink.webp` | `45e743fb8e93153ae394a73999194c59cdf43773bc9a8eac55552f775275e3ce` | x 613–986, y 3615–3959 | Pendiente de aprobación visual |
-| Mary Jane Plataforma (`shoes-maryjane`, Plataformas, 230) | `items/shoes-maryjane.webp` | `d9be2d878edcf703360cb8610aa91916b0fc3bb1774e382db9b85620df956fd9` | x 611–988, y 3660–3959 | Pendiente de aprobación visual |
+| Plataformas Noir (`shoes-platform-black`, Plataformas, 260, capa `shoes`) | `items/shoes-platform-black.webp` | `72c7bbd49e2b2e801245983ac36f58a941764e2b3f09d95d065b495c03cc8d9d` | x 611–988, y 3440–3959 | Aprobado (7 dic 2026) |
+| Botas Buckle Blancas (`shoes-boots-white`, Botas, 290) | `items/shoes-boots-white.webp` | `30dc9ebef364cf332e12381f39b6fc4b08d9609f42949846ec87fddf747adbe0` | x 622–977, y 3050–3959 | Aprobado (7 dic 2026) |
+| Botas Noir + Calentadores (`shoes-boots-black-warm`, Botas, 290) | `items/shoes-boots-black-warm.webp` | `057dadd25bbbbe4244e87107e5c9e154d64585e976932f78d2627a98ef978320` | x 622–977, y 3100–3959 | Aprobado (7 dic 2026) |
+| Botas Altas Rosa Charol (`shoes-knee-pink`, Botas, 310) | `items/shoes-knee-pink.webp` | `0d60acc04760902e87d3291abc358c56b99af4a24eff1497f43b2bb3c638ae5f` | x 617–979, y 3080–3959 | Aprobado (7 dic 2026) |
+| Sneakers Chunky (`shoes-sneaker-chunky`, Tenis, 180) | `items/shoes-sneaker-chunky.webp` | `63992d0c4ceed9b141a67c01b1b36696f2ce6b1ec1a7ef74a39fa35910513cfd` | x 610–989, y 3650–3959 | Aprobado (7 dic 2026) |
+| Sneakers Lila Glow (`shoes-sneaker-lilac`, Tenis, 190) | `items/shoes-sneaker-lilac.webp` | `ced4045a5f358c27680b02e905efbce779686999e4e90ac98923d7fd9afcbd00` | x 610–989, y 3650–3959 | Aprobado (7 dic 2026) |
+| Tacones Chrome (`shoes-heels-chrome`, Tacones, 240) | `items/shoes-heels-chrome.webp` | `59634289ba7f92c4ce18897976e36e6a855c3e03d6baa5903cf61c3d6e67d4eb` | x 613–986, y 3615–3959 | Aprobado (7 dic 2026) |
+| Tacones Strappy Rosa (`shoes-heels-pink`, Tacones, 220) | `items/shoes-heels-pink.webp` | `45e743fb8e93153ae394a73999194c59cdf43773bc9a8eac55552f775275e3ce` | x 613–986, y 3615–3959 | Aprobado (7 dic 2026) |
+| Mary Jane Plataforma (`shoes-maryjane`, Plataformas, 230) | `items/shoes-maryjane.webp` | `d9be2d878edcf703360cb8610aa91916b0fc3bb1774e382db9b85620df956fd9` | x 611–988, y 3660–3959 | Aprobado (7 dic 2026) |
+| Baguette Rosa (`bag-baguette-pink`, Bolsos, 200, capa `bag`) | `items/bag-baguette-pink.webp` | `34cfc85bdc6661c930f7df9cc325a027e6d76eac87817a2d6027aab354c85c80` | x 365–666, y 1555–2338 | Pendiente de aprobación visual |
+| Baguette Crema (`bag-baguette-cream`, Bolsos, 200) | `items/bag-baguette-cream.webp` | `7b785dacdf7b770a7ee6e2eb7740b8e39d31735ce99ea35f35832870279a617f` | x 365–666, y 1555–2338 | Pendiente de aprobación visual |
+| Baguette Noir (`bag-baguette-black`, Bolsos, 200) | `items/bag-baguette-black.webp` | `3d455f26888a5d5e409f81ed98c2a85ec0bd17140d178c246363a9e5197ba6a9` | x 365–666, y 1555–2338 | Pendiente de aprobación visual |
+| Bolso Corazón Chrome (`bag-heart-chrome`, Bolsos, 240) | `items/bag-heart-chrome.webp` | `32bf602a86389b78496e36114d9380ba6e042a920bf02d1932e114e9d068601e` | x 366–667, y 1555–2364 | Pendiente de aprobación visual |
+| Tote Glitter (`bag-tote-glitter`, Bolsos, 180) | `items/bag-tote-glitter.webp` | `a2ab2000649c62d14ab0864ebeada2e9e3bf3da64ba8365b9b23c3a92c14bf1a` | x 343–680, y 1555–2401 | Pendiente de aprobación visual |
+| Cat-Eye Rosa (`glasses-cat-pink`, Lentes, 140) | `items/glasses-cat-pink.webp` | `d6fbc70cd1e25b60e7ff163eef04c58b16b920da07cecbc21af6fe41ff0242dd` | x 372–1227, y 796–1005 | Pendiente de aprobación visual |
+| Cat-Eye Rosa (en la cabeza) (`glasses-cat-pink-head`, Lentes, 140) | `items/glasses-cat-pink-head.webp` | `b0d07170c78c93d3aa0068fc988d07891c41e3afdf73da80899c79803c3783b0` | x 422–1177, y 359–569 | Pendiente de aprobación visual |
+| Lentes Corazón (`glasses-heart`, Lentes, 150) | `items/glasses-heart.webp` | `78106d8c1b9efdf98a725713b20756ef4bb09118400cbb48eb8f0055ab8ae0c2` | x 372–1227, y 789–1024 | Pendiente de aprobación visual |
+| Redondos Chrome (`glasses-round-chrome`, Lentes, 160) | `items/glasses-round-chrome.webp` | `8c29e7803e7903876256308c7313364409bf7ea44b7a4605778affa7d4bae26e` | x 372–1227, y 788–1005 | Pendiente de aprobación visual |
+| Aros Dorados XL (`earrings-hoops-gold`, Joyería, 120) | `items/earrings-hoops-gold.webp` | `d34be76979d25c1dffd7cd389f0d73174413b3408a049db86f458a4c130d3f7e` | x 295–1304, y 991–1200 | Pendiente de aprobación visual |
+| Aros Plateados XL (`earrings-hoops-silver`, Joyería, 120) | `items/earrings-hoops-silver.webp` | `cc656eb9ecff3e6784f8879d59526294f5f1e92dcb589149aeaf3be119cb259a` | x 295–1304, y 991–1200 | Pendiente de aprobación visual |
+| Estrellas Chrome (`earrings-stars`, Joyería, 90) | `items/earrings-stars.webp` | `b326bb6d4356441c03cd7129fbb4987e881d28e3b035e9c51ecc4b14b89041b6` | x 346–1253, y 958–1087 | Pendiente de aprobación visual |
+| Gotas Rosé (`earrings-drops`, Joyería, 110) | `items/earrings-drops.webp` | `ea64ba37b66d7c0729556e3e677fbb85339fa959464a15fb628333e06304c384` | x 359–1240, y 961–1155 | Pendiente de aprobación visual |
+| Collar Corazón (`necklace-heart`, Joyería, 130) | `items/necklace-heart.webp` | `5393570928f228826506dad236d5de9c9f228b1f5f70efdf0295e706e49f2dae` | x 700–899, y 1472–1628 | Pendiente de aprobación visual |
+| Choker Terciopelo (`necklace-choker`, Joyería, 80) | `items/necklace-choker.webp` | `8046d213d28ba569aac6111e1e0127ddd9019cec9c4407aa309ec0a1c912fb3a` | x 737–862, y 1386–1440 | Pendiente de aprobación visual |
+| Perlas Clásicas (`necklace-pearls`, Joyería, 150) | `items/necklace-pearls.webp` | `024d1697a4daa6d72976ec525dd21bbea041d0fdfa83298ddde192bfd9ad7fa8` | x 707–892, y 1455–1556 | Pendiente de aprobación visual |
+| Pulseras Doradas (`bracelet-bangles`, Joyería, 90) | `items/bracelet-bangles.webp` | `cd59030e4da7b594c2763554217fd58f1ca737d6c7560dcd9ae74f7433bba094` | x 395–1204, y 2398–2469 | Pendiente de aprobación visual |
+| Brazaletes Rock (`bracelet-studded`, Joyería, 100) | `items/bracelet-studded.webp` | `a45a0e2839812ab05d3df0a933ffc35f18e3acdc3b000e029eec878735b71a9c` | x 389–1210, y 2387–2441 | Pendiente de aprobación visual |
+| Pasadores Dorados (`hair-clips-gold`, Accesorios, 70) | `items/hair-clips-gold.webp` | `699a6562ed0db753dfc2a11f80505b35cdaf5cbed79f92ad07d816de3b4f18f1` | x 539–678, y 439–573 | Pendiente de aprobación visual |
+| Pinza Estrella (`hair-star-clip`, Accesorios, 80) | `items/hair-star-clip.webp` | `113415fe3a0f58c871fb1a49088eab2c9ef352d0496189b605663f594e2b6792` | x 939–1076, y 384–514 | Pendiente de aprobación visual |
+| Diadema Rosa (`hair-headband-pink`, Accesorios, 70) | `items/hair-headband-pink.webp` | `9571989d44babd91136b5791e6c04dbec1fb11528d2512d8c039f1c83c0051dc` | x 369–1230, y 404–697 | Pendiente de aprobación visual |
+| Cinturón Tachas (`belt-studded`, Accesorios, 110) | `items/belt-studded.webp` | `cf9ec2c4b2bb5f87b2a9fc780a0a90529e55965c430702a485427fb1123d50c3` | x 572–1027, y 2320–2411 | Pendiente de aprobación visual |
+| Cinturón Café Oro (`belt-brown-gold`, Accesorios, 100) | `items/belt-brown-gold.webp` | `3b2eacd1b034158e117679f178b7a8daefb5c002f6b9ce5045c7c203d4d6b97a` | x 572–1027, y 2320–2411 | Pendiente de aprobación visual |
 
 ## Piloto 01 — blusas (paquete `DOLLITUDE_ROPA_PILOTO.zip`, 6 dic 2026)
 
@@ -325,6 +348,8 @@ Capturas: `docs/capturas/prendas-lote-05/refinamiento-1/`.
 
 ## Lote 06 — calzado (paquete `DOLLITUDE_CALZADO_LOTE06.zip`, 6 dic 2026)
 
+**Estado:** los nueve pares quedaron aprobados el 7 de diciembre de 2026. En total hay 35 artículos premium aprobados.
+
 Nueve capas `shoes`: `shoes-platform-black`, `shoes-boots-white`, `shoes-boots-black-warm`, `shoes-knee-pink`, `shoes-sneaker-chunky`, `shoes-sneaker-lilac`, `shoes-heels-chrome`, `shoes-heels-pink` y `shoes-maryjane`.
 
 Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA, las cajas alfa y los píxeles visibles coinciden con su `validacion.json`. Los 109 recursos anteriores no cambiaron (109 de 109 huellas iguales). Catálogo, personajes, motor y mecánicas sin cambios.
@@ -355,3 +380,52 @@ Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA, las
 - **Miniaturas:** las zapatillas, los tacones y la Mary Jane ocupan menos alto en su tarjeta que las botas porque se recortan por el contenido; se reconocen bien.
 
 Capturas: `docs/capturas/prendas-lote-06/` (comparativa original | premium de los nueve pares sobre las cuatro muñecas, flare, skinny y cargo con los nueve pares, jeans, Cargo Rock Chains, faldas y vestidos, aberturas en los cuatro tonos de piel y juego en celular y escritorio).
+
+## Lote 07 — accesorios (paquete `DOLLITUDE_ACCESORIOS_LOTE07.zip`, 7 dic 2026)
+
+23 capas obligatorias:
+- 5 bolsos.
+- 4 lentes (incluidos los Cat-Eye en la cabeza).
+- 4 pares de aretes.
+- 3 collares.
+- 2 pulseras.
+- 3 accesorios de cabello.
+- 2 cinturones.
+
+Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA, las cajas alfa y los píxeles visibles coinciden con `validacion.json` (23 de 23). Los 118 recursos anteriores no cambiaron (118 de 118 huellas iguales). Catálogo, identificadores, precios, categorías, personajes, motor y mecánicas sin cambios. Las dos variantes opcionales de cinturón para el Babydoll **no** se incluyeron aquí: se documentan aparte (ver abajo).
+
+**Verificado:**
+- **Bolsos:**
+  - La correa sale del hombro y baja por el brazo hasta el bolso a la altura de la cadera, igual en las cuatro muñecas.
+  - Con las cinco chaquetas, la correa queda sobre la chaqueta.
+  - Con los peinados largos, el mechón delantero cae sobre la correa (capa del pelo 140 sobre bolso 100, igual que con el vectorial).
+- **Lentes:**
+  - Cristales semitransparentes (alfa 84–87 de 255, unos 33 %), así que el iris y el maquillaje se ven a través.
+  - Monturas centradas en los ojos de las cuatro muñecas.
+  - Los Cat-Eye en la cabeza quedan sobre la frente y el pelo con los diez peinados.
+- **Aretes:** colocados en el lóbulo. Con el pelo largo pueden quedar parcialmente ocultos, según la convención aprobada.
+- **Accesorios de cabello:** diadema, pasadores y pinza estrella en la misma posición que los originales, sobre los diez peinados.
+- **Collares:**
+  - El Choker abraza el cuello (x 738–861 frente al cuello x 736–863).
+  - Corazón y Perlas caen sobre el escote sin cortes.
+- **Pulseras y brazaletes:** rodean la muñeca, de 10 a 25 px más anchos que el brazo, por encima de la mano. También quedan bien sobre los puños de las chaquetas.
+- **Cinturones:**
+  - Sobre la pretina de los cinco pantalones y las cuatro faldas, unos 9 px más anchos que el pantalón.
+  - Sobre los vestidos ceñidos (slip, bodycon y glitter) quedan a la altura de la cadera.
+  - Sobre el Babydoll quedan más estrechos que el vuelo; ver las variantes opcionales.
+- **Diez peinados y cuatro muñecas:** sin choques.
+- **Juego (celular 390 × 844 y escritorio 1440 × 900):**
+  - Miniaturas premium en la Accessories Store y el vestidor; el probador muestra la versión premium.
+  - Compra de los nueve accesorios que no vienen en los looks iniciales: carrito de 9 líneas.
+  - Inventario de los 23 con las cuatro muñecas.
+  - Toque (Tote, Gotas Rosé, Perlas, Lentes Corazón, Diadema) y arrastre (Bolso Corazón, Brazaletes Rock, Cinturón Tachas) en las cuatro muñecas.
+  - El look se conserva al recargar.
+  - Sin desplazamiento vertical ni errores en la consola.
+- **Pulseras Doradas:** su WebP pesa 4020 bytes, por debajo del límite de 4 KB de Vite, así que la compilación lo incrusta como `data:image/webp`. Se comprobó que la miniatura y el probador lo muestran (no es un fallo; las demás capas se sirven como archivos).
+- 37 pruebas, lint, TypeScript y compilación correctos.
+
+**Observaciones (no bloquean):**
+- Como en el vectorial, el mechón delantero de los peinados largos tapa parte del bolso y de los aretes.
+- Los Aros Dorados y los Plateados comparten geometría, y los dos cinturones también (cambian color y herrajes).
+
+Capturas: `docs/capturas/accesorios-lote-07/`.
