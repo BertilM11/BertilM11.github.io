@@ -75,6 +75,12 @@ export function Doll({ character, look, view = 'full', className, title, animate
   const fit = bottom?.art.kind === 'vector' ? bottom.art.params?.fit : undefined;
   const shoesUnder = bottom?.art.kind === 'vector' && bottom.art.shape === 'pants' && fit !== 'skinny';
 
+  /* Variante condicionada al vestido: si hay un arte premium específico para esta
+     combinación (items/variants/<vestido>/<prenda>), se usa en lugar del normal.
+     Hoy solo existe para los cinturones con dress-babydoll. Sin variante, nada cambia. */
+  const belt = itemOf(look, 'belt');
+  const beltVariant = belt && dress ? registry.get(K.itemVariant(belt.id, dress.id), cid) : null;
+
   const backs: ReactNode[] = (['jacket', 'bag'] as Slot[])
     .map((s) => itemOf(look, s))
     .filter((it): it is ClothingItem => !!it)
@@ -177,7 +183,7 @@ export function Doll({ character, look, view = 'full', className, title, animate
         {!shoesUnder && itemLayer(itemOf(look, 'shoes'), 'shoes')}
         {itemLayer(top, 'top')}
         {itemLayer(dress, 'dress')}
-        {itemLayer(itemOf(look, 'belt'), 'belt')}
+        {beltVariant ? <RasterImage key={beltVariant.key} asset={beltVariant} layer="belt" /> : itemLayer(belt, 'belt')}
         {itemLayer(itemOf(look, 'necklace'), 'necklace')}
         {itemLayer(itemOf(look, 'jacket'), 'jacket')}
         <g data-zone="nails">
