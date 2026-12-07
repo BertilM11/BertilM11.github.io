@@ -19,7 +19,7 @@ Rama: `premium-art-scenes`, creada desde `main` después de fusionar el PR #14 (
 
 | Recurso | Archivo | SHA-256 | Formato | Uso | Estado |
 |---|---|---|---|---|---|
-| Inicio sin tarima | `scenes/home-menu.webp` | `f4c3ad2fcd74cf2548fc5cd20ee56cacab31904b61ff5c486f6d251865421668` | 2560 × 1440, RGB, WebP calidad 80, 268 KB | Menú principal tras JUGAR; si falta se usa `home.webp` | Pendiente de aprobación visual |
+| Inicio sin tarima | `scenes/home-menu.webp` | `f4c3ad2fcd74cf2548fc5cd20ee56cacab31904b61ff5c486f6d251865421668` | 2560 × 1440, RGB, WebP calidad 80, 268 KB | Menú principal tras JUGAR; si falta se usa `home.webp` | Aprobado (7 dic 2026) |
 
 ## Lote 09A — inicio (paquete `DOLLITUDE_ESCENARIO_INICIO.zip`, 7 dic 2026)
 
@@ -46,6 +46,8 @@ No se ocultó ninguna para no cambiar el diseño aprobado. Opciones para decidir
 Capturas: `docs/capturas/escenario-inicio/`.
 
 ## Lote 09B — variante del menú sin tarima (paquete `DOLLITUDE_INICIO_SIN_TARIMA.zip`, 7 dic 2026)
+
+**Estado: aprobado el 7 de diciembre de 2026** (variante `home-menu.webp` y ajuste de contraste del logotipo).
 
 Uso de los fondos:
 - **Portada:** `home.webp`, con su tarima, sin cambios.
