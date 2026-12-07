@@ -34,11 +34,20 @@ Rama de trabajo: `premium-art-clothing`, creada desde `main` después de fusiona
 | Bodycon Star Night (`dress-star-bodycon`, Vestidos, 240) | `items/dress-star-bodycon.webp` | `9353b03c67ec72502c9ed48cc62b2ad3fbd4152ea92281afca99e6e7970cfefa` | x 544–1061, y 1610–2710 | Aprobado (6 dic 2026) |
 | Babydoll Bubblegum (`dress-babydoll`, Vestidos, 220) | `items/dress-babydoll.webp` (refinamiento 1) | `82956b1aa6ed665fd983e0b4b24cf39342fe1d98fe5b18fd96229be903e60d94` | x 401–1196, y 1532–2860 | Aprobado (6 dic 2026) |
 | Mini Disco Glitter (`dress-glitter-mini`, Vestidos, 280) | `items/dress-glitter-mini.webp` (refinamiento 1) | `b545a832f0384b2d99a4f83cc0bb4d6c087f9b1d7b4cb08e2b5992d3aada4edd` | x 422–1179, y 1534–2770 | Aprobado (6 dic 2026) |
-| Fur Crop Rosa (`jacket-fur-pink`, Chaquetas, 320, capa `jacket`) | `items/jacket-fur-pink.webp` (refinamiento 1) | `c92171f6d166f1dfe85720ec3f89ac7d0aca6491ccf517cd25762b38cb8ce107` | x 366–1226, y 1456–2467 | Pendiente de aprobación visual |
-| Fur Crop Noir (`jacket-fur-black`, Chaquetas, 320) | `items/jacket-fur-black.webp` (refinamiento 1) | `68dc83d935070ec658a73242d27db1924d0164d7ad11a84af6f4823c4eabf24b` | x 366–1231, y 1459–2467 | Pendiente de aprobación visual |
-| Moto Leather (`jacket-moto`, Chaquetas, 300) | `items/jacket-moto.webp` (refinamiento 1) | `b05202c6742525772b966763b892355553e8029c86291e2806fef08dd83c852f` | x 376–1204, y 1466–2467 | Pendiente de aprobación visual |
-| Denim Crop (`jacket-denim`, Chaquetas, 230) | `items/jacket-denim.webp` (refinamiento 1) | `2ee47101091fab6b331aaa980115823778c1e5369d35ac3aab02ec4392c1b970` | x 383–1201, y 1447–2467 | Pendiente de aprobación visual |
-| Bomber Satín Lila (`jacket-bomber-lilac`, Chaquetas, 260) | `items/jacket-bomber-lilac.webp` (refinamiento 1) | `713424d9507131a8fe807d9b06a2c4856a13e64f2f3e27a881950c72a46e60c6` | x 350–1238, y 1448–2467 | Pendiente de aprobación visual |
+| Fur Crop Rosa (`jacket-fur-pink`, Chaquetas, 320, capa `jacket`) | `items/jacket-fur-pink.webp` (refinamiento 1) | `c92171f6d166f1dfe85720ec3f89ac7d0aca6491ccf517cd25762b38cb8ce107` | x 366–1226, y 1456–2467 | Aprobado (6 dic 2026) |
+| Fur Crop Noir (`jacket-fur-black`, Chaquetas, 320) | `items/jacket-fur-black.webp` (refinamiento 1) | `68dc83d935070ec658a73242d27db1924d0164d7ad11a84af6f4823c4eabf24b` | x 366–1231, y 1459–2467 | Aprobado (6 dic 2026) |
+| Moto Leather (`jacket-moto`, Chaquetas, 300) | `items/jacket-moto.webp` (refinamiento 1) | `b05202c6742525772b966763b892355553e8029c86291e2806fef08dd83c852f` | x 376–1204, y 1466–2467 | Aprobado (6 dic 2026) |
+| Denim Crop (`jacket-denim`, Chaquetas, 230) | `items/jacket-denim.webp` (refinamiento 1) | `2ee47101091fab6b331aaa980115823778c1e5369d35ac3aab02ec4392c1b970` | x 383–1201, y 1447–2467 | Aprobado (6 dic 2026) |
+| Bomber Satín Lila (`jacket-bomber-lilac`, Chaquetas, 260) | `items/jacket-bomber-lilac.webp` (refinamiento 1) | `713424d9507131a8fe807d9b06a2c4856a13e64f2f3e27a881950c72a46e60c6` | x 350–1238, y 1448–2467 | Aprobado (6 dic 2026) |
+| Plataformas Noir (`shoes-platform-black`, Plataformas, 260, capa `shoes`) | `items/shoes-platform-black.webp` | `72c7bbd49e2b2e801245983ac36f58a941764e2b3f09d95d065b495c03cc8d9d` | x 611–988, y 3440–3959 | Pendiente de aprobación visual |
+| Botas Buckle Blancas (`shoes-boots-white`, Botas, 290) | `items/shoes-boots-white.webp` | `30dc9ebef364cf332e12381f39b6fc4b08d9609f42949846ec87fddf747adbe0` | x 622–977, y 3050–3959 | Pendiente de aprobación visual |
+| Botas Noir + Calentadores (`shoes-boots-black-warm`, Botas, 290) | `items/shoes-boots-black-warm.webp` | `057dadd25bbbbe4244e87107e5c9e154d64585e976932f78d2627a98ef978320` | x 622–977, y 3100–3959 | Pendiente de aprobación visual |
+| Botas Altas Rosa Charol (`shoes-knee-pink`, Botas, 310) | `items/shoes-knee-pink.webp` | `0d60acc04760902e87d3291abc358c56b99af4a24eff1497f43b2bb3c638ae5f` | x 617–979, y 3080–3959 | Pendiente de aprobación visual |
+| Sneakers Chunky (`shoes-sneaker-chunky`, Tenis, 180) | `items/shoes-sneaker-chunky.webp` | `63992d0c4ceed9b141a67c01b1b36696f2ce6b1ec1a7ef74a39fa35910513cfd` | x 610–989, y 3650–3959 | Pendiente de aprobación visual |
+| Sneakers Lila Glow (`shoes-sneaker-lilac`, Tenis, 190) | `items/shoes-sneaker-lilac.webp` | `ced4045a5f358c27680b02e905efbce779686999e4e90ac98923d7fd9afcbd00` | x 610–989, y 3650–3959 | Pendiente de aprobación visual |
+| Tacones Chrome (`shoes-heels-chrome`, Tacones, 240) | `items/shoes-heels-chrome.webp` | `59634289ba7f92c4ce18897976e36e6a855c3e03d6baa5903cf61c3d6e67d4eb` | x 613–986, y 3615–3959 | Pendiente de aprobación visual |
+| Tacones Strappy Rosa (`shoes-heels-pink`, Tacones, 220) | `items/shoes-heels-pink.webp` | `45e743fb8e93153ae394a73999194c59cdf43773bc9a8eac55552f775275e3ce` | x 613–986, y 3615–3959 | Pendiente de aprobación visual |
+| Mary Jane Plataforma (`shoes-maryjane`, Plataformas, 230) | `items/shoes-maryjane.webp` | `d9be2d878edcf703360cb8610aa91916b0fc3bb1774e382db9b85620df956fd9` | x 611–988, y 3660–3959 | Pendiente de aprobación visual |
 
 ## Piloto 01 — blusas (paquete `DOLLITUDE_ROPA_PILOTO.zip`, 6 dic 2026)
 
@@ -151,7 +160,7 @@ Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA y la
 
 Son de 13 a 18 px de ancho y de 21 a 37 px de alto en el lienzo premium (unos 4 × 9 px en pantalla). Corrección sugerida para el artista: extender la pretina hasta y ≈ 2300 en esas zonas o cubrir la esquina con el borde del pantalón. No se modificó el arte.
 
-**Pendiente para la fase de calzado premium (no es defecto del arte nuevo):** con el flare, el puño de las botas `shoes-boots-white`, `shoes-boots-black-warm` y `shoes-knee-pink` asoma a los lados de la rodilla. Ya pasaba con el pantalón vectorial original, y la versión premium lo reduce. Depende del arte vectorial de las botas y del orden de capas, así que se dejó sin cambios.
+**Resuelto en el lote 06 (calzado premium):** con el flare, el puño de las botas `shoes-boots-white`, `shoes-boots-black-warm` y `shoes-knee-pink` asoma a los lados de la rodilla. Ya pasaba con el pantalón vectorial original, y la versión premium lo reduce. Depende del arte vectorial de las botas y del orden de capas, así que se dejó sin cambios.
 
 Capturas: `docs/capturas/prendas-lote-03/` (comparativa original | premium, conjuntos completos con las ocho blusas premium, zapatos y botas, accesorios, cintura, defecto anotado y juego en celular y escritorio).
 
@@ -177,7 +186,7 @@ Solo se sustituyeron los cinco pantalones. Las faldas y los demás recursos no c
 - **Compatibilidad:** cinturones (studded y brown-gold), las ocho blusas premium, bolsos y las cinco chaquetas se superponen en el orden correcto con las cuatro muñecas.
 - **Juego (celular 390 × 844 y escritorio 1440 × 900):** tienda, probador, compra de las cinco prendas, inventario, toque, arrastre y recarga correctos; sin desplazamiento vertical ni errores en la consola.
 - 37 pruebas, lint, TypeScript y compilación correctos.
-- Pendiente, por indicación: el puño de las botas altas que asoma junto a la rodilla con el flare se resolverá en la fase de calzado premium.
+- El puño de las botas altas que asomaba junto a la rodilla con el flare quedó resuelto en el lote 06 (calzado premium).
 
 Capturas: `docs/capturas/prendas-lote-03/refinamiento-1/`.
 
@@ -247,7 +256,7 @@ Capturas: `docs/capturas/prendas-lote-04/refinamiento-1/`.
 
 ## Lote 05 — chaquetas (paquete `DOLLITUDE_CHAQUETAS_LOTE05.zip`, 6 dic 2026)
 
-**Estado:** las cinco chaquetas recibieron el refinamiento 1 (puños) y están pendientes de aprobación visual.
+**Estado:** las cinco chaquetas quedaron aprobadas el 6 de diciembre de 2026 con el refinamiento 1, conservando la superposición natural del puño de Crop Tejido Rosé. En total hay 26 prendas premium aprobadas.
 
 Cinco capas `jacket` (delanteras, sin capa trasera): `jacket-fur-pink`, `jacket-fur-black`, `jacket-moto`, `jacket-denim` y `jacket-bomber-lilac`.
 
@@ -313,3 +322,36 @@ Solo se sustituyeron las cinco chaquetas. Los otros 104 recursos no cambiaron (1
 - 37 pruebas, lint, TypeScript y compilación correctos.
 
 Capturas: `docs/capturas/prendas-lote-05/refinamiento-1/`.
+
+## Lote 06 — calzado (paquete `DOLLITUDE_CALZADO_LOTE06.zip`, 6 dic 2026)
+
+Nueve capas `shoes`: `shoes-platform-black`, `shoes-boots-white`, `shoes-boots-black-warm`, `shoes-knee-pink`, `shoes-sneaker-chunky`, `shoes-sneaker-lilac`, `shoes-heels-chrome`, `shoes-heels-pink` y `shoes-maryjane`.
+
+Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA, las cajas alfa y los píxeles visibles coinciden con su `validacion.json`. Los 109 recursos anteriores no cambiaron (109 de 109 huellas iguales). Catálogo, personajes, motor y mecánicas sin cambios.
+
+**Orden de capas (sin cambios en el motor):** la regla actual del motor ya da el orden correcto con las capas premium. El calzado va bajo el pantalón (profundidad 40) con los pantalones anchos, rectos y acampanados (Cargo Denim, Cargo Rock Chains, Jeans Ice Wash y Flare Rosa Satín). Va sobre la prenda (profundidad 55) con el Skinny Leather, las faldas y los vestidos. No hizo falta modificar el motor.
+
+**Verificado:**
+- **Alineación:** los centros de los pares quedan en x ≈ 705/892 (las piernas, en x ≈ 706/893) y las suelas apoyan en y 3956–3959, igual en las cuatro muñecas (silueta común). Las cañas siguen la pierna sin escalones.
+- **Cobertura del pie:** las plataformas, las tres botas y los dos sneakers cubren el pie por completo. En los sneakers solo se ve el tobillo por encima del cuello.
+- **Simetría y separación:** asimetría izquierda/derecha del 1,1–2,9 %, propia del dibujo (hebillas y lazos). Los pares nunca se tocan (separación mínima de 6–17 px en el lienzo premium).
+- **Detalles:** cordones, hebillas, tachas, calentadores de punto, charol, cromo, satén y suelas dentadas continuos y sin cortes.
+- **Aberturas de tacones y Mary Jane:** sobre los cuatro tonos de piel se ve el empeine dentro de la abertura y parte de la plantilla, sin halos ni recortes de color. Con lupa, el borde de la piel sigue la punta del pie de la muñeca y es recto; a escala de juego parece un empeine natural.
+- **Flare Rosa Satín con botas altas — corregido:** las cañas de Botas Buckle Blancas, Botas Noir + Calentadores, Botas Altas Rosa Charol y Plataformas Noir ya no asoman por encima del bajo (0 px visibles por encima de y 3700 con el flare, los cargos y los jeans rectos; antes el puño de las botas se veía junto a la rodilla).
+- **Skinny Leather:** las botas se dibujan sobre el pantalón, que queda metido en la caña. Las zapatillas, los tacones y la Mary Jane dejan ver el bajo del skinny.
+- **Faldas y vestidos:** las nueve parejas combinan con las cuatro faldas y los cuatro vestidos.
+- **Juego (celular 390 × 844 y escritorio 1440 × 900):**
+  - Miniaturas premium en la Shoe Store y el vestidor; el probador muestra la versión premium.
+  - Plataformas Noir, las dos botas blancas/negras y Sneakers Chunky aparecen como «Tuyo» (looks iniciales y kit).
+  - Compra de Mary Jane (230), Botas Altas Rosa (310), Sneakers Lila (190), Tacones Chrome (240) y Tacones Strappy (220): carrito de 5 líneas.
+  - Inventario, toque, arrastre y recarga con las cuatro muñecas.
+  - Sin desplazamiento vertical ni errores en la consola.
+  - En celular, la cuadrícula de Zapatos (9 pares) se desplaza en horizontal, como ya hacía.
+- 37 pruebas, lint, TypeScript y compilación correctos.
+
+**Observaciones (no bloquean):**
+- **Botas Noir + Calentadores:** la caña es 3–4 px más estrecha que la pierna en sus bordes exteriores. Asoma una línea de piel de x 665–670, y 3600–3707 (pie izquierdo) y x 931–934, y 3643–3705 (pie derecho): 449 px en total, menos de 1 px en pantalla.
+- **Resolución:** según el LEEME, las texturas se reescalaron desde una hoja generada; con lupa se ven algo más suaves que la ropa, pero a escala de juego no se nota.
+- **Miniaturas:** las zapatillas, los tacones y la Mary Jane ocupan menos alto en su tarjeta que las botas porque se recortan por el contenido; se reconocen bien.
+
+Capturas: `docs/capturas/prendas-lote-06/` (comparativa original | premium de los nueve pares sobre las cuatro muñecas, flare, skinny y cargo con los nueve pares, jeans, Cargo Rock Chains, faldas y vestidos, aberturas en los cuatro tonos de piel y juego en celular y escritorio).

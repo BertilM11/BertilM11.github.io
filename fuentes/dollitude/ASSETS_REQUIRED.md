@@ -16,14 +16,14 @@
 
 ### Estado de entrega
 
-**109 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
+**118 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
 
 | Grupo | Entregados | Obligatorios | Pendientes |
 |---|---:|---:|---:|
 | Personajes | 16 | 16 | 0 |
 | Máscaras de maquillaje | 48 | 48 | 0 |
 | Peinados | 19 | 19 | 0 |
-| Prendas y accesorios | 26 | 58 | 32 |
+| Prendas y accesorios | 35 | 58 | 23 |
 | Diseños de uñas | 0 | 6 | 6 |
 | Escenarios | 0 | 8 | 8 |
 
@@ -265,15 +265,15 @@ Los zapatos usan `shoesUnder` cuando la prenda inferior es un pantalón ancho, r
 | `assets-premium/items/jacket-denim-back.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | itemBack (15) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | No | Opcional: parte trasera de Denim Crop (interior del cuello, correa por la espalda). |
 | `assets-premium/items/jacket-bomber-lilac.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | jacket (80) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Bomber Satín Lila (Chaquetas). |
 | `assets-premium/items/jacket-bomber-lilac-back.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | itemBack (15) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | No | Opcional: parte trasera de Bomber Satín Lila (interior del cuello, correa por la espalda). |
-| `assets-premium/items/shoes-platform-black.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Plataformas Noir (Plataformas). |
-| `assets-premium/items/shoes-boots-white.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Botas Buckle Blancas (Botas). |
-| `assets-premium/items/shoes-boots-black-warm.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Botas Noir + Calentadores (Botas). |
-| `assets-premium/items/shoes-knee-pink.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Botas Altas Rosa Charol (Botas). |
-| `assets-premium/items/shoes-sneaker-chunky.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Sneakers Chunky (Tenis). |
-| `assets-premium/items/shoes-sneaker-lilac.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Sneakers Lila Glow (Tenis). |
-| `assets-premium/items/shoes-heels-chrome.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Tacones Chrome (Tacones). |
-| `assets-premium/items/shoes-heels-pink.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Tacones Strappy Rosa (Tacones). |
-| `assets-premium/items/shoes-maryjane.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Mary Jane Plataforma (Plataformas). |
+| `assets-premium/items/shoes-platform-black.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Plataformas Noir (Plataformas). |
+| `assets-premium/items/shoes-boots-white.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Botas Buckle Blancas (Botas). |
+| `assets-premium/items/shoes-boots-black-warm.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Botas Noir + Calentadores (Botas). |
+| `assets-premium/items/shoes-knee-pink.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Botas Altas Rosa Charol (Botas). |
+| `assets-premium/items/shoes-sneaker-chunky.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Sneakers Chunky (Tenis). |
+| `assets-premium/items/shoes-sneaker-lilac.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Sneakers Lila Glow (Tenis). |
+| `assets-premium/items/shoes-heels-chrome.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Tacones Chrome (Tacones). |
+| `assets-premium/items/shoes-heels-pink.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Tacones Strappy Rosa (Tacones). |
+| `assets-premium/items/shoes-maryjane.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | shoes (55) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Mary Jane Plataforma (Plataformas). |
 | `assets-premium/items/bag-baguette-pink.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bag (100) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Baguette Rosa (Bolsos). |
 | `assets-premium/items/bag-baguette-pink-back.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | itemBack (15) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | No | Opcional: parte trasera de Baguette Rosa (interior del cuello, correa por la espalda). |
 | `assets-premium/items/bag-baguette-cream.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bag (100) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Baguette Crema (Bolsos). |
