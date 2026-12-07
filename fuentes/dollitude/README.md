@@ -52,9 +52,37 @@ tests/         pruebas funcionales
 docs/          documentación técnica
 ```
 
-**V2 (rediseño visual):** el motor ya usa recursos PNG/WebP premium que se colocan en `assets-premium/`; mientras falten, se ve el arte vectorial provisional. Inventario exacto en [ASSETS_REQUIRED.md](ASSETS_REQUIRED.md) (`npm run assets:inventory`). Cambios en [CHANGELOG.md](CHANGELOG.md).
+## Edición premium 1.0.0 (base oficial)
 
-Base oficial de personajes del arte premium (revisión 1, las cuatro muñecas): [docs/BASE_PERSONAJES.md](docs/BASE_PERSONAJES.md).
+La versión **1.0.0**, del 7 de diciembre de 2026, es la **primera edición premium completa** y la base oficial de DOLLITUDE. Etiqueta Git: `dollitude-v1.0.0`.
+
+| Contenido | Cantidad |
+|---|---|
+| Muñecas (Nina, Lia, Vera y Sofi) | 4 |
+| Artículos de moda: blusas, pantalones y faldas, vestidos, chaquetas, calzado y accesorios | 58 |
+| Peinados premium | 10 |
+| Tintes de cabello | 8 |
+| Productos de maquillaje (32 faciales y 8 esmaltes) | 40 |
+| Escenarios premium (inicio, vestidor, maquillaje, centro comercial y cuatro tiendas) | 8 |
+| Recursos premium en `assets-premium/` (155 obligatorios y 3 variantes opcionales) | 158 |
+
+Toda la dirección artística está aprobada. Las huellas SHA-256 de los 158 recursos están en [docs/RECURSOS_PREMIUM_SHA256.txt](docs/RECURSOS_PREMIUM_SHA256.txt); para comprobarlas, ejecuta `sha256sum -c docs/RECURSOS_PREMIUM_SHA256.txt` desde esta carpeta. El informe del cierre está en [docs/REVISION_FINAL_1.0.0.md](docs/REVISION_FINAL_1.0.0.md).
+
+El motor dibuja los recursos PNG/WebP de `assets-premium/` por capas. Si falta alguno, usa el arte vectorial provisional como respaldo. Inventario exacto en [ASSETS_REQUIRED.md](ASSETS_REQUIRED.md) (`npm run assets:inventory`). Cambios en [CHANGELOG.md](CHANGELOG.md).
+
+### Documentación del arte y de la interfaz
+
+- Personajes: [docs/BASE_PERSONAJES.md](docs/BASE_PERSONAJES.md), [docs/REVISIONES_ARTE.md](docs/REVISIONES_ARTE.md)
+- Peinados: [docs/PEINADOS_PREMIUM.md](docs/PEINADOS_PREMIUM.md)
+- Prendas y accesorios: [docs/PRENDAS_PREMIUM.md](docs/PRENDAS_PREMIUM.md), [docs/VARIANTES_CINTURON_BABYDOLL.md](docs/VARIANTES_CINTURON_BABYDOLL.md)
+- Uñas: [docs/UNAS_PREMIUM.md](docs/UNAS_PREMIUM.md), [docs/UNAS_INTENSIDAD_PROBADOR.md](docs/UNAS_INTENSIDAD_PROBADOR.md)
+- Escenarios: [docs/ESCENARIOS_PREMIUM.md](docs/ESCENARIOS_PREMIUM.md)
+- Ajustes de interfaz aprobados:
+  - [encuadre móvil](docs/INTERFAZ_ENCUADRE_MOVIL.md)
+  - [logotipo de inicio](docs/INTERFAZ_ESCENARIO_INICIO.md)
+  - [texto de ayuda del maquillaje](docs/INTERFAZ_ESCENARIO_MAQUILLAJE.md)
+  - [descripciones del centro comercial](docs/INTERFAZ_DESCRIPCIONES_CENTRO_COMERCIAL.md)
+  - [pestañas activas](docs/INTERFAZ_PESTANAS_ACTIVAS.md)
 
 Más detalles en [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md), [docs/PRUEBAS.md](docs/PRUEBAS.md) y [ASSETS_REQUIRED.md](ASSETS_REQUIRED.md).
 

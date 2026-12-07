@@ -2,7 +2,7 @@
 
 > Archivo generado por `npm run assets:inventory` a partir del motor (`src/engine/inventory.ts`). No lo edites a mano: si cambia el catálogo, vuelve a generarlo.
 
-**Total: 155 recursos obligatorios** y 128 opcionales (1 no aplicable).
+**Total: 155 recursos obligatorios** y 129 opcionales (1 no aplicable).
 
 | Grupo | Obligatorios | Opcionales | No aplica |
 |---|---:|---:|---:|
@@ -11,12 +11,12 @@
 | Peinados | 19 | 10 | 0 |
 | Prendas y accesorios | 58 | 10 | 0 |
 | Diseños de uñas | 6 | 0 | 0 |
-| Escenarios | 8 | 0 | 0 |
+| Escenarios | 8 | 1 | 0 |
 | Miniaturas | 0 | 108 | 0 |
 
 ### Estado de entrega
 
-**147 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
+**155 de 155 obligatorios entregados** (1 de 129 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
 
 | Grupo | Entregados | Obligatorios | Pendientes |
 |---|---:|---:|---:|
@@ -25,7 +25,7 @@
 | Peinados | 19 | 19 | 0 |
 | Prendas y accesorios | 58 | 58 | 0 |
 | Diseños de uñas | 6 | 6 | 0 |
-| Escenarios | 0 | 8 | 8 |
+| Escenarios | 8 | 8 | 0 |
 
 Mientras un recurso no exista, el juego usa el **arte vectorial provisional** (no es arte final). En Configuración → *Recursos gráficos* se ve cuántos están cargados.
 
@@ -314,18 +314,19 @@ Los zapatos usan `shoesUnder` cuando la prenda inferior es un pantalón ancho, r
 | `assets-premium/nail-designs/leopard.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | nails (93) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Decoración «leopard» colocada exactamente sobre las 10 uñas de la pose estándar. |
 | `assets-premium/nail-designs/chrome.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | nails (93) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Decoración «chrome» colocada exactamente sobre las 10 uñas de la pose estándar. |
 
-### Escenarios (8 obligatorios)
+### Escenarios (8 obligatorios, 1 opcionales)
 
 | Archivo | Entregado | Dimensiones | Formato | Fondo | Tipo | Capa (prof.) | Compatibilidad | Oblig. | Notas |
 |---|:-:|---|---|---|---|---|---|:-:|---|
-| `assets-premium/scenes/home.webp` | — | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Estudio/pasarela con luces rosas; centro despejado para la muñeca. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
-| `assets-premium/scenes/wardrobe.webp` | — | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Vestidor de lujo: espejo con focos, percheros, cortinas, tarima al centro. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
-| `assets-premium/scenes/makeup.webp` | — | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Tocador estilo camerino con espejo y focos, productos en repisas. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
-| `assets-premium/scenes/mall.webp` | — | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Pasillo de centro comercial con las 4 vitrinas iluminadas. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
-| `assets-premium/scenes/store-fashion.webp` | — | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Interior de Fashion Boutique: percheros, maniquíes, letrero neón. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
-| `assets-premium/scenes/store-shoes.webp` | — | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Interior de Shoe Store: repisas de zapatos, puf, alfombra. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
-| `assets-premium/scenes/store-beauty.webp` | — | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Interior de Beauty Studio: estantes de cosméticos, espejo de tocador. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
-| `assets-premium/scenes/store-accessories.webp` | — | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Interior de Accessories Store: vitrinas de joyería, bolsos en exhibidores. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
+| `assets-premium/scenes/home.webp` | ✔ | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Estudio/pasarela con luces rosas; centro despejado para la muñeca. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
+| `assets-premium/scenes/wardrobe.webp` | ✔ | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Vestidor de lujo: espejo con focos, percheros, cortinas, sin tarima fija (la tarima dinámica la dibuja la interfaz bajo la muñeca). Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
+| `assets-premium/scenes/makeup.webp` | ✔ | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Tocador estilo camerino con espejo y focos, productos en repisas. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
+| `assets-premium/scenes/mall.webp` | ✔ | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Pasillo de centro comercial decorativo (vitrinas y escaleras mecánicas); los cuatro accesos a las tiendas los dibuja la interfaz. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
+| `assets-premium/scenes/store-fashion.webp` | ✔ | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Interior de Fashion Boutique: percheros, maniquíes, letrero neón. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
+| `assets-premium/scenes/store-shoes.webp` | ✔ | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Interior de Shoe Store: repisas de zapatos, puf, alfombra. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
+| `assets-premium/scenes/store-beauty.webp` | ✔ | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Interior de Beauty Studio: estantes de cosméticos, espejo de tocador. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
+| `assets-premium/scenes/store-accessories.webp` | ✔ | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Interior de Accessories Store: vitrinas de joyería, bolsos en exhibidores. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
+| `assets-premium/scenes/home-menu.webp` | ✔ | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Menú principal (si falta se usa scenes/home) | No | Opcional: variante del salón de inicio sin tarima fija para el menú principal; la tarima la dibuja la interfaz bajo la muñeca. |
 
 ### Miniaturas (0 obligatorios, 108 opcionales)
 
