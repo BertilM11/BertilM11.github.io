@@ -1,17 +1,17 @@
 # Diseños de uñas premium
 
-Rama: `premium-art-nails`, creada desde `main` después de fusionar los PR #12 (prendas y accesorios) y #13 (cinturones del Babydoll). Paquete: `DOLLITUDE_UNAS_LOTE08.zip` (7 dic 2026). **Pendiente de aprobación visual.**
+Rama: `premium-art-nails`, creada desde `main` después de fusionar los PR #12 (prendas y accesorios) y #13 (cinturones del Babydoll). Paquete: `DOLLITUDE_UNAS_LOTE08.zip` (7 dic 2026). **Aprobados el 7 de diciembre de 2026.**
 
 ## Registro
 
 | Esmalte (catálogo) | Archivo | SHA-256 | Recuadro útil | Estado |
 |---|---|---|---|---|
-| Francesa Clásica (`nail-french`, 45) | `nail-designs/french.webp` | `e90ea2a78aed06a5ad96c3e06035ce6bfb88bb62a4d85259d237c2368ea7a4d8` | x 403–1196, y 2622–2714 | Pendiente de aprobación visual |
-| Glitter Lila (`nail-glitter`, 50) | `nail-designs/glitter.webp` | `7176b88b82ca33eaedba132d3ef7e60ef740f8a248c2d723b9e350af15acb324` | x 403–1196, y 2622–2714 | Pendiente de aprobación visual |
-| Estrellitas (`nail-stars`, 55) | `nail-designs/stars.webp` | `d32ce82dc3b879c05e4c790d96513f862e341eb704d65a67960d2a9190c88991` | x 403–1196, y 2622–2714 | Pendiente de aprobación visual |
-| Corazones (`nail-hearts`, 55) | `nail-designs/hearts.webp` | `ebda19c78705f67277b4c660819833386cab6430823c4e9758d7994dc374cd7d` | x 403–1196, y 2622–2714 | Pendiente de aprobación visual |
-| Leopardo (`nail-leopard`, 55) | `nail-designs/leopard.webp` | `1f640370ca956b8dc5084394b3c048e3fb70af6224e96468fe3315a4a92af935` | x 403–1196, y 2622–2714 | Pendiente de aprobación visual |
-| Chrome Espejo (`nail-chrome`, 50) | `nail-designs/chrome.webp` | `b7c9e8d18aad107d0d2a784ffe3452696f9b7c1a3f8ca43cc77cac7b302dce83` | x 403–1196, y 2622–2714 | Pendiente de aprobación visual |
+| Francesa Clásica (`nail-french`, 45) | `nail-designs/french.webp` | `e90ea2a78aed06a5ad96c3e06035ce6bfb88bb62a4d85259d237c2368ea7a4d8` | x 403–1196, y 2622–2714 | Aprobado (7 dic 2026) |
+| Glitter Lila (`nail-glitter`, 50) | `nail-designs/glitter.webp` | `7176b88b82ca33eaedba132d3ef7e60ef740f8a248c2d723b9e350af15acb324` | x 403–1196, y 2622–2714 | Aprobado (7 dic 2026) |
+| Estrellitas (`nail-stars`, 55) | `nail-designs/stars.webp` | `d32ce82dc3b879c05e4c790d96513f862e341eb704d65a67960d2a9190c88991` | x 403–1196, y 2622–2714 | Aprobado (7 dic 2026) |
+| Corazones (`nail-hearts`, 55) | `nail-designs/hearts.webp` | `ebda19c78705f67277b4c660819833386cab6430823c4e9758d7994dc374cd7d` | x 403–1196, y 2622–2714 | Aprobado (7 dic 2026) |
+| Leopardo (`nail-leopard`, 55) | `nail-designs/leopard.webp` | `1f640370ca956b8dc5084394b3c048e3fb70af6224e96468fe3315a4a92af935` | x 403–1196, y 2622–2714 | Aprobado (7 dic 2026) |
+| Chrome Espejo (`nail-chrome`, 50) | `nail-designs/chrome.webp` | `b7c9e8d18aad107d0d2a784ffe3452696f9b7c1a3f8ca43cc77cac7b302dce83` | x 403–1196, y 2622–2714 | Aprobado (7 dic 2026) |
 
 ## Verificación
 

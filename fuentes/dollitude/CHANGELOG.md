@@ -1,8 +1,8 @@
 # Cambios
 
-## 0.6.0 — Uñas premium (rama `premium-art-nails`, en revisión)
+## 0.6.0 — Uñas premium (aprobadas el 7 de diciembre de 2026)
 
-- Seis diseños premium de uñas a color en `nail-designs/` (`french`, `glitter`, `stars`, `hearts`, `leopard`, `chrome`), construidos sobre la máscara de uñas aprobada. Los dos esmaltes sólidos siguen igual. Pendientes de aprobación visual.
+- Seis diseños premium de uñas a color en `nail-designs/` (`french`, `glitter`, `stars`, `hearts`, `leopard`, `chrome`), construidos sobre la máscara de uñas aprobada. Los dos esmaltes sólidos siguen igual. Aprobados.
 - Registro y verificación en `docs/UNAS_PREMIUM.md`.
 
 ## 0.5.0 — Prendas y accesorios premium (aprobados el 7 de diciembre de 2026)
