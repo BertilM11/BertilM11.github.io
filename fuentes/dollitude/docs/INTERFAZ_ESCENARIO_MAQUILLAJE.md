@@ -1,6 +1,6 @@
 # Ajuste de interfaz: texto de ayuda del estudio de maquillaje
 
-Rama `premium-art-scenes` (PR #15), en un commit separado del escenario. Autorizado expresamente el 7 de diciembre de 2026.
+Rama `premium-art-scenes` (PR #15), en un commit separado del escenario. Autorizado expresamente y **aprobado el 7 de diciembre de 2026**.
 
 ## Problema
 

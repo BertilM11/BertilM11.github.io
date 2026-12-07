@@ -6,7 +6,7 @@
 - Lote 09B: variante opcional `scenes/home-menu.webp` (sin tarima fija) para el menú principal; `Scene` admite una `variant` opcional con respaldo al escenario. Aprobado (7 dic 2026).
 - Lote 09C: vestidor `scenes/wardrobe.webp`, sin tarima fija (se conserva la tarima dinámica). Aprobado (7 dic 2026).
 - Lote 09D: estudio de maquillaje `scenes/makeup.webp` (rostro y manos). Aprobado (7 dic 2026).
-- Ajuste de interfaz separado: píldora oscura para el texto de ayuda del estudio de maquillaje (contraste ≥ 4,5:1, sin cambiar la maquetación; `docs/INTERFAZ_ESCENARIO_MAQUILLAJE.md`). Autorizado el 7 dic 2026.
+- Ajuste de interfaz separado: píldora oscura para el texto de ayuda del estudio de maquillaje (contraste ≥ 4,5:1, sin cambiar la maquetación; `docs/INTERFAZ_ESCENARIO_MAQUILLAJE.md`). Aprobado el 7 dic 2026.
 - Rama actualizada con `main` (PR #16) mediante fusión normal.
 - Ajuste de interfaz separado: sombra oscura del logotipo solo con el escenario premium de inicio (`docs/INTERFAZ_ESCENARIO_INICIO.md`). Aprobado.
 
