@@ -30,10 +30,15 @@ Rama de trabajo: `premium-art-clothing`, creada desde `main` después de fusiona
 | Mini Utility Oliva (`skirt-olive-utility`, Faldas, 120) | `items/skirt-olive-utility.webp` | `5eede74914a5ae807521637686004aa5d1632e1617bde9af4e78258d9a227eef` | x 541–1060, y 2291–2605 | Aprobado (6 dic 2026) |
 | Mini Tartán Mora (`skirt-plaid`, Faldas, 130) | `items/skirt-plaid.webp` | `e35ab243be20a56397a59f9daea78e3baa9af661852a7d5d78f74c0c2382495e` | x 507–1094, y 2291–2629 | Aprobado (6 dic 2026) |
 | Mini Denim (`skirt-denim-mini`, Faldas, 110) | `items/skirt-denim-mini.webp` | `73f0e633fb08b97790097427c958f29ffa0f4e6451db9f521aecd3ded0411df5` | x 536–1065, y 2291–2605 | Aprobado (6 dic 2026) |
-| Slip Dress Champagne (`dress-slip-satin`, Vestidos, 260, capa `dress`) | `items/dress-slip-satin.webp` (refinamiento 1) | `83cf866e571f225908f8233be554a5558afddbf431a5902eca3521bbc4ad1572` | x 462–1137, y 1529–2850 | Pendiente de aprobación visual |
+| Slip Dress Champagne (`dress-slip-satin`, Vestidos, 260, capa `dress`) | `items/dress-slip-satin.webp` (refinamiento 1) | `83cf866e571f225908f8233be554a5558afddbf431a5902eca3521bbc4ad1572` | x 462–1137, y 1529–2850 | Aprobado (6 dic 2026) |
 | Bodycon Star Night (`dress-star-bodycon`, Vestidos, 240) | `items/dress-star-bodycon.webp` | `9353b03c67ec72502c9ed48cc62b2ad3fbd4152ea92281afca99e6e7970cfefa` | x 544–1061, y 1610–2710 | Aprobado (6 dic 2026) |
-| Babydoll Bubblegum (`dress-babydoll`, Vestidos, 220) | `items/dress-babydoll.webp` (refinamiento 1) | `82956b1aa6ed665fd983e0b4b24cf39342fe1d98fe5b18fd96229be903e60d94` | x 401–1196, y 1532–2860 | Pendiente de aprobación visual |
-| Mini Disco Glitter (`dress-glitter-mini`, Vestidos, 280) | `items/dress-glitter-mini.webp` (refinamiento 1) | `b545a832f0384b2d99a4f83cc0bb4d6c087f9b1d7b4cb08e2b5992d3aada4edd` | x 422–1179, y 1534–2770 | Pendiente de aprobación visual |
+| Babydoll Bubblegum (`dress-babydoll`, Vestidos, 220) | `items/dress-babydoll.webp` (refinamiento 1) | `82956b1aa6ed665fd983e0b4b24cf39342fe1d98fe5b18fd96229be903e60d94` | x 401–1196, y 1532–2860 | Aprobado (6 dic 2026) |
+| Mini Disco Glitter (`dress-glitter-mini`, Vestidos, 280) | `items/dress-glitter-mini.webp` (refinamiento 1) | `b545a832f0384b2d99a4f83cc0bb4d6c087f9b1d7b4cb08e2b5992d3aada4edd` | x 422–1179, y 1534–2770 | Aprobado (6 dic 2026) |
+| Fur Crop Rosa (`jacket-fur-pink`, Chaquetas, 320, capa `jacket`) | `items/jacket-fur-pink.webp` | `12ce58b61a454424fadf71a369045fedd4e5ca95c6aa54f49442dbe9c2d41099` | x 366–1226, y 1456–2511 | Pendiente de aprobación visual |
+| Fur Crop Noir (`jacket-fur-black`, Chaquetas, 320) | `items/jacket-fur-black.webp` | `8f7a5ee680c6da66c10b36349e69876150c84c14b2eea4d690d04e05851fc02c` | x 366–1231, y 1459–2512 | Pendiente de aprobación visual |
+| Moto Leather (`jacket-moto`, Chaquetas, 300) | `items/jacket-moto.webp` | `bcaa434e50f168f43938ed7cc0a25495ec07424f7edac9d03f4d6b7aeb0fb017` | x 376–1204, y 1466–2514 | Pendiente de aprobación visual |
+| Denim Crop (`jacket-denim`, Chaquetas, 230) | `items/jacket-denim.webp` | `ec6c2856f4b073c58438796310c259cd6fd508771ae7541c56fd635072136d59` | x 383–1201, y 1447–2509 | Pendiente de aprobación visual |
+| Bomber Satín Lila (`jacket-bomber-lilac`, Chaquetas, 260) | `items/jacket-bomber-lilac.webp` | `b7121efcc6f5867d86602cfb5c35475ae3df061a2e2b0f07b06ad2821858adf6` | x 350–1238, y 1448–2508 | Pendiente de aprobación visual |
 
 ## Piloto 01 — blusas (paquete `DOLLITUDE_ROPA_PILOTO.zip`, 6 dic 2026)
 
@@ -178,7 +183,7 @@ Capturas: `docs/capturas/prendas-lote-03/refinamiento-1/`.
 
 ## Lote 04 — vestidos (paquete `DOLLITUDE_VESTIDOS_LOTE04.zip`, 6 dic 2026)
 
-**Estado:** Bodycon Star Night aprobado el 6 de diciembre de 2026 con su silueta actual. Slip Dress Champagne, Babydoll Bubblegum y Mini Disco Glitter recibieron el refinamiento 1 (puntas de los tirantes) y están pendientes de aprobación visual.
+**Estado:** los cuatro vestidos quedaron aprobados el 6 de diciembre de 2026: Bodycon Star Night con su silueta original, y Slip Dress Champagne, Babydoll Bubblegum y Mini Disco Glitter con el refinamiento 1. En total hay 21 prendas premium aprobadas.
 
 Cuatro capas `dress`: `dress-slip-satin`, `dress-star-bodycon`, `dress-babydoll` y `dress-glitter-mini`.
 
@@ -239,3 +244,42 @@ Solo se sustituyeron Slip Dress Champagne, Babydoll Bubblegum y Mini Disco Glitt
 - Se mantienen las observaciones anteriores: el residuo imperceptible del contorno del sostén y los cinturones con el Babydoll (pendientes para la fase de accesorios).
 
 Capturas: `docs/capturas/prendas-lote-04/refinamiento-1/`.
+
+## Lote 05 — chaquetas (paquete `DOLLITUDE_CHAQUETAS_LOTE05.zip`, 6 dic 2026)
+
+Cinco capas `jacket` (delanteras, sin capa trasera): `jacket-fur-pink`, `jacket-fur-black`, `jacket-moto`, `jacket-denim` y `jacket-bomber-lilac`.
+
+Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA, las cajas alfa y los píxeles visibles coinciden con su `validacion.json`. Los 104 recursos anteriores no cambiaron (104 de 104 huellas iguales). Catálogo sin cambios: mismos identificadores, nombres, precios, categoría, ranura y profundidad (chaqueta 80, bajo manos 90, pulseras 95 y bolsos 100).
+
+**Verificado:**
+- **Hombros, brazos y mangas:** las cinco cubren por completo hombros y brazos en las cuatro muñecas (0 px de brazo descubierto entre el hombro y el puño, salvo lo indicado en la Bomber). Los peluches y la Bomber tienen la holgura prevista.
+- **Texturas y costuras:** peluche, cuero, denim y satén continuos, sin huecos. Sin bandas en cremalleras, botones, broches, bolsillos, puños de rib y pespuntes.
+- **Cuellos y abertura frontal:** solapas del peluche, cuello y solapas del moto, cuello camisero del denim y cuello de rib de la Bomber limpios. La abertura deja ver la blusa o el vestido y el cuello queda libre.
+- **Prendas inferiores:** el bajo del torso de las chaquetas termina sobre el talle. Las nueve prendas inferiores y los cuatro vestidos siguen visibles; solo las mangas pasan junto a la cadera.
+- **Mangas de las blusas:** Baby Tee Glitter y Top Lila Puff quedan cubiertas por las cinco chaquetas (0–12 px sueltos en el contorno del hombro, imperceptibles). Con Crop Tejido Rosé solo asoma el puño en la Bomber y el Denim (ver abajo).
+- **Combinaciones:** probadas con las ocho blusas, los cuatro vestidos, las nueve prendas inferiores, los diez peinados (el mechón delantero cae sobre la chaqueta como estaba previsto), las pulseras, los collares, los aretes, los cinco bolsos y los cinturones.
+- **Juego (celular 390 × 844 y escritorio 1440 × 900):**
+  - Miniaturas premium en la tienda y el vestidor; el probador muestra la versión premium.
+  - Fur Crop Rosa y Fur Crop Noir aparecen como «Tuyo» (looks iniciales de Nina y Sofi).
+  - Compra de Moto (300), Denim (230) y Bomber (260): carrito de 3 líneas.
+  - Inventario, toque, arrastre y recarga con las cuatro muñecas.
+  - Sin desplazamiento vertical ni errores en la consola.
+- 37 pruebas, lint, TypeScript y compilación correctos.
+
+Nota de prueba: en escritorio, un arrastre sintético con saltos de ~70 px por evento desde la tarjeta más lejana (Moto Leather) no se registró. Con pasos de ≤ 57 px, como los de un ratón o un dedo reales, funciona con las cuatro muñecas. Las mecánicas no se modificaron.
+
+**Defecto pendiente 1 — los puños quedan cortados por la capa de manos (las cinco chaquetas).** Las mangas bajan 36–43 px por debajo del borde superior de la capa de manos (y = 2469). Como las manos se dibujan encima de la chaqueta (profundidad 90 sobre 80), la muñeca tapa el centro del puño con un borde horizontal recto y quedan dos pestañas de manga a los lados. En pantalla se ve como un rectángulo de piel que corta el puño. Zonas de solape (lienzo 1600 × 4000):
+
+| Chaqueta | Puño izquierdo | Puño derecho |
+|---|---|---|
+| Fur Crop Rosa | x 415–474, y 2469–2505 (1720 px) | x 1126–1184, y 2469–2504 (1673 px) |
+| Fur Crop Noir | x 415–474, y 2469–2504 (1863 px) | x 1124–1184, y 2469–2505 (1872 px) |
+| Moto Leather | x 415–476, y 2469–2511 (2036 px) | x 1123–1184, y 2469–2510 (1870 px) |
+| Denim Crop | x 415–475, y 2469–2507 (1918 px) | x 1124–1184, y 2469–2507 (1766 px) |
+| Bomber Satín Lila | x 415–474, y 2469–2506 (1716 px) | x 1124–1184, y 2469–2505 (1603 px) |
+
+Corrección sugerida para el artista: terminar el puño por encima de y = 2469 en todo su ancho (x 400–500 y 1100–1200), conservando su forma. El motor no se modificó.
+
+**Defecto pendiente 2 — puño izquierdo de la Bomber.** El rib del puño izquierdo queda más estrecho que el brazo por el lado interior: asoma piel en x 483–489, y 2416–2449 (113 px). Con Crop Tejido Rosé, la manga del tejido asoma por ese hueco (x 479–492, y 2414–2495; 564 px) y por el interior del puño derecho (x 1109–1113, y 2442–2481; 62 px). Con el Denim asoma mucho menos del tejido: x 485–491, y 2444–2487 y x 1184–1189, y 2483–2489 (164 px en total, 1–2 px en pantalla). Con el Moto y los peluches no asoma (≤ 38 px sueltos en el contorno).
+
+Capturas: `docs/capturas/prendas-lote-05/` (comparativa original | premium de las cinco chaquetas sobre las cuatro muñecas, conjuntos completos premium y originales, cuellos, puños, ocho blusas, vestidos, prendas inferiores, accesorios, diez peinados, defectos anotados y juego en celular y escritorio).
