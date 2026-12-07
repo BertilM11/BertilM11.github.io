@@ -34,11 +34,11 @@ Rama de trabajo: `premium-art-clothing`, creada desde `main` después de fusiona
 | Bodycon Star Night (`dress-star-bodycon`, Vestidos, 240) | `items/dress-star-bodycon.webp` | `9353b03c67ec72502c9ed48cc62b2ad3fbd4152ea92281afca99e6e7970cfefa` | x 544–1061, y 1610–2710 | Aprobado (6 dic 2026) |
 | Babydoll Bubblegum (`dress-babydoll`, Vestidos, 220) | `items/dress-babydoll.webp` (refinamiento 1) | `82956b1aa6ed665fd983e0b4b24cf39342fe1d98fe5b18fd96229be903e60d94` | x 401–1196, y 1532–2860 | Aprobado (6 dic 2026) |
 | Mini Disco Glitter (`dress-glitter-mini`, Vestidos, 280) | `items/dress-glitter-mini.webp` (refinamiento 1) | `b545a832f0384b2d99a4f83cc0bb4d6c087f9b1d7b4cb08e2b5992d3aada4edd` | x 422–1179, y 1534–2770 | Aprobado (6 dic 2026) |
-| Fur Crop Rosa (`jacket-fur-pink`, Chaquetas, 320, capa `jacket`) | `items/jacket-fur-pink.webp` | `12ce58b61a454424fadf71a369045fedd4e5ca95c6aa54f49442dbe9c2d41099` | x 366–1226, y 1456–2511 | Pendiente de aprobación visual |
-| Fur Crop Noir (`jacket-fur-black`, Chaquetas, 320) | `items/jacket-fur-black.webp` | `8f7a5ee680c6da66c10b36349e69876150c84c14b2eea4d690d04e05851fc02c` | x 366–1231, y 1459–2512 | Pendiente de aprobación visual |
-| Moto Leather (`jacket-moto`, Chaquetas, 300) | `items/jacket-moto.webp` | `bcaa434e50f168f43938ed7cc0a25495ec07424f7edac9d03f4d6b7aeb0fb017` | x 376–1204, y 1466–2514 | Pendiente de aprobación visual |
-| Denim Crop (`jacket-denim`, Chaquetas, 230) | `items/jacket-denim.webp` | `ec6c2856f4b073c58438796310c259cd6fd508771ae7541c56fd635072136d59` | x 383–1201, y 1447–2509 | Pendiente de aprobación visual |
-| Bomber Satín Lila (`jacket-bomber-lilac`, Chaquetas, 260) | `items/jacket-bomber-lilac.webp` | `b7121efcc6f5867d86602cfb5c35475ae3df061a2e2b0f07b06ad2821858adf6` | x 350–1238, y 1448–2508 | Pendiente de aprobación visual |
+| Fur Crop Rosa (`jacket-fur-pink`, Chaquetas, 320, capa `jacket`) | `items/jacket-fur-pink.webp` (refinamiento 1) | `c92171f6d166f1dfe85720ec3f89ac7d0aca6491ccf517cd25762b38cb8ce107` | x 366–1226, y 1456–2467 | Pendiente de aprobación visual |
+| Fur Crop Noir (`jacket-fur-black`, Chaquetas, 320) | `items/jacket-fur-black.webp` (refinamiento 1) | `68dc83d935070ec658a73242d27db1924d0164d7ad11a84af6f4823c4eabf24b` | x 366–1231, y 1459–2467 | Pendiente de aprobación visual |
+| Moto Leather (`jacket-moto`, Chaquetas, 300) | `items/jacket-moto.webp` (refinamiento 1) | `b05202c6742525772b966763b892355553e8029c86291e2806fef08dd83c852f` | x 376–1204, y 1466–2467 | Pendiente de aprobación visual |
+| Denim Crop (`jacket-denim`, Chaquetas, 230) | `items/jacket-denim.webp` (refinamiento 1) | `2ee47101091fab6b331aaa980115823778c1e5369d35ac3aab02ec4392c1b970` | x 383–1201, y 1447–2467 | Pendiente de aprobación visual |
+| Bomber Satín Lila (`jacket-bomber-lilac`, Chaquetas, 260) | `items/jacket-bomber-lilac.webp` (refinamiento 1) | `713424d9507131a8fe807d9b06a2c4856a13e64f2f3e27a881950c72a46e60c6` | x 350–1238, y 1448–2467 | Pendiente de aprobación visual |
 
 ## Piloto 01 — blusas (paquete `DOLLITUDE_ROPA_PILOTO.zip`, 6 dic 2026)
 
@@ -247,6 +247,8 @@ Capturas: `docs/capturas/prendas-lote-04/refinamiento-1/`.
 
 ## Lote 05 — chaquetas (paquete `DOLLITUDE_CHAQUETAS_LOTE05.zip`, 6 dic 2026)
 
+**Estado:** las cinco chaquetas recibieron el refinamiento 1 (puños) y están pendientes de aprobación visual.
+
 Cinco capas `jacket` (delanteras, sin capa trasera): `jacket-fur-pink`, `jacket-fur-black`, `jacket-moto`, `jacket-denim` y `jacket-bomber-lilac`.
 
 Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA, las cajas alfa y los píxeles visibles coinciden con su `validacion.json`. Los 104 recursos anteriores no cambiaron (104 de 104 huellas iguales). Catálogo sin cambios: mismos identificadores, nombres, precios, categoría, ranura y profundidad (chaqueta 80, bajo manos 90, pulseras 95 y bolsos 100).
@@ -268,7 +270,7 @@ Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA, las
 
 Nota de prueba: en escritorio, un arrastre sintético con saltos de ~70 px por evento desde la tarjeta más lejana (Moto Leather) no se registró. Con pasos de ≤ 57 px, como los de un ratón o un dedo reales, funciona con las cuatro muñecas. Las mecánicas no se modificaron.
 
-**Defecto pendiente 1 — los puños quedan cortados por la capa de manos (las cinco chaquetas).** Las mangas bajan 36–43 px por debajo del borde superior de la capa de manos (y = 2469). Como las manos se dibujan encima de la chaqueta (profundidad 90 sobre 80), la muñeca tapa el centro del puño con un borde horizontal recto y quedan dos pestañas de manga a los lados. En pantalla se ve como un rectángulo de piel que corta el puño. Zonas de solape (lienzo 1600 × 4000):
+**Defecto detectado 1 — los puños quedaban cortados por la capa de manos (las cinco chaquetas; resuelto en el refinamiento 1).** Las mangas bajan 36–43 px por debajo del borde superior de la capa de manos (y = 2469). Como las manos se dibujan encima de la chaqueta (profundidad 90 sobre 80), la muñeca tapa el centro del puño con un borde horizontal recto y quedan dos pestañas de manga a los lados. En pantalla se ve como un rectángulo de piel que corta el puño. Zonas de solape (lienzo 1600 × 4000):
 
 | Chaqueta | Puño izquierdo | Puño derecho |
 |---|---|---|
@@ -280,6 +282,34 @@ Nota de prueba: en escritorio, un arrastre sintético con saltos de ~70 px por e
 
 Corrección sugerida para el artista: terminar el puño por encima de y = 2469 en todo su ancho (x 400–500 y 1100–1200), conservando su forma. El motor no se modificó.
 
-**Defecto pendiente 2 — puño izquierdo de la Bomber.** El rib del puño izquierdo queda más estrecho que el brazo por el lado interior: asoma piel en x 483–489, y 2416–2449 (113 px). Con Crop Tejido Rosé, la manga del tejido asoma por ese hueco (x 479–492, y 2414–2495; 564 px) y por el interior del puño derecho (x 1109–1113, y 2442–2481; 62 px). Con el Denim asoma mucho menos del tejido: x 485–491, y 2444–2487 y x 1184–1189, y 2483–2489 (164 px en total, 1–2 px en pantalla). Con el Moto y los peluches no asoma (≤ 38 px sueltos en el contorno).
+**Defecto detectado 2 — puño izquierdo de la Bomber (resuelto en el refinamiento 1).** El rib del puño izquierdo queda más estrecho que el brazo por el lado interior: asoma piel en x 483–489, y 2416–2449 (113 px). Con Crop Tejido Rosé, la manga del tejido asoma por ese hueco (x 479–492, y 2414–2495; 564 px) y por el interior del puño derecho (x 1109–1113, y 2442–2481; 62 px). Con el Denim asoma mucho menos del tejido: x 485–491, y 2444–2487 y x 1184–1189, y 2483–2489 (164 px en total, 1–2 px en pantalla). Con el Moto y los peluches no asoma (≤ 38 px sueltos en el contorno).
 
 Capturas: `docs/capturas/prendas-lote-05/` (comparativa original | premium de las cinco chaquetas sobre las cuatro muñecas, conjuntos completos premium y originales, cuellos, puños, ocho blusas, vestidos, prendas inferiores, accesorios, diez peinados, defectos anotados y juego en celular y escritorio).
+
+### Refinamiento 1 — puños sobre la capa de manos (paquete `DOLLITUDE_CHAQUETAS_REFINADAS.zip`)
+
+Solo se sustituyeron las cinco chaquetas. Los otros 104 recursos no cambiaron (104 de 104 huellas iguales).
+
+| Archivo | SHA-256 original (verificado en la rama) | SHA-256 nuevo (verificado en el paquete) | Píxeles opacos desde y 2468 |
+|---|---|---|---|
+| `jacket-fur-pink.webp` | `12ce58b61a454424fadf71a369045fedd4e5ca95c6aa54f49442dbe9c2d41099` | `c92171f6d166f1dfe85720ec3f89ac7d0aca6491ccf517cd25762b38cb8ce107` | 13388 → 0 |
+| `jacket-fur-black.webp` | `8f7a5ee680c6da66c10b36349e69876150c84c14b2eea4d690d04e05851fc02c` | `68dc83d935070ec658a73242d27db1924d0164d7ad11a84af6f4823c4eabf24b` | 15880 → 0 |
+| `jacket-moto.webp` | `bcaa434e50f168f43938ed7cc0a25495ec07424f7edac9d03f4d6b7aeb0fb017` | `b05202c6742525772b966763b892355553e8029c86291e2806fef08dd83c852f` | 6878 → 0 |
+| `jacket-denim.webp` | `ec6c2856f4b073c58438796310c259cd6fd508771ae7541c56fd635072136d59` | `2ee47101091fab6b331aaa980115823778c1e5369d35ac3aab02ec4392c1b970` | 5752 → 0 |
+| `jacket-bomber-lilac.webp` | `b7121efcc6f5867d86602cfb5c35475ae3df061a2e2b0f07b06ad2821858adf6` | `713424d9507131a8fe807d9b06a2c4856a13e64f2f3e27a881950c72a46e60c6` | 5137 → 0 |
+
+- **Por encima de y = 2190 todo es idéntico** (0 píxeles distintos). Las mangas se acortaron con una compresión vertical continua entre y 2190 y el puño.
+- **Desde y = 2468 no queda ningún píxel visible** de las chaquetas (alfa = 0 en las cinco). Dimensiones 1600 × 4000 y modo RGBA correctos.
+- **Manos y puños:** la capa de manos ya no corta los puños. La parte opaca de los puños termina, como mucho, entre y 2460 y 2465, por encima del borde de las manos (y 2469); el antialias llega hasta y 2467. Cada puño conserva su borde original (pespunte, botón, rib o pelo) y deja ver la muñeca de forma natural.
+- **Costuras, botones y texturas:** botón y pespunte del puño denim, costuras del moto, rayas del rib de la Bomber y pelo de los peluches continuos. La compresión no se nota a escala de juego. Sin huecos.
+- **Cobertura lateral:** el hueco interior del puño izquierdo de la Bomber desapareció (0 px de brazo descubierto por encima del borde del puño); el puño de la Denim también cubre el brazo. La única piel visible es la muñeca, entre el puño y la mano.
+- **Crop Tejido Rosé:** su puño asoma por debajo de las cinco chaquetas, entre y 2438 y 2498, como una manga interior natural. La capa de manos tapa el centro de ese puño de tejido igual que cuando se usa sin chaqueta (comportamiento ya aprobado del tejido), así que no se modificó. Superficie visible fuera de la mano: 2677–3219 px por chaqueta, repartidos a ambos lados de la muñeca.
+- **Pulseras y bolsos:** las pulseras quedan sobre el puño o la muñeca y los bolsos sobre la manga, en el orden correcto.
+- **Cuatro muñecas:** misma silueta; comprobado en el juego.
+- **Juego (celular 390 × 844 y escritorio 1440 × 900):**
+  - Tienda, probador y compra de Moto, Denim y Bomber.
+  - Inventario, toque, arrastre y recarga con las cuatro muñecas.
+  - Sin desplazamiento vertical ni errores en la consola.
+- 37 pruebas, lint, TypeScript y compilación correctos.
+
+Capturas: `docs/capturas/prendas-lote-05/refinamiento-1/`.

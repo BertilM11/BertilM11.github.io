@@ -9,7 +9,7 @@
 - Los cinco pantalones refinados quedaron aprobados: 17 prendas premium aprobadas (8 blusas, 5 pantalones y 4 faldas).
 - Lote 04: cuatro vestidos (`dress-slip-satin`, `dress-star-bodycon`, `dress-babydoll`, `dress-glitter-mini`). El escote de Mini Disco Glitter ya cubre el sostén. Bodycon Star Night aprobado. Refinamiento 1 (solo alfa) del slip, el babydoll y el glitter: las puntas de los tirantes ya terminan sobre el hombro; pendientes de aprobación visual.
 - Los cuatro vestidos quedaron aprobados: 21 prendas premium aprobadas.
-- Lote 05: cinco chaquetas (`jacket-fur-pink`, `jacket-fur-black`, `jacket-moto`, `jacket-denim`, `jacket-bomber-lilac`). Pendientes de aprobación visual; los puños quedan cortados por la capa de manos y el puño izquierdo de la Bomber es estrecho.
+- Lote 05: cinco chaquetas (`jacket-fur-pink`, `jacket-fur-black`, `jacket-moto`, `jacket-denim`, `jacket-bomber-lilac`). Refinamiento 1: los puños terminan por encima de la capa de manos (sin píxeles visibles desde y 2468) y se ensancharon los puños de la Bomber y la Denim. Pendientes de aprobación visual.
 - Registro de prendas, revisiones y aprobaciones en `docs/PRENDAS_PREMIUM.md`.
 
 ## 0.4.0 — Peinados premium (aprobados el 6 de diciembre de 2026)
