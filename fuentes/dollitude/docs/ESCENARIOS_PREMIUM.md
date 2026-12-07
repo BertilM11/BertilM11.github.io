@@ -1,6 +1,6 @@
 # Escenarios premium
 
-Rama: `premium-art-scenes`, creada desde `main` después de fusionar el PR #14 (uñas). Los ocho escenarios llegan por lotes; este PR queda abierto hasta tener los ocho. El 7 dic 2026 se actualizó con `main` (PR #16, intensidad de uñas y probador de manos) mediante una fusión normal, sin force push.
+Rama: `premium-art-scenes`, creada desde `main` después de fusionar el PR #14 (uñas). Los ocho escenarios llegaron por lotes (09A–09E); con el lote 09E están los ocho. El PR sigue abierto hasta la aprobación visual final. El 7 dic 2026 se actualizó con `main` (PR #16, intensidad de uñas y probador de manos) mediante una fusión normal, sin force push.
 
 ## Registro
 
@@ -8,12 +8,12 @@ Rama: `premium-art-scenes`, creada desde `main` después de fusionar el PR #14 (
 |---|---|---|---|---|
 | Inicio (portada y configuración; respaldo del menú) | `scenes/home.webp` | `9b5978758a4f2448bdc13ce86887e48a2d7a52070df4863a76ed67e44b379afa` | 2560 × 1440, RGB, WebP calidad 80, 270 KB | Aprobado (7 dic 2026) |
 | Vestidor | `scenes/wardrobe.webp` | `c9c66ca765f9ad7a17b0a3fa15d41e97e3058d60abf5a957443c8cc61f8bed30` | 2560 × 1440, RGB, WebP calidad 80, 303 KB | Aprobado (7 dic 2026) |
-| Maquillaje | `scenes/makeup.webp` | `edf5a0556714728090e524e72da33d79df2acdec9a347efe6c68b3221f7d4286` | 2560 × 1440, RGB, WebP calidad 80, 244 KB | Pendiente de aprobación visual |
-| Centro comercial | `scenes/mall.webp` | — | — | Pendiente de entrega |
-| Fashion Boutique | `scenes/store-fashion.webp` | — | — | Pendiente de entrega |
-| Shoe Store | `scenes/store-shoes.webp` | — | — | Pendiente de entrega |
-| Beauty Studio | `scenes/store-beauty.webp` | — | — | Pendiente de entrega |
-| Accessories Store | `scenes/store-accessories.webp` | — | — | Pendiente de entrega |
+| Maquillaje | `scenes/makeup.webp` | `edf5a0556714728090e524e72da33d79df2acdec9a347efe6c68b3221f7d4286` | 2560 × 1440, RGB, WebP calidad 80, 244 KB | Aprobado (7 dic 2026) |
+| Centro comercial | `scenes/mall.webp` | `24f3c9a71d1a94e23c808d0a962c76196c10ced587f950c22aac8beee20be0d4` | 2560 × 1440, RGB, WebP calidad 80, 437 KB | Pendiente de aprobación visual |
+| Fashion Boutique | `scenes/store-fashion.webp` | `29841fc30383bfeed1806773fdc0857deb6148ad304378b3e1cbee48af1d03ee` | 2560 × 1440, RGB, WebP calidad 80, 379 KB | Pendiente de aprobación visual |
+| Shoe Store | `scenes/store-shoes.webp` | `8e5b03a5eb1a0c903bf1d5b3452e376413b399d5c02f1e8811d6723cb0ef71c8` | 2560 × 1440, RGB, WebP calidad 80, 347 KB | Pendiente de aprobación visual |
+| Beauty Studio | `scenes/store-beauty.webp` | `b4bd41215c0ed7bd2cc608248094e033e73a10bbed7ceb2776b9740750d80de1` | 2560 × 1440, RGB, WebP calidad 80, 299 KB | Pendiente de aprobación visual |
+| Accessories Store | `scenes/store-accessories.webp` | `07ddd11702391e43c8c6daa0b0ea1235672e8ed830d39ef772b9845fefb2e204` | 2560 × 1440, RGB, WebP calidad 80, 380 KB | Pendiente de aprobación visual |
 
 ## Recursos adicionales (opcionales, no cuentan como escenario obligatorio)
 
@@ -135,3 +135,52 @@ Capturas comparativas (escenario provisional y `wardrobe.webp`): `docs/capturas/
 **Observación (resuelta con un ajuste de interfaz aprobado el 7 dic 2026; ver `INTERFAZ_ESCENARIO_MAQUILLAJE.md`):** en tablet horizontal y escritorio, el texto «Toca o desliza sobre…» no tiene fondo propio y queda sobre el espejo. Su contraste mejora de 2,1:1 a 3,4:1 con el fondo premium, pero sigue por debajo de 4,5:1. Si se quiere, se le puede dar una píldora oscura con un ajuste de CSS localizado y documentado por separado.
 
 Capturas comparativas de maquillaje facial y de uñas, con las cuatro muñecas en los cinco tamaños: `docs/capturas/escenario-maquillaje/`.
+
+## Lote 09E — escenarios comerciales (paquete `DOLLITUDE_ESCENARIOS_COMERCIALES.zip`, 7 dic 2026)
+
+Cinco fondos: `mall`, `store-fashion`, `store-shoes`, `store-beauty` y `store-accessories`. Se usan en la pantalla Compras: el centro comercial con un velo del 25 % y cada tienda con uno del 40 %.
+
+- **Sin cambios de código ni de interfaz.** El centro comercial es **solo decorativo**: sus vitrinas y escaleras mecánicas no son interactivas, no hay exploración ni controles nuevos, y se conservan los cuatro accesos de la interfaz. Como la composición fue correcta en los cinco tamaños, no hizo falta ajustar la posición del fondo.
+- **Inventario:** solo se actualizó la nota del centro comercial (decorativo, los accesos los dibuja la interfaz). **155 de 155 recursos obligatorios entregados.**
+
+**Verificado:**
+- **Archivos:** las cinco huellas SHA-256, las dimensiones (2560 × 1440), el modo RGB, el formato WebP y el tamaño en bytes coinciden con `validacion.json`. Según el paquete, los originales se generaron a 1672 × 941 y se escalaron con Lanczos.
+- **Recursos intactos:** los 150 recursos obligatorios anteriores (147 de personajes, prendas, accesorios, uñas y máscaras, más los escenarios `home`, `wardrobe` y `makeup`) y las tres variantes opcionales (`home-menu` y los dos cinturones para el Babydoll) conservan sus huellas. Los cambios del PR #16 siguen activos.
+- **Composición en los cinco tamaños** (celular 390 × 844 y 844 × 390, tablet 768 × 1024 y 1024 × 768, escritorio 1440 × 900):
+  - **Centro comercial:** la lámpara y la cúpula quedan arriba y el pasillo con la jardinera en el centro; en escritorio se ven también las vitrinas laterales y la escalera mecánica.
+  - **Tiendas:** el arco con cortina granate queda detrás de la muñeca en el probador, con las mercancías a los lados.
+  - En celular, el recorte central oculta parte de las mercancías laterales, como anticipaba el `LEEME`; la composición sigue siendo correcta.
+  - La posición de los cuatro accesos, del probador, de la tarima dinámica, del panel y de sus pestañas, tarjetas y precios es la misma que con los escenarios provisionales.
+- **Sin decorados duplicados:** el fondo premium sustituye por completo al provisional. Ya no aparecen las cortinas, los focos, los iconos de neón (bolsa, zapato, labios, estrella) ni las repisas y percheros provisionales. Los maniquíes del fondo son decoración del arte. En las tiendas se conserva la tarima dinámica bajo la muñeca.
+- **Contraste** (texto sobre el color mediano del fondo, peor caso entre los cinco tamaños):
+
+| Elemento | Provisional | Premium |
+|---|---|---|
+| Nombre de la tienda (centro comercial) | 9,4:1 | 6,5:1 |
+| Descripción de la tienda (centro comercial) | 4,9:1 | 4,5:1 |
+| Título de la pantalla | 8,1:1 | 5,8:1 |
+| Pestañas de categoría (inactivas) | 4,8–7,7:1 | 4,7–5,3:1 |
+| Nombres de productos | 6,1–6,9:1 | 5,8–6,3:1 |
+| Precios | 5,5–6,5:1 | 5,4–5,9:1 |
+| Ficha del probador | 8,6–11,5:1 | 8,6–11,5:1 |
+
+  La pestaña activa (texto blanco sobre el degradado rosa) mide 2,5:1 tanto antes como después: es el diseño aprobado y no depende del fondo.
+- **Navegación:**
+  - Desde el centro comercial se entra y se vuelve de las cuatro tiendas en los cinco tamaños; cada tienda carga su fondo.
+  - Las tiendas abren en 0,03–0,44 s. En la primera carga sin caché, la primera tienda en tablet horizontal y escritorio tarda hasta 1,8 s.
+- **Probadores con las cuatro muñecas** (celular y escritorio): en Fashion, Shoes y Accessories, el probador muestra a la muñeca de cuerpo completo con la prenda elegida.
+- **Beauty Studio:** el labial se prueba en la vista de rostro y el esmalte en la de manos, con las cuatro muñecas.
+- **Compras, carrito, inventario y persistencia:**
+  - Agregar un producto por tienda deja el carrito en 4 líneas. Comprar y confirmar lo vacían, y los cuatro productos pasan a «Tuyo».
+  - Tras recargar siguen siendo «Tuyo» y el carrito sigue vacío.
+- **Rendimiento:** los cinco fondos ocupan entre 299 y 437 KB y se descargan en milisegundos desde el servidor local.
+- **Sin conexión:** la precaché del service worker tiene 169 entradas, entre ellas los ocho escenarios y `home-menu`. Sin red se cargan el centro comercial y las cuatro tiendas con su fondo premium (2560 px) y su catálogo completo (26, 9, 58 y 23 productos).
+- **Pruebas:** 39 pruebas, lint, TypeScript y compilación correctos; sin errores en consola.
+
+**Observación (sin cambios):** en el centro comercial, la descripción de cada tienda (texto `--muted`, 12,5 px) queda en el límite, con 4,5:1 sobre el color mediano. En las zonas más claras del suelo de mármol baja a 3,6–3,9:1. Si se quiere, un ajuste de CSS localizado (un cristal algo más oscuro en los accesos o un texto más claro) lo dejaría por encima de 4,5:1 en todos los casos, documentado por separado.
+
+Capturas comparativas de los cinco escenarios en los cinco tamaños: `docs/capturas/escenarios-comerciales/`. Revisión general de los ocho escenarios premium: `docs/capturas/revision-ocho-escenarios/`.
+
+## Estado final
+
+Ocho de ocho escenarios entregados: `home`, `wardrobe` y `makeup` aprobados; los cinco del lote 09E, pendientes de la aprobación visual final. El PR #15 **no se fusiona** hasta esa aprobación.

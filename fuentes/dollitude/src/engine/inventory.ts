@@ -118,7 +118,7 @@ export function buildInventory(): InventoryEntry[] {
     home: 'Estudio/pasarela con luces rosas; centro despejado para la muñeca.',
     wardrobe: 'Vestidor de lujo: espejo con focos, percheros, cortinas, sin tarima fija (la tarima dinámica la dibuja la interfaz bajo la muñeca).',
     makeup: 'Tocador estilo camerino con espejo y focos, productos en repisas.',
-    mall: 'Pasillo de centro comercial con las 4 vitrinas iluminadas.',
+    mall: 'Pasillo de centro comercial decorativo (vitrinas y escaleras mecánicas); los cuatro accesos a las tiendas los dibuja la interfaz.',
     'store-fashion': 'Interior de Fashion Boutique: percheros, maniquíes, letrero neón.',
     'store-shoes': 'Interior de Shoe Store: repisas de zapatos, puf, alfombra.',
     'store-beauty': 'Interior de Beauty Studio: estantes de cosméticos, espejo de tocador.',
