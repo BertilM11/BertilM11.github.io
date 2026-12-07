@@ -132,6 +132,6 @@ Capturas comparativas (escenario provisional y `wardrobe.webp`): `docs/capturas/
 - **Sin conexión:** `makeup.webp` entra en la precaché del service worker (164 entradas). Sin red, el estudio carga el fondo premium (2560 px de ancho) con el rostro.
 - **Pruebas:** 39 pruebas, lint, TypeScript y compilación correctos; sin errores en consola.
 
-**Observación (sin cambios):** en tablet horizontal y escritorio, el texto «Toca o desliza sobre…» no tiene fondo propio y queda sobre el espejo. Su contraste mejora de 2,1:1 a 3,4:1 con el fondo premium, pero sigue por debajo de 4,5:1. Si se quiere, se le puede dar una píldora oscura con un ajuste de CSS localizado y documentado por separado.
+**Observación (resuelta con un ajuste de interfaz autorizado; ver `INTERFAZ_ESCENARIO_MAQUILLAJE.md`):** en tablet horizontal y escritorio, el texto «Toca o desliza sobre…» no tiene fondo propio y queda sobre el espejo. Su contraste mejora de 2,1:1 a 3,4:1 con el fondo premium, pero sigue por debajo de 4,5:1. Si se quiere, se le puede dar una píldora oscura con un ajuste de CSS localizado y documentado por separado.
 
 Capturas comparativas de maquillaje facial y de uñas, con las cuatro muñecas en los cinco tamaños: `docs/capturas/escenario-maquillaje/`.

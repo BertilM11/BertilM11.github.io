@@ -391,6 +391,23 @@
   width: 100%;
   height: 100%;
 }
+/* Ajuste de interfaz (7 dic 2026): píldora oscura para el texto de ayuda del estudio de maquillaje,
+   contraste ≥ 4,5:1 sobre cualquier fondo. El margen negativo compensa el relleno, así que la caja
+   flexible no cambia de tamaño y el rostro, las manos y las zonas conservan tamaño y posición; el
+   desplazamiento visual (transform) no afecta a la maquetación. Ver docs/INTERFAZ_ESCENARIO_MAQUILLAJE.md */
+.face-stage .stage-hint {
+  position: relative;
+  z-index: 1;
+  padding: 6px 10px;
+  margin-inline: -10px;
+  transform: translateX(-10px);
+  border-radius: 14px;
+  background: var(--glass-strong);
+  box-shadow: inset 0 0 0 1.2px rgba(255, 200, 230, 0.4);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  pointer-events: none;
+}
 .nails-view {
   width: 100%;
   height: 100%;
