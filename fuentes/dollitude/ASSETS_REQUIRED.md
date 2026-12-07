@@ -2,25 +2,25 @@
 
 > Archivo generado por `npm run assets:inventory` a partir del motor (`src/engine/inventory.ts`). No lo edites a mano: si cambia el catálogo, vuelve a generarlo.
 
-**Total: 156 recursos obligatorios** y 128 opcionales.
+**Total: 155 recursos obligatorios** y 128 opcionales (1 no aplicable).
 
-| Grupo | Obligatorios | Opcionales |
-|---|---:|---:|
-| Personajes | 17 | 0 |
-| Máscaras de maquillaje | 48 | 0 |
-| Peinados | 19 | 10 |
-| Prendas y accesorios | 58 | 10 |
-| Diseños de uñas | 6 | 0 |
-| Escenarios | 8 | 0 |
-| Miniaturas | 0 | 108 |
+| Grupo | Obligatorios | Opcionales | No aplica |
+|---|---:|---:|---:|
+| Personajes | 16 | 0 | 1 |
+| Máscaras de maquillaje | 48 | 0 | 0 |
+| Peinados | 19 | 10 | 0 |
+| Prendas y accesorios | 58 | 10 | 0 |
+| Diseños de uñas | 6 | 0 | 0 |
+| Escenarios | 8 | 0 | 0 |
+| Miniaturas | 0 | 108 | 0 |
 
 ### Estado de entrega
 
-**83 de 156 obligatorios entregados** (0 de 128 opcionales).
+**83 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
 
 | Grupo | Entregados | Obligatorios | Pendientes |
 |---|---:|---:|---:|
-| Personajes | 16 | 17 | 1 |
+| Personajes | 16 | 16 | 0 |
 | Máscaras de maquillaje | 48 | 48 | 0 |
 | Peinados | 19 | 19 | 0 |
 | Prendas y accesorios | 0 | 58 | 58 |
@@ -121,7 +121,7 @@ Los zapatos usan `shoesUnder` cuando la prenda inferior es un pantalón ancho, r
 
 ## 6. Inventario exacto
 
-### Personajes (17 obligatorios)
+### Personajes (16 obligatorios, 1 no aplicable)
 
 | Archivo | Entregado | Dimensiones | Formato | Fondo | Tipo | Capa (prof.) | Compatibilidad | Oblig. | Notas |
 |---|:-:|---|---|---|---|---|---|:-:|---|
@@ -141,7 +141,7 @@ Los zapatos usan `shoesUnder` cuando la prenda inferior es un pantalón ancho, r
 | `assets-premium/characters/sofi/head.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | head (110) | Solo Sofi | Sí | Cabeza y cuello SIN maquillaje, sin pelo (calva bajo el peinado) y con orejas. Ojos almendrados con pestaña natural mínima. |
 | `assets-premium/characters/sofi/hands.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | hands (90) | Solo Sofi | Sí | Solo las dos manos (van sobre las mangas), uñas al natural. |
 | `assets-premium/characters/sofi/nails-mask.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP o PNG en escala de grises | Sólido | máscara en gris | nails (92) | Solo Sofi | Sí | Fondo negro, uñas en blanco. La tiñe el esmalte. |
-| `assets-premium/characters/base/underwear.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | basics (30) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Ropa interior neutra (top y short), siempre visible bajo la ropa. No hace falta si cada cuerpo premium ya la trae integrada (como el piloto de Nina): con cuerpo premium el motor no dibuja la ropa interior provisional. |
+| `assets-premium/characters/base/underwear.webp` | No aplica | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | basics (30) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | No aplica | No aplica: los cuerpos premium aprobados de las cuatro muñecas ya incorporan la ropa interior, y con cuerpo premium el motor no dibuja la provisional. Solo haría falta si se volviera a un cuerpo sin ropa interior integrada. |
 
 ### Máscaras de maquillaje (48 obligatorios)
 

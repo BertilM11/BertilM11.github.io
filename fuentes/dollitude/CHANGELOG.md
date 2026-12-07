@@ -1,6 +1,6 @@
 # Cambios
 
-## 0.4.0 — Peinados premium (rama `premium-art-hair`, en curso)
+## 0.4.0 — Peinados premium (aprobados el 6 de diciembre de 2026)
 
 - `hair/ponytail-high` (coleta alta voluminosa): capas trasera y delantera premium, compartidas por las cuatro muñecas. Es el peinado inicial de Lia. Aprobado.
 - `hair/straight-long` (lacio largo raya al medio): capas trasera y delantera premium, compartidas por las cuatro muñecas. Es el peinado inicial de Vera. Aprobado.
@@ -9,8 +9,9 @@
 - `hair/bangs-long` (flequillo recto largo): capas trasera y delantera premium, compartidas por las cuatro muñecas. Aprobado.
 - `hair/space-buns` (space buns): capas trasera y delantera premium, compartidas por las cuatro muñecas. Contorno de las sienes refinado (refinamiento 1). Aprobado.
 - `hair/braids-twin` (trenzas dobles): capas trasera y delantera premium, compartidas por las cuatro muñecas. Aprobado.
-- `hair/half-up` (semirecogido ondulado): capas trasera y delantera premium.
-- `hair/sleek-bun` (moño alto sleek): capa delantera premium (sin capa trasera). Con estos dos se completan los diez peinados del catálogo inicial.
+- `hair/half-up` (semirecogido ondulado): capas trasera y delantera premium. Aprobado, con las aberturas naturales entre las ondas.
+- `hair/sleek-bun` (moño alto sleek): capa delantera premium (sin capa trasera). Aprobado. Con estos dos se completan los diez peinados del catálogo inicial.
+- Inventario: `ASSETS_REQUIRED.md` muestra el estado de entrega; la ropa interior genérica queda como «No aplica» porque los cuerpos premium la incorporan.
 - Sin cambios en el motor, los personajes aprobados, los tonos de piel ni las máscaras.
 - Interfaz (cambio autorizado, documentado aparte en `docs/INTERFAZ_ENCUADRE_MOVIL.md`): en el vestidor móvil, los peinados altos (coleta, moños) reducen ligeramente la muñeca con origen en los pies para no quedar ocultos tras la barra de prendas. Los peinados normales y el escritorio no cambian. Aprobado.
 - Registro de peinados y verificación en `docs/PEINADOS_PREMIUM.md`; capturas de cada peinado en `docs/capturas/peinados-<nombre>/`.

@@ -1,6 +1,8 @@
 # Peinados premium
 
-Rama de trabajo: `premium-art-hair` (PR #11), creada desde `main` después de fusionar el PR #10. Se mantiene abierta hasta completar los diez peinados del catálogo inicial (completo desde el 6 de diciembre de 2026); cada peinado se añade como commit propio.
+**Estado: los diez peinados del catálogo inicial están aprobados (6 de diciembre de 2026) y forman parte de la base oficial**, junto con los personajes, las máscaras y el encuadre móvil.
+
+Rama de trabajo: `premium-art-hair` (PR #11, fusionado), creada desde `main` después de fusionar el PR #10. Se mantiene abierta hasta completar los diez peinados del catálogo inicial (completo desde el 6 de diciembre de 2026); cada peinado se añade como commit propio.
 
 **Aretes:** se conserva el orden de capas actual (aretes debajo del cabello delantero). No es necesario que todos los aretes se vean con todos los peinados.
 
@@ -16,8 +18,8 @@ Todos los peinados premium son capas en escala de grises de 1600 × 4000 px, com
 | `bangs-long` (flequillo recto largo) | `back.webp`, `front.webp` | `43a27ffcd02f9add`, `22a2767e024f7343` | Aprobado (6 dic 2026) |
 | `space-buns` (space buns), refinamiento 1 | `back.webp`, `front.webp` | `fcf3520c90d9f447`, `4661b2c6352cf379` | Aprobado (6 dic 2026) |
 | `braids-twin` (trenzas dobles) | `back.webp`, `front.webp` | `b1b3225ca92071a8`, `25bf42da4cb358dc` | Aprobado (6 dic 2026) |
-| `half-up` (semirecogido ondulado) | `back.webp`, `front.webp` | `f32b61685a4c1377`, `023777af8fba9e22` | Pendiente de aprobación visual |
-| `sleek-bun` (moño alto sleek) | `front.webp` (sin capa trasera, según el inventario) | `c19750810f6ba87c` | Pendiente de aprobación visual |
+| `half-up` (semirecogido ondulado) | `back.webp`, `front.webp` | `f32b61685a4c1377`, `023777af8fba9e22` | Aprobado (6 dic 2026) |
+| `sleek-bun` (moño alto sleek) | `front.webp` (sin capa trasera, según el inventario) | `c19750810f6ba87c` | Aprobado (6 dic 2026) |
 
 ## ponytail-high
 
@@ -177,6 +179,8 @@ El moño alto no tiene capa trasera: el inventario no la pide y el peinado vecto
 
 ### half-up (semirecogido ondulado)
 
+**Estado:** aprobado el 6 de diciembre de 2026.
+
 **Verificado:**
 - Coronilla y raya central limpias; las sienes y las orejas quedan cubiertas por las ondas, sin huecos.
 - Continuidad entre capas: los mechones cortos de la capa delantera se funden con las ondas de la trasera sin cortes ni bandas. El salto máximo entre filas es de 3,0 niveles en la trasera y 6,4 en la delantera, por debajo de los peinados aprobados.
@@ -189,9 +193,11 @@ El moño alto no tiene capa trasera: el inventario no la pide y el peinado vecto
 - x 1368–1406, y 2192–2320 (3392 px)
 - x 184–210, y 2227–2312 (1428 px)
 - x 1258–1270, y 2422–2445 (230 px)
-Si se prefiere una melena compacta, basta con rellenarlas en `back.webp`.
+**Decisión (6 dic 2026):** se conservan como aberturas naturales entre las ondas.
 
 ### sleek-bun (moño alto sleek)
+
+**Estado:** aprobado el 6 de diciembre de 2026.
 
 **Verificado:**
 - Moño y coronilla: simétricos (reflejo del alfa 97,4 %) y continuos, con la raya central limpia.

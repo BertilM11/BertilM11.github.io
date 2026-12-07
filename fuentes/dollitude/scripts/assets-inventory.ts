@@ -13,7 +13,8 @@ import { buildInventory, DOLL_SIZE, inventoryStatus, type AssetGroup } from '../
 const inv = buildInventory();
 const groups: AssetGroup[] = ['Personajes', 'Máscaras de maquillaje', 'Peinados', 'Prendas y accesorios', 'Diseños de uñas', 'Escenarios', 'Miniaturas'];
 const req = inv.filter((e) => e.required);
-const opt = inv.filter((e) => !e.required);
+const na = inv.filter((e) => e.notApplicable);
+const opt = inv.filter((e) => !e.required && !e.notApplicable);
 const n = (x: number) => (Math.round(x * 10000) / 10000).toFixed(4);
 
 // Estado de entrega: recursos que ya existen en assets-premium/ (misma lógica que el juego).
@@ -35,15 +36,15 @@ let md = `# DOLLITUDE V2 — Recursos gráficos requeridos
 
 > Archivo generado por \`npm run assets:inventory\` a partir del motor (\`src/engine/inventory.ts\`). No lo edites a mano: si cambia el catálogo, vuelve a generarlo.
 
-**Total: ${req.length} recursos obligatorios** y ${opt.length} opcionales.
+**Total: ${req.length} recursos obligatorios** y ${opt.length} opcionales${na.length ? ` (${na.length} no aplicable)` : ''}.
 
-| Grupo | Obligatorios | Opcionales |
-|---|---:|---:|
-${groups.map((g) => `| ${g} | ${req.filter((e) => e.group === g).length} | ${opt.filter((e) => e.group === g).length} |`).join('\n')}
+| Grupo | Obligatorios | Opcionales | No aplica |
+|---|---:|---:|---:|
+${groups.map((g) => `| ${g} | ${req.filter((e) => e.group === g).length} | ${opt.filter((e) => e.group === g).length} | ${na.filter((e) => e.group === g).length} |`).join('\n')}
 
 ### Estado de entrega
 
-**${status.present} de ${status.required} obligatorios entregados** (${opt.filter((e) => done(e.key)).length} de ${opt.length} opcionales).
+**${status.present} de ${status.required} obligatorios entregados** (${opt.filter((e) => done(e.key)).length} de ${opt.length} opcionales)${na.length ? `. No aplica: ${na.map((e) => `\`${e.file}\``).join(', ')} (lo cubren los cuerpos premium)` : ''}.
 
 | Grupo | Entregados | Obligatorios | Pendientes |
 |---|---:|---:|---:|
@@ -111,10 +112,10 @@ Los zapatos usan \`shoesUnder\` cuando la prenda inferior es un pantalón ancho,
 
 for (const g of groups) {
   const rows = inv.filter((e) => e.group === g);
-  md += `\n### ${g} (${rows.filter((e) => e.required).length} obligatorios${rows.some((e) => !e.required) ? `, ${rows.filter((e) => !e.required).length} opcionales` : ''})\n\n`;
+  md += `\n### ${g} (${rows.filter((e) => e.required).length} obligatorios${rows.some((e) => !e.required && !e.notApplicable) ? `, ${rows.filter((e) => !e.required && !e.notApplicable).length} opcionales` : ''}${rows.some((e) => e.notApplicable) ? `, ${rows.filter((e) => e.notApplicable).length} no aplicable` : ''})\n\n`;
   md += '| Archivo | Entregado | Dimensiones | Formato | Fondo | Tipo | Capa (prof.) | Compatibilidad | Oblig. | Notas |\n|---|:-:|---|---|---|---|---|---|:-:|---|\n';
   for (const e of rows) {
-    md += `| \`${e.file}\` | ${done(e.key) ? '✔' : '—'} | ${e.size} | ${e.format} | ${e.background} | ${e.kind} | ${e.layer}${e.depth !== null ? ` (${e.depth})` : ''} | ${e.compat} | ${e.required ? 'Sí' : 'No'} | ${e.notes.replace(/\|/g, '/')} |\n`;
+    md += `| \`${e.file}\` | ${e.notApplicable ? 'No aplica' : done(e.key) ? '✔' : '—'} | ${e.size} | ${e.format} | ${e.background} | ${e.kind} | ${e.layer}${e.depth !== null ? ` (${e.depth})` : ''} | ${e.compat} | ${e.notApplicable ? 'No aplica' : e.required ? 'Sí' : 'No'} | ${e.notes.replace(/\|/g, '/')} |\n`;
   }
 }
 
