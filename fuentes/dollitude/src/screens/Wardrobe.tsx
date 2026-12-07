@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from 'react';
+import { useCallback, useMemo, useRef, useState } from 'react';
 import { useNav } from '../App';
 import { sfx } from '../audio/sfx';
 import { Icon } from '../components/Icon';
@@ -6,6 +6,7 @@ import { Scene } from '../components/Scene';
 import { Sheet, Stage } from '../components/Stage';
 import { HairThumb, ItemThumb } from '../components/Thumbs';
 import { Modal, ScreenHeader, useToast } from '../components/ui';
+import { useDollFit, useHairTop } from '../components/useDollFit';
 import { useDragDrop } from '../components/useDragDrop';
 import { HAIR_COLORS, HAIR_STYLES } from '../data/beauty';
 import { CATALOG, ITEM_BY_ID, WARDROBE_TABS } from '../data/catalog';
@@ -47,6 +48,9 @@ export function Wardrobe() {
   );
   const bind = useDragDrop(dropEquip, equip);
   const equipped = (Object.entries(look.outfit) as Array<[Slot, string]>).filter(([, v]) => v);
+  const stageRef = useRef<HTMLElement>(null);
+  const hairTop = useHairTop(look.hair.style, character.id);
+  const dollFit = useDollFit(stageRef, hairTop, equipped.map(([s]) => s).join(','));
   const storeFor = tabDef?.slots[0] === 'shoes' ? 'shoes' : ['bag', 'earrings', 'glasses'].includes(tabDef?.slots[0] ?? '') ? 'accessories' : 'fashion';
 
   return (
@@ -63,7 +67,7 @@ export function Wardrobe() {
         }
       />
       <div className="game-body">
-        <Stage dropzone sparkleKey={JSON.stringify(look.outfit) + look.hair.style + look.hair.color} label={`${character.name} — suelta aquí una prenda`}>
+        <Stage ref={stageRef} style={dollFit} dropzone sparkleKey={JSON.stringify(look.outfit) + look.hair.style + look.hair.color} label={`${character.name} — suelta aquí una prenda`}>
           <Doll character={character} look={look} className="stage-doll" animated />
           <div className="stage-actions">
             <button className="pill-btn" aria-label="Quitar todo" onClick={() => (dispatch({ type: 'clearOutfit' }), sfx.play('unequip'))}>

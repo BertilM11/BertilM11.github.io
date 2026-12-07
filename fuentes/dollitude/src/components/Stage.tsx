@@ -1,10 +1,10 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode, type Ref } from 'react';
 
 /**
  * Escenario de la muñeca: plataforma con brillo, foco de luz y una ráfaga de
  * destellos cada vez que cambia `sparkleKey` (por ejemplo al ponerse una prenda).
  */
-export function Stage({ children, sparkleKey, className = '', dropzone, label }: { children: ReactNode; sparkleKey?: string; className?: string; dropzone?: boolean; label?: string }) {
+export function Stage({ children, sparkleKey, className = '', dropzone, label, ref, style }: { children: ReactNode; sparkleKey?: string; className?: string; dropzone?: boolean; label?: string; ref?: Ref<HTMLElement>; style?: CSSProperties }) {
   const [burst, setBurst] = useState(0);
   const first = useRef(true);
   useEffect(() => {
@@ -15,7 +15,7 @@ export function Stage({ children, sparkleKey, className = '', dropzone, label }:
     setBurst((b) => b + 1);
   }, [sparkleKey]);
   return (
-    <section className={`stage ${className}`} data-dropzone={dropzone ? 'doll' : undefined} aria-label={label}>
+    <section ref={ref} style={style} className={`stage ${className}`} data-dropzone={dropzone ? 'doll' : undefined} aria-label={label}>
       <div className="stage-light" aria-hidden="true" />
       <div className="stage-platform" aria-hidden="true" />
       {children}
