@@ -7,8 +7,8 @@ Rama: `premium-art-scenes`, creada desde `main` después de fusionar el PR #14 (
 | Escenario | Archivo | SHA-256 | Formato | Estado |
 |---|---|---|---|---|
 | Inicio (portada y configuración; respaldo del menú) | `scenes/home.webp` | `9b5978758a4f2448bdc13ce86887e48a2d7a52070df4863a76ed67e44b379afa` | 2560 × 1440, RGB, WebP calidad 80, 270 KB | Aprobado (7 dic 2026) |
-| Vestidor | `scenes/wardrobe.webp` | `c9c66ca765f9ad7a17b0a3fa15d41e97e3058d60abf5a957443c8cc61f8bed30` | 2560 × 1440, RGB, WebP calidad 80, 303 KB | Pendiente de aprobación visual |
-| Maquillaje | `scenes/makeup.webp` | — | — | Pendiente de entrega |
+| Vestidor | `scenes/wardrobe.webp` | `c9c66ca765f9ad7a17b0a3fa15d41e97e3058d60abf5a957443c8cc61f8bed30` | 2560 × 1440, RGB, WebP calidad 80, 303 KB | Aprobado (7 dic 2026) |
+| Maquillaje | `scenes/makeup.webp` | `edf5a0556714728090e524e72da33d79df2acdec9a347efe6c68b3221f7d4286` | 2560 × 1440, RGB, WebP calidad 80, 244 KB | Pendiente de aprobación visual |
 | Centro comercial | `scenes/mall.webp` | — | — | Pendiente de entrega |
 | Fashion Boutique | `scenes/store-fashion.webp` | — | — | Pendiente de entrega |
 | Shoe Store | `scenes/store-shoes.webp` | — | — | Pendiente de entrega |
@@ -73,6 +73,8 @@ Capturas: `docs/capturas/escenario-inicio/variante-menu/`.
 
 ## Lote 09C — vestidor (paquete `DOLLITUDE_ESCENARIO_VESTIDOR.zip`, 7 dic 2026)
 
+**Estado: aprobado el 7 de diciembre de 2026.**
+
 El `LEEME.md` del paquete lo llama «lote 09B»; aquí se registra como 09C porque 09B ya es la variante `home-menu`.
 
 - **Uso:** pantalla Vestidor (`<Scene name="wardrobe" />`), con el velo al 35 % de siempre.
@@ -99,3 +101,35 @@ El `LEEME.md` del paquete lo llama «lote 09B»; aquí se registra como 09C porq
 - **Pruebas:** 39 pruebas, lint, TypeScript y compilación correctos; sin errores en consola.
 
 Capturas comparativas (escenario provisional y `wardrobe.webp`): `docs/capturas/escenario-vestidor/`.
+
+## Lote 09D — estudio de maquillaje (paquete `DOLLITUDE_ESCENARIO_MAQUILLAJE.zip`, 7 dic 2026)
+
+- **Uso:** pantalla Maquillaje (`<Scene name="makeup" dim={0.45} />`), tanto en la vista de rostro como en la de manos.
+- **Sin cambios de código ni de interfaz.**
+- **Inventario:** 150 de 155 recursos obligatorios entregados.
+
+**Verificado:**
+- **Archivo:** la huella SHA-256 (`edf5a055…3221f7d4286`), las dimensiones (2560 × 1440), el modo RGB y el formato WebP coinciden con `validacion.json`. Según el paquete, el arte se generó a 1672 × 941 y se escaló con Lanczos.
+- **Recursos intactos:** los 149 archivos premium anteriores, `home.webp`, `home-menu.webp` y `wardrobe.webp` no cambiaron. Los cambios del PR #16 siguen activos (intensidad lineal del esmalte, vista de manos).
+- **Rostros de las cuatro muñecas** en los cinco tamaños (celular 390 × 844 y 844 × 390, tablet 768 × 1024 y 1024 × 768, escritorio 1440 × 900):
+  - En celular vertical, la lámpara queda sobre el título y el arco de focos del espejo enmarca la cabeza.
+  - En horizontal y escritorio, el espejo con focos queda entre el rostro y el panel, con los tocadores a los lados.
+  - La posición del escenario, del panel y de las zonas táctiles es la misma que con el escenario provisional.
+- **Primer plano de las manos** (las cuatro muñecas, con Estrellitas): la mano se ve completa sobre el fondo rosa y el diseño se distingue.
+- **Sin decorados duplicados:** el fondo premium sustituye por completo al provisional. Ya no aparecen el espejo rectangular con focos, los labios de neón, el foco ni las repisas provisionales. En la pantalla solo quedan el foco y los destellos de la interfaz.
+- **Contraste:** el panel conserva su cristal oscuro. El texto blanco tiene un contraste de 12,7:1 sobre la fila de intensidad (antes 14,4:1), de 5,5:1 sobre las categorías (antes 6,0:1) y de 5,8:1 en el título.
+- **Zonas de aplicación:** labios, ojos, mejillas y cejas tienen su zona táctil en las cuatro muñecas y en los cinco tamaños. Tocar con un producto en la zona equivocada muestra el aviso.
+- **40 productos × 4 muñecas** (celular y escritorio): los 32 faciales pintan su capa en la zona correcta y los 8 esmaltes pintan las uñas con su diseño. Los tres gloss pintan su capa de brillo y quedan como «Puesto».
+- **Intensidad, toque y deslizamiento** (Labial Bubblegum):
+  - El primer toque aplica el 55 %; el segundo, el 70 %; deslizar sube al 100 %.
+  - El control fija el 30 % (opacidad 0,41).
+  - Comparar y Deshacer funcionan.
+- **Persistencia:** después de recargar, Sofi conserva el labial (55 %), sus 10 capas y el esmalte Leopardo (0,55).
+- **Recorte:** sin desplazamiento horizontal ni vertical en ningún tamaño.
+- **Rendimiento:** 244 KB; se descarga en unos 4 ms desde el servidor local y la pantalla está lista en menos de 50 ms tras el toque, con el recurso en caché.
+- **Sin conexión:** `makeup.webp` entra en la precaché del service worker (164 entradas). Sin red, el estudio carga el fondo premium (2560 px de ancho) con el rostro.
+- **Pruebas:** 39 pruebas, lint, TypeScript y compilación correctos; sin errores en consola.
+
+**Observación (sin cambios):** en tablet horizontal y escritorio, el texto «Toca o desliza sobre…» no tiene fondo propio y queda sobre el espejo. Su contraste mejora de 2,1:1 a 3,4:1 con el fondo premium, pero sigue por debajo de 4,5:1. Si se quiere, se le puede dar una píldora oscura con un ajuste de CSS localizado y documentado por separado.
+
+Capturas comparativas de maquillaje facial y de uñas, con las cuatro muñecas en los cinco tamaños: `docs/capturas/escenario-maquillaje/`.

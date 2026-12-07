@@ -4,7 +4,8 @@
 
 - Lote 09A: escenario de inicio `scenes/home.webp` (portada y configuración). Aprobado.
 - Lote 09B: variante opcional `scenes/home-menu.webp` (sin tarima fija) para el menú principal; `Scene` admite una `variant` opcional con respaldo al escenario. Aprobado (7 dic 2026).
-- Lote 09C: vestidor `scenes/wardrobe.webp`, sin tarima fija (se conserva la tarima dinámica). Pendiente de aprobación visual.
+- Lote 09C: vestidor `scenes/wardrobe.webp`, sin tarima fija (se conserva la tarima dinámica). Aprobado (7 dic 2026).
+- Lote 09D: estudio de maquillaje `scenes/makeup.webp` (rostro y manos). Pendiente de aprobación visual.
 - Rama actualizada con `main` (PR #16) mediante fusión normal.
 - Ajuste de interfaz separado: sombra oscura del logotipo solo con el escenario premium de inicio (`docs/INTERFAZ_ESCENARIO_INICIO.md`). Aprobado.
 
