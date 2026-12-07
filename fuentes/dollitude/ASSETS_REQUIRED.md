@@ -16,14 +16,14 @@
 
 ### Estado de entrega
 
-**83 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
+**85 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
 
 | Grupo | Entregados | Obligatorios | Pendientes |
 |---|---:|---:|---:|
 | Personajes | 16 | 16 | 0 |
 | Máscaras de maquillaje | 48 | 48 | 0 |
 | Peinados | 19 | 19 | 0 |
-| Prendas y accesorios | 0 | 58 | 58 |
+| Prendas y accesorios | 2 | 58 | 56 |
 | Diseños de uñas | 0 | 6 | 6 |
 | Escenarios | 0 | 8 | 8 |
 
@@ -234,8 +234,8 @@ Los zapatos usan `shoesUnder` cuando la prenda inferior es un pantalón ancho, r
 
 | Archivo | Entregado | Dimensiones | Formato | Fondo | Tipo | Capa (prof.) | Compatibilidad | Oblig. | Notas |
 |---|:-:|---|---|---|---|---|---|:-:|---|
-| `assets-premium/items/top-butterfly-cami.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cami Butterfly Noir (Blusas). |
-| `assets-premium/items/top-heart-cami.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cami Heart Candy (Blusas). |
+| `assets-premium/items/top-butterfly-cami.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cami Butterfly Noir (Blusas). |
+| `assets-premium/items/top-heart-cami.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Cami Heart Candy (Blusas). |
 | `assets-premium/items/top-star-tank.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Tank Rock Star (Blusas). |
 | `assets-premium/items/top-leopard-corset.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Corset Leopardo (Blusas). |
 | `assets-premium/items/top-baby-tee.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | top (60) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Baby Tee Glitter (Blusas). |

@@ -1,5 +1,10 @@
 # Cambios
 
+## 0.5.0 — Prendas premium (rama `premium-art-clothing`, en curso)
+
+- Piloto 01: `items/top-butterfly-cami` y `items/top-heart-cami` (capas premium de las blusas iniciales de Nina y Lia). Sin cambios en el catálogo, los personajes, los peinados, las máscaras ni las mecánicas.
+- Registro de prendas, revisiones y aprobaciones en `docs/PRENDAS_PREMIUM.md`.
+
 ## 0.4.0 — Peinados premium (aprobados el 6 de diciembre de 2026)
 
 - `hair/ponytail-high` (coleta alta voluminosa): capas trasera y delantera premium, compartidas por las cuatro muñecas. Es el peinado inicial de Lia. Aprobado.
