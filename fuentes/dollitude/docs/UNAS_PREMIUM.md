@@ -33,6 +33,8 @@ Rama: `premium-art-nails`, creada desde `main` después de fusionar los PR #12 (
 
 ## Observaciones (sin cambios en el motor)
 
+> Actualización: ambas observaciones se resolvieron en la rama `premium-nails-intensity`, con autorización del 7 dic 2026. Ver `UNAS_INTENSIDAD_PROBADOR.md`.
+
 - **Intensidad con diseño:** el motor dibuja el esmalte base con la opacidad de la intensidad (0,55 + 0,45 × intensidad) y el diseño encima con opacidad fija (su propio alfa, de media 166 de 255). Por eso, con los seis diseños la intensidad solo aclara u oscurece el fondo que se transparenta, y el motivo se ve casi igual de 0 % a 100 %. Si se quiere que el motivo también se atenúe, habría que aplicar la intensidad a la capa del diseño en `Doll.tsx` (cambio localizado; no se hizo sin autorización).
 - **Probador del Beauty Studio:** como ya ocurría, al probar un esmalte se muestra la vista del rostro, así que el esmalte no se ve en el probador. Sí se ve en el estudio de maquillaje y en la muñeca.
 

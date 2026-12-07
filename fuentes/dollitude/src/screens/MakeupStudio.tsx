@@ -3,6 +3,7 @@ import { useNav } from '../App';
 import { sfx } from '../audio/sfx';
 import { Icon } from '../components/Icon';
 import { NailDesign, ProductSwatch } from '../components/Thumbs';
+import { nailStrength } from '../engine/nails';
 import { ScreenHeader, Slider, useToast } from '../components/ui';
 import { Scene } from '../components/Scene';
 import { Sheet } from '../components/Stage';
@@ -204,11 +205,13 @@ const FINGERS = [
   { x: 230, top: 84, h: 110, r: 16 },
 ];
 
+const NATURAL_NAIL = '#f4d8d8';
+
 function NailsView({ character, makeup, onNail }: { character: Character; makeup: MakeupState; onNail: (e: RPE<Element>) => void }) {
   const uid = 'nails';
   const f = character.face;
   const n = makeup.nails;
-  const fill = n ? (n.variant === 'chrome' ? `url(#${uid}-chrome)` : n.color) : '#f4d8d8';
+  const fill = n ? (n.variant === 'chrome' ? `url(#${uid}-chrome)` : n.color) : NATURAL_NAIL;
   return (
     <svg viewBox="0 0 300 380" className="nails-view" role="img" aria-label="Mano para aplicar diseños de uñas">
       <GlobalDefs uid={uid} />
@@ -221,12 +224,21 @@ function NailsView({ character, makeup, onNail }: { character: Character; makeup
           <g onPointerDown={onNail} style={{ cursor: 'pointer' }} data-zone="nails">
             <path
               d={`M${fg.x - 13},${fg.top + 48} L${fg.x - 13},${fg.top + 10} C${fg.x - 13},${fg.top - 6} ${fg.x + 13},${fg.top - 6} ${fg.x + 13},${fg.top + 10} L${fg.x + 13},${fg.top + 48} C${fg.x + 6},${fg.top + 54} ${fg.x - 6},${fg.top + 54} ${fg.x - 13},${fg.top + 48} Z`}
-              fill={fill}
-              stroke={n ? shade(n.color, -0.4) : f.skinShade}
+              fill={NATURAL_NAIL}
+              stroke={f.skinShade}
               strokeWidth="1.5"
-              opacity={n ? 0.55 + n.intensity * 0.45 : 1}
             />
-            {n && <NailDesign variant={n.variant ?? 'solid'} color={n.color} x={fg.x} y={fg.top + 26} scale={1.5} uid={uid} />}
+            {n && (
+              <g opacity={nailStrength(n.intensity)} data-layer="nails">
+                <path
+                  d={`M${fg.x - 13},${fg.top + 48} L${fg.x - 13},${fg.top + 10} C${fg.x - 13},${fg.top - 6} ${fg.x + 13},${fg.top - 6} ${fg.x + 13},${fg.top + 10} L${fg.x + 13},${fg.top + 48} C${fg.x + 6},${fg.top + 54} ${fg.x - 6},${fg.top + 54} ${fg.x - 13},${fg.top + 48} Z`}
+                  fill={fill}
+                  stroke={shade(n.color, -0.4)}
+                  strokeWidth="1.5"
+                />
+                <NailDesign variant={n.variant ?? 'solid'} color={n.color} x={fg.x} y={fg.top + 26} scale={1.5} uid={uid} />
+              </g>
+            )}
             <rect x={fg.x - 8} y={fg.top + 6} width="4" height="34" rx="2" fill="#fff" opacity="0.5" />
           </g>
         </g>

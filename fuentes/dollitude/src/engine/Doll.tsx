@@ -10,6 +10,7 @@ import { Face } from './Face';
 import { HairBack, HairFront } from './hair';
 import { GlobalDefs, shade } from './paint';
 import { MaskedPaint, RasterImage, TintedRaster, ZoneHits, type MakeupBlend } from './RasterLayer';
+import { nailStrength } from './nails';
 
 export { DEPTH, LAYER_ORDER } from './depth';
 
@@ -119,11 +120,13 @@ export function Doll({ character, look, view = 'full', className, title, animate
   const handsLayer = handsAsset ? (
     <g>
       <RasterImage asset={handsAsset} layer="hands" />
-      {nails && nailsMask && <MaskedPaint uid={uid} mask={nailsMask} color={nails.color} opacity={0.55 + nails.intensity * 0.45} layer="nails" />}
-      {nails && nails.variant && registry.get(K.nailDesign(nails.variant), cid) && <RasterImage asset={registry.get(K.nailDesign(nails.variant), cid)!} layer="nails" />}
+      {nails && nailsMask && <MaskedPaint uid={uid} mask={nailsMask} color={nails.color} opacity={nailStrength(nails.intensity)} layer="nails" />}
+      {nails && nails.variant && registry.get(K.nailDesign(nails.variant), cid) && (
+        <RasterImage asset={registry.get(K.nailDesign(nails.variant), cid)!} layer="nails" style={{ opacity: nailStrength(nails.intensity) }} />
+      )}
     </g>
   ) : (
-    <Hands uid={uid} face={face} nailColor={nails ? nails.color : undefined} />
+    <Hands uid={uid} face={face} nailColor={nails ? nails.color : undefined} nailOpacity={nails ? nailStrength(nails.intensity) : undefined} />
   );
 
   const headLayer = headAsset ? (
