@@ -3,7 +3,7 @@
 ## 0.5.0 — Prendas premium (rama `premium-art-clothing`, en curso)
 
 - Piloto 01: `items/top-butterfly-cami` y `items/top-heart-cami` (capas premium de las blusas iniciales de Nina y Lia). Refinamiento 1: costados ajustados al contorno del torso. Aprobadas.
-- Lote 02: las seis blusas restantes del catálogo inicial (`top-star-tank`, `top-leopard-corset`, `top-baby-tee`, `top-lilac-puff`, `top-chrome-halter`, `top-knit-long`). Sin cambios en el catálogo, los personajes, los peinados, las máscaras ni las mecánicas.
+- Lote 02: las seis blusas restantes del catálogo inicial (`top-star-tank`, `top-leopard-corset`, `top-baby-tee`, `top-lilac-puff`, `top-chrome-halter`, `top-knit-long`). Baby Tee, Lila Puff y Tejido Rosé aprobadas; refinamiento 1 del tank (tirantes) y de los costados derechos del tank, el corset y el chrome. Sin cambios en el catálogo, los personajes, los peinados, las máscaras ni las mecánicas.
 - Registro de prendas, revisiones y aprobaciones en `docs/PRENDAS_PREMIUM.md`.
 
 ## 0.4.0 — Peinados premium (aprobados el 6 de diciembre de 2026)

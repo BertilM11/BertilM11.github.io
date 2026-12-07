@@ -15,12 +15,12 @@ Rama de trabajo: `premium-art-clothing`, creada desde `main` después de fusiona
 |---|---|---|---|---|
 | Cami Butterfly Noir (`top-butterfly-cami`, Blusas, 120, capa `top`) | `items/top-butterfly-cami.webp` (refinamiento 1) | `ec87a63eba210b71e685b4223f7da5438a2ea9c20759c2c6996fab2fdfa6d6ae` | x 535–1066, y 1545–1919 | Aprobado (6 dic 2026) |
 | Cami Heart Candy (`top-heart-cami`, Blusas, 110, capa `top`) | `items/top-heart-cami.webp` (refinamiento 1) | `f9c84504a5e7c7ac6c019e1705bcf19feafbe992cb26c2bc5132680fa4a1de1f` | x 533–1067, y 1545–1906 | Aprobado (6 dic 2026) |
-| Tank Rock Star (`top-star-tank`, Blusas, 100) | `items/top-star-tank.webp` | `18505d59d1bbcdc52aea229a090def56d9494b589244dab9b95f580c24176c0d` | x 559–1042, y 1540–1966 | Pendiente · defecto en los tirantes |
-| Corset Leopardo (`top-leopard-corset`, Blusas, 160) | `items/top-leopard-corset.webp` | `e00497f4c556c202a7b4ead9f1b25ff7fe80cb378f3865e106998c45347ce7be` | x 559–1042, y 1550–2011 | Pendiente · franja derecha menor |
-| Baby Tee Glitter (`top-baby-tee`, Blusas, 90) | `items/top-baby-tee.webp` | `d3e7b7a3d6a4836250c2173ac63e6400b682f1815d058afd78f85ec8a8c091fa` | x 464–1137, y 1505–1976 | Pendiente de aprobación visual |
-| Top Lila Puff (`top-lilac-puff`, Blusas, 130) | `items/top-lilac-puff.webp` | `922eb9b3588eb946b8bfaef8e7277a6a72c693a3106568bcb6f6b500ebd8ca02` | x 450–1151, y 1550–1971 | Pendiente de aprobación visual |
-| Top Chrome Liquid (`top-chrome-halter`, Blusas, 180) | `items/top-chrome-halter.webp` | `079844c7a02f867791eb10bd6d1a5b09662eff33bbef9845261bb296a7529e77` | x 558–1043, y 1425–1971 | Pendiente · franja derecha menor |
-| Crop Tejido Rosé (`top-knit-long`, Blusas, 140) | `items/top-knit-long.webp` | `b3794bb18ce4a62e13e6643f622d2a5585ede7aecf95875bfb1ea06ab002c064` | x 410–1190, y 1530–2501 | Pendiente de aprobación visual |
+| Tank Rock Star (`top-star-tank`, Blusas, 100) | `items/top-star-tank.webp` (refinamiento 1) | `bf312ede27b1435289df1b6b7bb29250c058368d4509bfe89fd8df6894ec0921` | x 559–1041, y 1542–1966 | Pendiente de aprobación visual |
+| Corset Leopardo (`top-leopard-corset`, Blusas, 160) | `items/top-leopard-corset.webp` (refinamiento 1) | `507302719417252d216d27046d7ccc00656eec8d3687a07fd91a470e2f82c1ff` | x 559–1041, y 1550–2011 | Pendiente de aprobación visual |
+| Baby Tee Glitter (`top-baby-tee`, Blusas, 90) | `items/top-baby-tee.webp` | `d3e7b7a3d6a4836250c2173ac63e6400b682f1815d058afd78f85ec8a8c091fa` | x 464–1137, y 1505–1976 | Aprobado (6 dic 2026) |
+| Top Lila Puff (`top-lilac-puff`, Blusas, 130) | `items/top-lilac-puff.webp` | `922eb9b3588eb946b8bfaef8e7277a6a72c693a3106568bcb6f6b500ebd8ca02` | x 450–1151, y 1550–1971 | Aprobado (6 dic 2026) |
+| Top Chrome Liquid (`top-chrome-halter`, Blusas, 180) | `items/top-chrome-halter.webp` (refinamiento 1) | `4b1df01987437e96cd6a47bef636a806bf636d039cfa964a0392df6fdc4e2714` | x 558–1043, y 1425–1971 | Pendiente de aprobación visual |
+| Crop Tejido Rosé (`top-knit-long`, Blusas, 140) | `items/top-knit-long.webp` | `b3794bb18ce4a62e13e6643f622d2a5585ede7aecf95875bfb1ea06ab002c064` | x 410–1190, y 1530–2501 | Aprobado (6 dic 2026) |
 
 ## Piloto 01 — blusas (paquete `DOLLITUDE_ROPA_PILOTO.zip`, 6 dic 2026)
 
@@ -75,8 +75,26 @@ Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA y la
 - Compatibilidad: chaquetas, pantalones, faldas, bolsos, cinturones y los diez peinados, sin choques.
 - Juego (celular y escritorio): miniaturas premium en tienda y vestidor; probador con la versión premium; compra de las cuatro blusas que no vienen en el kit inicial; inventario, toque y arrastre en las cuatro muñecas; el conjunto se conserva al recargar; sin desplazamiento vertical ni errores en la consola.
 
-**Defectos (captura `lote-02/03_defectos`), coordenadas en el lienzo de 1600 × 4000:**
+**Estado:** Baby Tee Glitter, Top Lila Puff y Crop Tejido Rosé aprobadas el 6 de diciembre de 2026, con sus diseños y colores actuales.
+
+**Defectos (corregidos en el refinamiento 1; captura `lote-02/03_defectos`), coordenadas en el lienzo de 1600 × 4000:**
 - **Tank Rock Star — tirantes:** la parte superior de los dos tirantes termina en un corte recto que sobresale del hombro y se ve sobre el cabello o el fondo: x 584–609 (izquierdo) y x 988–1017 (derecho), y 1540–1562. Corrección sugerida: redondear la punta del tirante siguiendo la curva del hombro o prolongarla por detrás del hombro.
 - **Tank Rock Star, Corset Leopardo y Top Chrome Liquid — franja derecha:** el costado derecho sobresale 1–2 px del torso en la cintura: x 958–1041, y 1700–1960 (tank 259 px, corset 289 px, chrome 260 px). El costado izquierdo es correcto. Casi imperceptible en el juego.
 
 Capturas: `docs/capturas/prendas-lote-02/` (incluye la comparativa de las ocho blusas premium sobre las cuatro muñecas).
+
+### Refinamiento 1 — tirantes del tank y costados derechos (paquete `DOLLITUDE_BLUSAS_LOTE_02_REFINADAS.zip`)
+
+| Archivo | SHA-256 original (verificado en la rama) | SHA-256 nuevo (verificado en el paquete) |
+|---|---|---|
+| `top-star-tank.webp` | `18505d59d1bbcdc52aea229a090def56d9494b589244dab9b95f580c24176c0d` | `bf312ede27b1435289df1b6b7bb29250c058368d4509bfe89fd8df6894ec0921` |
+| `top-leopard-corset.webp` | `e00497f4c556c202a7b4ead9f1b25ff7fe80cb378f3865e106998c45347ce7be` | `507302719417252d216d27046d7ccc00656eec8d3687a07fd91a470e2f82c1ff` |
+| `top-chrome-halter.webp` | `079844c7a02f867791eb10bd6d1a5b09662eff33bbef9845261bb296a7529e77` | `4b1df01987437e96cd6a47bef636a806bf636d039cfa964a0392df6fdc4e2714` |
+
+- Solo se recortó el alfa: ningún píxel que sigue visible cambió de color y ninguno ganó opacidad. Zonas modificadas: tank x 581–1041, y 1540–1964 (2057 px); corset x 942–1041, y 1700–2009 (1186 px); chrome x 956–1041, y 1700–1967 (983 px). Escote, área central, texturas y anclajes sin cambios.
+- Píxeles opacos (alfa > 128) fuera del cuerpo: tank 748 → **0**; corset 303 → **0**; chrome 264 → **4** (x 1041, y 1681–1684, a 1 px del contorno, imperceptibles). El collar del halter queda fuera de esta cuenta porque rodea el cuello por diseño.
+- Los únicos píxeles con algo de alfa fuera del cuerpo son el antialias del borde, a 1 px como máximo del contorno.
+- Tank Rock Star: las puntas de los tirantes ahora son redondeadas y siguen la curva del hombro.
+- Verificado en el juego: la ropa interior no asoma; costuras y texturas continuas; compatibles con las cuatro muñecas, los diez peinados, chaquetas y accesorios; tienda, probador, compra, vestidor (inventario, toque, arrastre, recarga) correctos en celular y escritorio, sin desplazamiento vertical ni errores en la consola.
+
+Capturas: `docs/capturas/prendas-lote-02/refinamiento-1/`.
