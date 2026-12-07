@@ -1,15 +1,30 @@
 # Cambios
 
-## 0.7.0 — Escenarios premium (rama `premium-art-scenes`, en curso)
+## 1.0.0 — Primera edición premium completa (7 de diciembre de 2026)
 
-- Lote 09A: escenario de inicio `scenes/home.webp` (portada y configuración). Aprobado.
-- Lote 09B: variante opcional `scenes/home-menu.webp` (sin tarima fija) para el menú principal; `Scene` admite una `variant` opcional con respaldo al escenario. Aprobado (7 dic 2026).
-- Lote 09C: vestidor `scenes/wardrobe.webp`, sin tarima fija (se conserva la tarima dinámica). Aprobado (7 dic 2026).
-- Lote 09E: escenarios comerciales `scenes/mall.webp` (solo decorativo) y las cuatro tiendas (`store-fashion`, `store-shoes`, `store-beauty`, `store-accessories`). 155 de 155 recursos obligatorios entregados. Aprobado (7 dic 2026), junto con la dirección artística completa.
-- Lote 09D: estudio de maquillaje `scenes/makeup.webp` (rostro y manos). Aprobado (7 dic 2026).
-- Ajuste de interfaz separado: píldora oscura para el texto de ayuda del estudio de maquillaje (contraste ≥ 4,5:1, sin cambiar la maquetación; `docs/INTERFAZ_ESCENARIO_MAQUILLAJE.md`). Aprobado el 7 dic 2026.
-- Rama actualizada con `main` (PR #16) mediante fusión normal.
-- Ajuste de interfaz separado: sombra oscura del logotipo solo con el escenario premium de inicio (`docs/INTERFAZ_ESCENARIO_INICIO.md`). Aprobado.
+Base oficial de DOLLITUDE. Etiqueta `dollitude-v1.0.0`.
+
+- **Dirección artística completa aprobada:**
+  - 4 muñecas, 58 artículos de moda, 10 peinados premium, 8 tintes y 40 productos de maquillaje (8 de ellos esmaltes con 6 diseños);
+  - 8 escenarios premium y la variante `home-menu`;
+  - 158 recursos premium en total (155 obligatorios y 3 variantes opcionales), con sus huellas en `docs/RECURSOS_PREMIUM_SHA256.txt`.
+- Incluye los escenarios premium (0.7.0) y los ajustes de contraste finales.
+- Versión de la aplicación: 1.0.0 (se muestra en Configuración).
+- No incluye recursos nuevos, cambios de personajes ni mecánicas nuevas. Informe del cierre: `docs/REVISION_FINAL_1.0.0.md`.
+
+## 0.7.0 — Escenarios premium (rama `premium-art-scenes`, PR #15, aprobados el 7 de diciembre de 2026)
+
+- Lote 09A: escenario de inicio `scenes/home.webp` (portada y configuración).
+- Lote 09B: variante opcional `scenes/home-menu.webp` (sin tarima fija) para el menú principal; `Scene` admite una `variant` opcional con respaldo al escenario.
+- Lote 09C: vestidor `scenes/wardrobe.webp`, sin tarima fija (se conserva la tarima dinámica).
+- Lote 09D: estudio de maquillaje `scenes/makeup.webp` (rostro y manos).
+- Lote 09E: escenarios comerciales `scenes/mall.webp` (solo decorativo) y las cuatro tiendas (`store-fashion`, `store-shoes`, `store-beauty`, `store-accessories`). Con este lote quedan entregados los 155 recursos obligatorios.
+- Ajustes de interfaz aprobados, cada uno en su propio commit y documento:
+  - sombra del logotipo sobre el escenario de inicio (`docs/INTERFAZ_ESCENARIO_INICIO.md`);
+  - píldora oscura para el texto de ayuda del maquillaje (`docs/INTERFAZ_ESCENARIO_MAQUILLAJE.md`);
+  - descripciones de las tiendas del centro comercial en `--pink-200` (`docs/INTERFAZ_DESCRIPCIONES_CENTRO_COMERCIAL.md`);
+  - texto de la pestaña activa en `--plum-900` (`docs/INTERFAZ_PESTANAS_ACTIVAS.md`).
+- La rama se actualizó con `main` (PR #16) mediante una fusión normal.
 
 ## 0.6.1 — Intensidad de uñas y probador de manos (aprobados el 7 de diciembre de 2026)
 
