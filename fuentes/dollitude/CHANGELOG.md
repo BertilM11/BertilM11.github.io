@@ -1,5 +1,11 @@
 # Cambios
 
+## 0.6.1 — Intensidad de uñas y probador de manos (aprobados el 7 de diciembre de 2026)
+
+- La intensidad del esmalte aplica la misma opacidad al color base y al diseño: 0 % = uña natural, 50 % = parcial, 100 % = completo.
+- Probador del Beauty Studio: los esmaltes se prueban en la vista de manos; el maquillaje facial vuelve al rostro.
+- Sin cambios en los recursos gráficos. Detalle en `docs/UNAS_INTENSIDAD_PROBADOR.md`.
+
 ## 0.6.0 — Uñas premium (aprobadas el 7 de diciembre de 2026)
 
 - Seis diseños premium de uñas a color en `nail-designs/` (`french`, `glitter`, `stars`, `hearts`, `leopard`, `chrome`), construidos sobre la máscara de uñas aprobada. Los dos esmaltes sólidos siguen igual. Aprobados.
