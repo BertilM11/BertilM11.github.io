@@ -7,7 +7,7 @@
 - Las ocho blusas premium quedaron aprobadas.
 - Lote 03: cinco pantalones y cuatro faldas (`pants-cargo-denim`, `pants-cargo-black`, `pants-flare-pink`, `pants-skinny-leather`, `pants-straight-light`, `skirt-pleated-pink`, `skirt-olive-utility`, `skirt-plaid`, `skirt-denim-mini`). Faldas aprobadas. Refinamiento 1 de los cinco pantalones: la pretina cubre la ropa interior en las caderas (cambios solo por encima de y 2352); pendientes de aprobación visual.
 - Los cinco pantalones refinados quedaron aprobados: 17 prendas premium aprobadas (8 blusas, 5 pantalones y 4 faldas).
-- Lote 04: cuatro vestidos (`dress-slip-satin`, `dress-star-bodycon`, `dress-babydoll`, `dress-glitter-mini`). El escote de Mini Disco Glitter ya cubre el sostén. Pendientes de aprobación visual; las puntas de los tirantes del slip, el babydoll y el glitter sobresalen del hombro.
+- Lote 04: cuatro vestidos (`dress-slip-satin`, `dress-star-bodycon`, `dress-babydoll`, `dress-glitter-mini`). El escote de Mini Disco Glitter ya cubre el sostén. Bodycon Star Night aprobado. Refinamiento 1 (solo alfa) del slip, el babydoll y el glitter: las puntas de los tirantes ya terminan sobre el hombro; pendientes de aprobación visual.
 - Registro de prendas, revisiones y aprobaciones en `docs/PRENDAS_PREMIUM.md`.
 
 ## 0.4.0 — Peinados premium (aprobados el 6 de diciembre de 2026)

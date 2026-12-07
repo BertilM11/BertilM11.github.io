@@ -30,10 +30,10 @@ Rama de trabajo: `premium-art-clothing`, creada desde `main` después de fusiona
 | Mini Utility Oliva (`skirt-olive-utility`, Faldas, 120) | `items/skirt-olive-utility.webp` | `5eede74914a5ae807521637686004aa5d1632e1617bde9af4e78258d9a227eef` | x 541–1060, y 2291–2605 | Aprobado (6 dic 2026) |
 | Mini Tartán Mora (`skirt-plaid`, Faldas, 130) | `items/skirt-plaid.webp` | `e35ab243be20a56397a59f9daea78e3baa9af661852a7d5d78f74c0c2382495e` | x 507–1094, y 2291–2629 | Aprobado (6 dic 2026) |
 | Mini Denim (`skirt-denim-mini`, Faldas, 110) | `items/skirt-denim-mini.webp` | `73f0e633fb08b97790097427c958f29ffa0f4e6451db9f521aecd3ded0411df5` | x 536–1065, y 2291–2605 | Aprobado (6 dic 2026) |
-| Slip Dress Champagne (`dress-slip-satin`, Vestidos, 260, capa `dress`) | `items/dress-slip-satin.webp` | `3fdb786fc99d45f8f07712ee095f76bcb7e745ccc4180983e17e6f11c9472677` | x 462–1137, y 1515–2850 | Pendiente de aprobación visual |
-| Bodycon Star Night (`dress-star-bodycon`, Vestidos, 240) | `items/dress-star-bodycon.webp` | `9353b03c67ec72502c9ed48cc62b2ad3fbd4152ea92281afca99e6e7970cfefa` | x 544–1061, y 1610–2710 | Pendiente de aprobación visual |
-| Babydoll Bubblegum (`dress-babydoll`, Vestidos, 220) | `items/dress-babydoll.webp` | `86d36729e4e1070e5df53e9b42298a41a7ea5fc35e2dfb3c0b92eedb977b7ff5` | x 401–1196, y 1515–2860 | Pendiente de aprobación visual |
-| Mini Disco Glitter (`dress-glitter-mini`, Vestidos, 280) | `items/dress-glitter-mini.webp` | `430325936178de0bba18682d2de7b9cad7c47c66a062dbdc41b7a499c7e2eb23` | x 422–1179, y 1515–2770 | Pendiente de aprobación visual |
+| Slip Dress Champagne (`dress-slip-satin`, Vestidos, 260, capa `dress`) | `items/dress-slip-satin.webp` (refinamiento 1) | `83cf866e571f225908f8233be554a5558afddbf431a5902eca3521bbc4ad1572` | x 462–1137, y 1529–2850 | Pendiente de aprobación visual |
+| Bodycon Star Night (`dress-star-bodycon`, Vestidos, 240) | `items/dress-star-bodycon.webp` | `9353b03c67ec72502c9ed48cc62b2ad3fbd4152ea92281afca99e6e7970cfefa` | x 544–1061, y 1610–2710 | Aprobado (6 dic 2026) |
+| Babydoll Bubblegum (`dress-babydoll`, Vestidos, 220) | `items/dress-babydoll.webp` (refinamiento 1) | `82956b1aa6ed665fd983e0b4b24cf39342fe1d98fe5b18fd96229be903e60d94` | x 401–1196, y 1532–2860 | Pendiente de aprobación visual |
+| Mini Disco Glitter (`dress-glitter-mini`, Vestidos, 280) | `items/dress-glitter-mini.webp` (refinamiento 1) | `b545a832f0384b2d99a4f83cc0bb4d6c087f9b1d7b4cb08e2b5992d3aada4edd` | x 422–1179, y 1534–2770 | Pendiente de aprobación visual |
 
 ## Piloto 01 — blusas (paquete `DOLLITUDE_ROPA_PILOTO.zip`, 6 dic 2026)
 
@@ -178,6 +178,8 @@ Capturas: `docs/capturas/prendas-lote-03/refinamiento-1/`.
 
 ## Lote 04 — vestidos (paquete `DOLLITUDE_VESTIDOS_LOTE04.zip`, 6 dic 2026)
 
+**Estado:** Bodycon Star Night aprobado el 6 de diciembre de 2026 con su silueta actual. Slip Dress Champagne, Babydoll Bubblegum y Mini Disco Glitter recibieron el refinamiento 1 (puntas de los tirantes) y están pendientes de aprobación visual.
+
 Cuatro capas `dress`: `dress-slip-satin`, `dress-star-bodycon`, `dress-babydoll` y `dress-glitter-mini`.
 
 Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA y las cajas alfa coinciden con su `validacion.json`. Los 100 recursos anteriores no cambiaron (100 de 100 huellas iguales). Catálogo sin cambios: mismos identificadores, nombres, precios, categoría, ranura y profundidad. Opacidad interior igual que en las prendas aprobadas (mediana de alfa 253; mínimo 222–246 en el antialias de pliegues).
@@ -199,7 +201,7 @@ Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA y la
   - Sin desplazamiento vertical ni errores en la consola.
 - 37 pruebas, lint, TypeScript y compilación correctos.
 
-**Defecto pendiente — puntas de los tirantes fuera del hombro (slip, babydoll y glitter).** Las puntas de los tirantes suben por encima del contorno del hombro y se ven contra el fondo, sobre todo con peinados cortos o recogidos (bob, space buns, moño). Sobresalen hasta 17–22 px en el lienzo premium (unos 5 px en pantalla). Es el mismo caso que se corrigió en el Tank Rock Star. Coordenadas (lienzo 1600 × 4000):
+**Defecto detectado — puntas de los tirantes fuera del hombro (slip, babydoll y glitter; resuelto en el refinamiento 1).** Las puntas de los tirantes suben por encima del contorno del hombro y se ven contra el fondo, sobre todo con peinados cortos o recogidos (bob, space buns, moño). Sobresalen hasta 17–22 px en el lienzo premium (unos 5 px en pantalla). Es el mismo caso que se corrigió en el Tank Rock Star. Coordenadas (lienzo 1600 × 4000):
 
 | Vestido | Hombro izquierdo | Hombro derecho |
 |---|---|---|
@@ -209,6 +211,31 @@ Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA y la
 
 Corrección sugerida para el artista: terminar o redondear las puntas sobre la curva del hombro (y ≥ 1540 en esas columnas), sin salir del contorno del cuerpo. No se modificó el arte.
 
-**Observaciones (no son defectos del arte nuevo):** los cinturones vectoriales quedan a la altura de la cadera con la anchura del cuerpo, así que sobre el vuelo del babydoll no lo rodean; ya pasaba con el vestido vectorial y se revisará en la fase de accesorios premium.
+**Observaciones (no son defectos del arte nuevo):** los cinturones vectoriales quedan a la altura de la cadera con la anchura del cuerpo, así que sobre el vuelo del babydoll no lo rodean; ya pasaba con el vestido vectorial. **Pendiente para la fase de accesorios premium**, por indicación.
 
 Capturas: `docs/capturas/prendas-lote-04/` (comparativa original | premium de los cuatro vestidos sobre las cuatro muñecas, busto, costados, tirantes, manos y dobladillos, diez peinados, chaquetas, bolsos y cinturones, zapatos y juego en celular y escritorio).
+
+### Refinamiento 1 — puntas de los tirantes (paquete `DOLLITUDE_VESTIDOS_REFINADOS.zip`)
+
+Solo se sustituyeron Slip Dress Champagne, Babydoll Bubblegum y Mini Disco Glitter. El Bodycon Star Night y los demás recursos no cambiaron: 101 de 101 huellas iguales.
+
+| Archivo | SHA-256 original (verificado en la rama) | SHA-256 nuevo (verificado en el paquete) | Alfa modificado |
+|---|---|---|---|
+| `dress-slip-satin.webp` | `3fdb786fc99d45f8f07712ee095f76bcb7e745ccc4180983e17e6f11c9472677` | `83cf866e571f225908f8233be554a5558afddbf431a5902eca3521bbc4ad1572` | x 573–1037, y 1515–1576 (2770 px) |
+| `dress-babydoll.webp` | `86d36729e4e1070e5df53e9b42298a41a7ea5fc35e2dfb3c0b92eedb977b7ff5` | `82956b1aa6ed665fd983e0b4b24cf39342fe1d98fe5b18fd96229be903e60d94` | x 573–1031, y 1515–1572 (2728 px) |
+| `dress-glitter-mini.webp` | `430325936178de0bba18682d2de7b9cad7c47c66a062dbdc41b7a499c7e2eb23` | `b545a832f0384b2d99a4f83cc0bb4d6c087f9b1d7b4cb08e2b5992d3aada4edd` | x 565–1045, y 1515–1583 (3302 px) |
+
+- **Solo canal alfa:** todos los cambios están por encima de y = 1584. Ningún píxel visible cambió de color (0 px) y ninguno ganó opacidad (0 px). Dimensiones 1600 × 4000 y modo RGBA correctos.
+- **Píxeles opacos fuera del cuerpo (alfa > 128, hombros):** slip 1560 → **0**, babydoll 1606 → **0**, glitter 2003 → **0**. Solo queda el antialias del borde (126–146 px con alfa parcial), a 1 px como máximo del contorno.
+- **Terminación de los tirantes:** las puntas terminan sobre la curva del hombro siguiendo la silueta común; sin ganchos ni cortes rectos, en las cuatro muñecas.
+- **Peinados recogidos:** con bob, space buns y moño alto ya no se ven puntas contra el fondo.
+- **Sin cambios en el resto:** escotes, busto, lazo, encaje, glitter, costuras, faldas y dobladillos idénticos. La cobertura del sostén no cambia (la zona modificada queda por encima del sostén, que empieza en y 1632).
+- **Accesorios:** las cinco chaquetas, los bolsos, el collar y los cinturones se superponen en el orden correcto.
+- **Juego (celular 390 × 844 y escritorio 1440 × 900):**
+  - Tienda, probador y compra de Slip, Bodycon y Mini Disco (carrito de 3 líneas).
+  - Inventario, toque, arrastre y recarga con las cuatro muñecas.
+  - Sin desplazamiento vertical ni errores en la consola.
+- 37 pruebas, lint, TypeScript y compilación correctos.
+- Se mantienen las observaciones anteriores: el residuo imperceptible del contorno del sostén y los cinturones con el Babydoll (pendientes para la fase de accesorios).
+
+Capturas: `docs/capturas/prendas-lote-04/refinamiento-1/`.
