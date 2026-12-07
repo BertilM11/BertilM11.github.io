@@ -1,13 +1,13 @@
 # Escenarios premium
 
-Rama: `premium-art-scenes`, creada desde `main` después de fusionar el PR #14 (uñas). Los ocho escenarios llegan por lotes; este PR queda abierto hasta tener los ocho.
+Rama: `premium-art-scenes`, creada desde `main` después de fusionar el PR #14 (uñas). Los ocho escenarios llegan por lotes; este PR queda abierto hasta tener los ocho. El 7 dic 2026 se actualizó con `main` (PR #16, intensidad de uñas y probador de manos) mediante una fusión normal, sin force push.
 
 ## Registro
 
 | Escenario | Archivo | SHA-256 | Formato | Estado |
 |---|---|---|---|---|
 | Inicio (portada y configuración; respaldo del menú) | `scenes/home.webp` | `9b5978758a4f2448bdc13ce86887e48a2d7a52070df4863a76ed67e44b379afa` | 2560 × 1440, RGB, WebP calidad 80, 270 KB | Aprobado (7 dic 2026) |
-| Vestidor | `scenes/wardrobe.webp` | — | — | Pendiente de entrega |
+| Vestidor | `scenes/wardrobe.webp` | `c9c66ca765f9ad7a17b0a3fa15d41e97e3058d60abf5a957443c8cc61f8bed30` | 2560 × 1440, RGB, WebP calidad 80, 303 KB | Pendiente de aprobación visual |
 | Maquillaje | `scenes/makeup.webp` | — | — | Pendiente de entrega |
 | Centro comercial | `scenes/mall.webp` | — | — | Pendiente de entrega |
 | Fashion Boutique | `scenes/store-fashion.webp` | — | — | Pendiente de entrega |
@@ -70,3 +70,32 @@ Uso de los fondos:
 - 37 pruebas, lint, TypeScript y compilación correctos.
 
 Capturas: `docs/capturas/escenario-inicio/variante-menu/`.
+
+## Lote 09C — vestidor (paquete `DOLLITUDE_ESCENARIO_VESTIDOR.zip`, 7 dic 2026)
+
+El `LEEME.md` del paquete lo llama «lote 09B»; aquí se registra como 09C porque 09B ya es la variante `home-menu`.
+
+- **Uso:** pantalla Vestidor (`<Scene name="wardrobe" />`), con el velo al 35 % de siempre.
+- **Sin cambios en el código:** el componente ya usaba `scenes/wardrobe` si existía. En el inventario solo se actualizó la nota del recurso: sin tarima fija, porque la tarima dinámica la dibuja la interfaz.
+- **Inventario:** 149 de 155 recursos obligatorios entregados (antes 148).
+
+**Verificado:**
+- **Archivo:** la huella SHA-256 (`c9c66ca7…61f8bed30`), las dimensiones (2560 × 1440), el modo RGB y el formato WebP coinciden con `validacion.json`. Según el paquete, el arte se generó a 1672 × 941 y se escaló con Lanczos.
+- **Recursos intactos:** los 149 archivos premium anteriores no cambiaron, y `home.webp` y `home-menu.webp` siguen iguales. Los cambios del PR #16 están en la rama (`nailStrength`, vista de manos en el probador).
+- **Composición con las cuatro muñecas** (Nina, Lia, Vera y Sofi), en las cinco pantallas (celular 390 × 844 y 844 × 390, tablet 768 × 1024 y 1024 × 768, escritorio 1440 × 900):
+  - En celular y tablet vertical, el recorte central deja el arco del espejo detrás de la muñeca y los apliques de cristal a los lados.
+  - En horizontal y escritorio se ven los percheros, las butacas y la lámpara; la muñeca queda delante del perchero izquierdo y el espejo, entre ella y el panel.
+- **Tarima dinámica:** se conserva. La posición de la tarima, de la muñeca y del panel es la misma que con el escenario provisional (se midió cada muñeca en cada tamaño). Los pies quedan sobre la tarima.
+- **Sin decorados duplicados:** el fondo premium sustituye al provisional por completo. Ya no aparecen la cúpula de cristal, los focos, el corazón de neón ni el perchero provisional. Sobre el fondo solo quedan la tarima dinámica, el foco y los destellos de la interfaz.
+- **Contraste:** el panel del catálogo, los botones y las prendas puestas conservan su fondo de cristal oscuro. El texto blanco sobre el color medio del panel tiene un contraste de 13,4:1 (15,9:1 con el provisional); sobre la fila de prendas puestas, 8,1:1.
+- **Prendas y peinados:** las prendas oscuras (Vera, Sofi) y claras (Lia) se distinguen sobre la cortina y el mármol. Los diez peinados se probaron con el encuadre dinámico en celular y escritorio: ninguno queda cortado y los pies siguen sobre la tarima.
+- **Controles:** sin desplazamiento horizontal ni vertical en ningún tamaño.
+  - Tocar «Cami Heart Candy» la pone (`false → true`).
+  - Arrastrar «Cami Butterfly Noir» a la muñeca la pone.
+  - Guardar el conjunto lo deja en Favoritos.
+  - Los diez peinados comprados se pueden elegir.
+- **Rendimiento:** 303 KB; se descarga en unos 7 ms desde el servidor local. Desde el toque en «Vestidor» hasta que el fondo está decodificado pasan entre 0,1 y 0,8 s.
+- **Sin conexión:** `wardrobe.webp` entra en la precaché del service worker (163 entradas). Sin red, el vestidor carga el fondo premium (2560 px de ancho) con la muñeca.
+- **Pruebas:** 39 pruebas, lint, TypeScript y compilación correctos; sin errores en consola.
+
+Capturas comparativas (escenario provisional y `wardrobe.webp`): `docs/capturas/escenario-vestidor/`.

@@ -116,7 +116,7 @@ export function buildInventory(): InventoryEntry[] {
 
   const SCENE_NOTES: Record<string, string> = {
     home: 'Estudio/pasarela con luces rosas; centro despejado para la muñeca.',
-    wardrobe: 'Vestidor de lujo: espejo con focos, percheros, cortinas, tarima al centro.',
+    wardrobe: 'Vestidor de lujo: espejo con focos, percheros, cortinas, sin tarima fija (la tarima dinámica la dibuja la interfaz bajo la muñeca).',
     makeup: 'Tocador estilo camerino con espejo y focos, productos en repisas.',
     mall: 'Pasillo de centro comercial con las 4 vitrinas iluminadas.',
     'store-fashion': 'Interior de Fashion Boutique: percheros, maniquíes, letrero neón.',
