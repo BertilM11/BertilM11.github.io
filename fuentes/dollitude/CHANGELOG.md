@@ -13,7 +13,7 @@
 - Las cinco chaquetas quedaron aprobadas: 26 prendas premium aprobadas.
 - Lote 06: nueve pares de calzado premium. Las botas altas ya no asoman con el Flare Rosa Satín y el orden de capas del motor actual funciona sin cambios. Pendientes de aprobación visual.
 - Los nueve pares de calzado quedaron aprobados: 35 artículos premium aprobados.
-- Lote 07: los 23 accesorios premium obligatorios (bolsos, lentes, aretes, collares, pulseras, accesorios de cabello y cinturones). Aprobados el 7 de diciembre de 2026: los 58 artículos del catálogo inicial tienen arte premium aprobado. Las variantes de cinturón para el Babydoll se integran por separado (PR #13).
+- Lote 07: los 23 accesorios premium obligatorios (bolsos, lentes, aretes, collares, pulseras, accesorios de cabello y cinturones). Aprobados el 7 de diciembre de 2026: los 58 artículos del catálogo inicial tienen arte premium aprobado. Variantes de cinturón para el Babydoll (PR #13): con `dress-babydoll` puesto, Cinturón Tachas y Cinturón Café Oro usan una versión más ancha que sigue el vuelo (`items/variants/dress-babydoll/`). Es un cambio localizado del motor (`K.itemVariant` y la capa del cinturón en `Doll.tsx`).
 - Registro de prendas, revisiones y aprobaciones en `docs/PRENDAS_PREMIUM.md`.
 
 ## 0.4.0 — Peinados premium (aprobados el 6 de diciembre de 2026)

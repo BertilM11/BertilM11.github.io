@@ -383,7 +383,7 @@ Capturas: `docs/capturas/prendas-lote-06/` (comparativa original | premium de lo
 
 ## Lote 07 — accesorios (paquete `DOLLITUDE_ACCESORIOS_LOTE07.zip`, 7 dic 2026)
 
-**Estado:** los 23 accesorios quedaron aprobados el 7 de diciembre de 2026, igual que las dos variantes de cinturón para el Babydoll (PR #13). Con esto, los 58 artículos del catálogo inicial tienen arte premium aprobado.
+**Estado:** los 23 accesorios quedaron aprobados el 7 de diciembre de 2026, igual que las dos variantes de cinturón para el Babydoll (PR #13, ver `VARIANTES_CINTURON_BABYDOLL.md`). Con esto, los 58 artículos del catálogo inicial tienen arte premium aprobado.
 
 23 capas obligatorias:
 - 5 bolsos.

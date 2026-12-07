@@ -110,6 +110,8 @@ export const K = {
   hairShine: (style: string) => `hair/${style}/front-shine`,
   item: (id: string) => `items/${id}`,
   itemBack: (id: string) => `items/${id}-back`,
+  /** Variante de una prenda que solo se usa con un vestido concreto (p. ej. cinturón sobre el Babydoll). */
+  itemVariant: (id: string, withId: string) => `items/variants/${withId}/${id}`,
   mask: (c: string, name: string) => `masks/${c}/${name}`,
   nailDesign: (variant: string) => `nail-designs/${variant}`,
   scene: (name: string) => `scenes/${name}`,
