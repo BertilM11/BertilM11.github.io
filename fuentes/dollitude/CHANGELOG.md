@@ -1,6 +1,6 @@
 # Cambios
 
-## 0.5.0 — Prendas premium (rama `premium-art-clothing`, en curso)
+## 0.5.0 — Prendas y accesorios premium (aprobados el 7 de diciembre de 2026)
 
 - Piloto 01: `items/top-butterfly-cami` y `items/top-heart-cami` (capas premium de las blusas iniciales de Nina y Lia). Refinamiento 1: costados ajustados al contorno del torso. Aprobadas.
 - Lote 02: las seis blusas restantes del catálogo inicial (`top-star-tank`, `top-leopard-corset`, `top-baby-tee`, `top-lilac-puff`, `top-chrome-halter`, `top-knit-long`). Baby Tee, Lila Puff y Tejido Rosé aprobadas; refinamiento 1 del tank (tirantes) y de los costados derechos del tank, el corset y el chrome. Sin cambios en el catálogo, los personajes, los peinados, las máscaras ni las mecánicas.
@@ -13,7 +13,7 @@
 - Las cinco chaquetas quedaron aprobadas: 26 prendas premium aprobadas.
 - Lote 06: nueve pares de calzado premium. Las botas altas ya no asoman con el Flare Rosa Satín y el orden de capas del motor actual funciona sin cambios. Pendientes de aprobación visual.
 - Los nueve pares de calzado quedaron aprobados: 35 artículos premium aprobados.
-- Lote 07: los 23 accesorios premium obligatorios (bolsos, lentes, aretes, collares, pulseras, accesorios de cabello y cinturones). Pendientes de aprobación visual. Las variantes opcionales de cinturón para el Babydoll van en una rama y un PR aparte.
+- Lote 07: los 23 accesorios premium obligatorios (bolsos, lentes, aretes, collares, pulseras, accesorios de cabello y cinturones). Aprobados el 7 de diciembre de 2026: los 58 artículos del catálogo inicial tienen arte premium aprobado. Las variantes de cinturón para el Babydoll se integran por separado (PR #13).
 - Registro de prendas, revisiones y aprobaciones en `docs/PRENDAS_PREMIUM.md`.
 
 ## 0.4.0 — Peinados premium (aprobados el 6 de diciembre de 2026)
