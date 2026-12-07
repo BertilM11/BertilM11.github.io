@@ -52,10 +52,20 @@ Las máscaras faciales (`masks/<personaje>/`) de las tres son las aprobadas en e
 
 Las huellas son los primeros 16 caracteres del SHA-256. Para comprobarlas: `sha256sum assets-premium/characters/*/*.webp`.
 
+## Peinados y encuadre (aprobados el 6 de diciembre de 2026, PR #11)
+
+Desde el PR #11, la base oficial incluye también:
+
+- **Los diez peinados premium** del catálogo inicial: `waves-long`, `ponytail-high`, `straight-long`, `curls-long` (capa delantera refinada), `bob`, `bangs-long`, `space-buns` (refinamiento 1), `braids-twin`, `half-up` (con sus aberturas naturales entre ondas) y `sleek-bun` (solo capa delantera). Huellas y revisiones: [`PEINADOS_PREMIUM.md`](PEINADOS_PREMIUM.md).
+- **El encuadre móvil dinámico** del vestidor para peinados altos: [`INTERFAZ_ENCUADRE_MOVIL.md`](INTERFAZ_ENCUADRE_MOVIL.md).
+- **Ropa interior:** la incorporan los cuerpos premium; la capa genérica `characters/base/underwear` figura como «No aplica» en el inventario.
+- **Aretes:** se conserva el orden de capas actual (los aretes van debajo del cabello delantero); no todos se ven con todos los peinados.
+
 ## Reglas de la base
 
 - No se modifican tonos de piel, proporciones, el motor ni las máscaras de maquillaje sin una aprobación visual nueva.
-- Los peinados, prendas y accesorios premium se ajustan a esta base y se prueban en las cuatro muñecas.
+- Las prendas y accesorios premium se ajustan a esta base y se prueban en las cuatro muñecas y con los diez peinados.
+- No se modifican los peinados aprobados ni el encuadre móvil sin una aprobación visual nueva.
 - Cualquier cambio futuro de un recurso base se registra como una revisión nueva en `REVISIONES_ARTE.md`, sin tocar `base/nina-premium-v1`.
 
 ## Pendiente acordado
