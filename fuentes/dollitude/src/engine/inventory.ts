@@ -25,6 +25,8 @@ export interface InventoryEntry {
   depth: number | null;
   compat: string;
   required: boolean;
+  /** No aplica mientras otro recurso lo cubra (no cuenta como obligatorio ni opcional). */
+  notApplicable?: boolean;
   notes: string;
 }
 
@@ -92,7 +94,7 @@ export function buildInventory(): InventoryEntry[] {
       add({ key: K.mask(c.id, m), group: 'Máscaras de maquillaje', size: DOLL_SIZE, format: 'WebP o PNG en escala de grises', background: 'Sólido', kind: 'máscara en gris', layer: 'makeup', depth: DEPTH.makeup, compat: who, required: true, notes: `Fondo negro; blanco = 100 % de producto. ${MASK_NOTES[m]}` });
     }
   }
-  add({ key: K.underwear(), group: 'Personajes', size: DOLL_SIZE, format: 'WebP (o PNG-32)', background: 'Transparente', kind: 'capa a color', layer: 'basics', depth: DEPTH.basics, compat: ALL, required: true, notes: 'Ropa interior neutra (top y short), siempre visible bajo la ropa. No hace falta si cada cuerpo premium ya la trae integrada (como el piloto de Nina): con cuerpo premium el motor no dibuja la ropa interior provisional.' });
+  add({ key: K.underwear(), group: 'Personajes', size: DOLL_SIZE, format: 'WebP (o PNG-32)', background: 'Transparente', kind: 'capa a color', layer: 'basics', depth: DEPTH.basics, compat: ALL, required: false, notApplicable: true, notes: 'No aplica: los cuerpos premium aprobados de las cuatro muñecas ya incorporan la ropa interior, y con cuerpo premium el motor no dibuja la provisional. Solo haría falta si se volviera a un cuerpo sin ropa interior integrada.' });
 
   for (const h of HAIR_STYLES) {
     const hasBack = h.id !== 'sleek-bun';
