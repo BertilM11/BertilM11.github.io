@@ -717,6 +717,9 @@ h3 {
   box-shadow: inset 0 0 0 1.2px rgba(255, 200, 230, 0.35);
 }
 .tab.on {
+  /* Ajuste de interfaz (7 dic 2026): mismo degradado rosa y brillo de selección; el texto pasa de
+     blanco (1,7–3,4:1) a ciruela oscuro (5,1–10:1). Ver docs/INTERFAZ_PESTANAS_ACTIVAS.md */
+  color: var(--plum-900);
   background: linear-gradient(180deg, #ff9fd0, #e04b98);
   box-shadow: 0 0 14px rgba(255, 79, 167, 0.5);
 }
