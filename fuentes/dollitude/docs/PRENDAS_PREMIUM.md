@@ -21,15 +21,15 @@ Rama de trabajo: `premium-art-clothing`, creada desde `main` después de fusiona
 | Top Lila Puff (`top-lilac-puff`, Blusas, 130) | `items/top-lilac-puff.webp` | `922eb9b3588eb946b8bfaef8e7277a6a72c693a3106568bcb6f6b500ebd8ca02` | x 450–1151, y 1550–1971 | Aprobado (6 dic 2026) |
 | Top Chrome Liquid (`top-chrome-halter`, Blusas, 180) | `items/top-chrome-halter.webp` (refinamiento 1) | `4b1df01987437e96cd6a47bef636a806bf636d039cfa964a0392df6fdc4e2714` | x 558–1043, y 1425–1971 | Aprobado (6 dic 2026) |
 | Crop Tejido Rosé (`top-knit-long`, Blusas, 140) | `items/top-knit-long.webp` | `b3794bb18ce4a62e13e6643f622d2a5585ede7aecf95875bfb1ea06ab002c064` | x 410–1190, y 1530–2501 | Aprobado (6 dic 2026) |
-| Cargo Denim Y2K (`pants-cargo-denim`, Pantalones, 190, capa `bottom`) | `items/pants-cargo-denim.webp` | `2d02f26afd219e97637b5732cf5529f3911b35bfa8cd3f8eb4119b135ff5d988` | x 492–1108, y 2291–3769 | Pendiente de aprobación visual |
-| Cargo Rock Chains (`pants-cargo-black`, Pantalones, 210) | `items/pants-cargo-black.webp` | `1737ee7c886a1e7f680512de6b6d5b0f868d2acf0fa288fc1b6d5efe6912403d` | x 491–1110, y 2291–3769 | Pendiente de aprobación visual |
-| Flare Rosa Satín (`pants-flare-pink`, Pantalones, 170) | `items/pants-flare-pink.webp` | `a2288b1ea550ae2659b79e250a0c45845a3b5bf54e37e1991c1cf6aa3c2fd19f` | x 488–1113, y 2291–3769 | Pendiente de aprobación visual |
-| Skinny Leather (`pants-skinny-leather`, Pantalones, 200) | `items/pants-skinny-leather.webp` | `f1469f71495a9a8d53b21f15886b149bd547c8db8c06669863e90126333827b9` | x 569–1032, y 2293–3769 | Pendiente de aprobación visual |
-| Jeans Ice Wash (`pants-straight-light`, Pantalones, 160) | `items/pants-straight-light.webp` | `8f28a549fed9e1653ac490bf2fae037390aba8bf2bae0dd06301db82fdb4d16a` | x 555–1046, y 2293–3759 | Pendiente de aprobación visual |
-| Mini Plisada Glam (`skirt-pleated-pink`, Faldas, 140) | `items/skirt-pleated-pink.webp` | `8231f0238602d49f792f0db08142c6516c948e448d9e13fc450c22abdc116b38` | x 517–1084, y 2292–2619 | Pendiente de aprobación visual |
-| Mini Utility Oliva (`skirt-olive-utility`, Faldas, 120) | `items/skirt-olive-utility.webp` | `5eede74914a5ae807521637686004aa5d1632e1617bde9af4e78258d9a227eef` | x 541–1060, y 2291–2605 | Pendiente de aprobación visual |
-| Mini Tartán Mora (`skirt-plaid`, Faldas, 130) | `items/skirt-plaid.webp` | `e35ab243be20a56397a59f9daea78e3baa9af661852a7d5d78f74c0c2382495e` | x 507–1094, y 2291–2629 | Pendiente de aprobación visual |
-| Mini Denim (`skirt-denim-mini`, Faldas, 110) | `items/skirt-denim-mini.webp` | `73f0e633fb08b97790097427c958f29ffa0f4e6451db9f521aecd3ded0411df5` | x 536–1065, y 2291–2605 | Pendiente de aprobación visual |
+| Cargo Denim Y2K (`pants-cargo-denim`, Pantalones, 190, capa `bottom`) | `items/pants-cargo-denim.webp` (refinamiento 1) | `120e734c13bdde4637344f21fce47cc12343a82d1054f845d71c080fff1fa549` | x 492–1108, y 2291–3769 | Pendiente de aprobación visual |
+| Cargo Rock Chains (`pants-cargo-black`, Pantalones, 210) | `items/pants-cargo-black.webp` (refinamiento 1) | `c56fc8bef4ce301cc4115ee6747db65e6cf3b5bc4c23a73846a945cb39dd38e1` | x 491–1110, y 2291–3769 | Pendiente de aprobación visual |
+| Flare Rosa Satín (`pants-flare-pink`, Pantalones, 170) | `items/pants-flare-pink.webp` (refinamiento 1) | `8ee7dfd775f70c49c72ed5c963b6433c5addf1a106a6f80e8722bd76d8f6cca9` | x 488–1113, y 2291–3769 | Pendiente de aprobación visual |
+| Skinny Leather (`pants-skinny-leather`, Pantalones, 200) | `items/pants-skinny-leather.webp` (refinamiento 1) | `6adaa9e8e3c29fbaa22c639c910dfc253abcd2294fc7ad7b03f640ea6acbaf29` | x 569–1032, y 2293–3769 | Pendiente de aprobación visual |
+| Jeans Ice Wash (`pants-straight-light`, Pantalones, 160) | `items/pants-straight-light.webp` (refinamiento 1) | `36e9d9626b281b757ad32e92c0b845b6b448f46e84849ca1d25d2cd4f97bdb73` | x 555–1046, y 2293–3759 | Pendiente de aprobación visual |
+| Mini Plisada Glam (`skirt-pleated-pink`, Faldas, 140) | `items/skirt-pleated-pink.webp` | `8231f0238602d49f792f0db08142c6516c948e448d9e13fc450c22abdc116b38` | x 517–1084, y 2292–2619 | Aprobado (6 dic 2026) |
+| Mini Utility Oliva (`skirt-olive-utility`, Faldas, 120) | `items/skirt-olive-utility.webp` | `5eede74914a5ae807521637686004aa5d1632e1617bde9af4e78258d9a227eef` | x 541–1060, y 2291–2605 | Aprobado (6 dic 2026) |
+| Mini Tartán Mora (`skirt-plaid`, Faldas, 130) | `items/skirt-plaid.webp` | `e35ab243be20a56397a59f9daea78e3baa9af661852a7d5d78f74c0c2382495e` | x 507–1094, y 2291–2629 | Aprobado (6 dic 2026) |
+| Mini Denim (`skirt-denim-mini`, Faldas, 110) | `items/skirt-denim-mini.webp` | `73f0e633fb08b97790097427c958f29ffa0f4e6451db9f521aecd3ded0411df5` | x 536–1065, y 2291–2605 | Aprobado (6 dic 2026) |
 
 ## Piloto 01 — blusas (paquete `DOLLITUDE_ROPA_PILOTO.zip`, 6 dic 2026)
 
@@ -112,6 +112,8 @@ Capturas: `docs/capturas/prendas-lote-02/refinamiento-1/`.
 
 ## Lote 03 — pantalones y faldas (paquete `DOLLITUDE_PANTALONES_FALDAS.zip`, 6 dic 2026)
 
+**Estado:** las cuatro faldas quedaron aprobadas el 6 de diciembre de 2026. Los cinco pantalones recibieron el refinamiento 1 (pretina) y están pendientes de aprobación visual.
+
 Nueve capas `bottom`: cinco pantalones (`pants-cargo-denim`, `pants-cargo-black`, `pants-flare-pink`, `pants-skinny-leather`, `pants-straight-light`) y cuatro faldas (`skirt-pleated-pink`, `skirt-olive-utility`, `skirt-plaid`, `skirt-denim-mini`).
 
 Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA y las cajas alfa coinciden con su `validacion.json`. Los 91 recursos anteriores (8 blusas aprobadas, personajes, 10 peinados y máscaras) no cambiaron: 91 de 91 huellas iguales. Catálogo sin cambios: mismos identificadores, nombres, precios, categorías, ranura y profundidad.
@@ -128,7 +130,7 @@ Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA y la
 - Juego (celular 390 × 844 y escritorio 1440 × 900): miniaturas premium en la tienda y el vestidor; probador con la capa premium; compra de las cinco prendas que no vienen en el kit inicial (Flare, Skinny, Jeans Ice Wash, Mini Tartán y Mini Denim; carrito de 5 líneas); inventario, selección por toque y arrastre al escenario con las cuatro muñecas; el conjunto se conserva al recargar; sin desplazamiento vertical ni errores en la consola.
 - 37 pruebas, lint, TypeScript y compilación correctos.
 
-**Defecto pendiente — la ropa interior asoma en las caderas con los cinco pantalones.** El corte alto lateral de la ropa interior integrada sobresale por encima de la pretina en ambas caderas, en las cuatro muñecas (silueta común). Coordenadas en el lienzo 1600 × 4000:
+**Defecto detectado — la ropa interior asomaba en las caderas con los cinco pantalones (resuelto en el refinamiento 1).** El corte alto lateral de la ropa interior integrada sobresale por encima de la pretina en ambas caderas, en las cuatro muñecas (silueta común). Coordenadas en el lienzo 1600 × 4000:
 
 | Pantalón | Cadera izquierda | Cadera derecha |
 |---|---|---|
@@ -140,6 +142,32 @@ Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA y la
 
 Son de 13 a 18 px de ancho y de 21 a 37 px de alto en el lienzo premium (unos 4 × 9 px en pantalla). Corrección sugerida para el artista: extender la pretina hasta y ≈ 2300 en esas zonas o cubrir la esquina con el borde del pantalón. No se modificó el arte.
 
-**Observación (no es defecto del arte nuevo):** con el flare, el puño de las botas `shoes-boots-white`, `shoes-boots-black-warm` y `shoes-knee-pink` asoma a los lados de la rodilla. Ya pasaba con el pantalón vectorial original, y la versión premium lo reduce. Depende del arte vectorial de las botas y del orden de capas, así que se dejó sin cambios.
+**Pendiente para la fase de calzado premium (no es defecto del arte nuevo):** con el flare, el puño de las botas `shoes-boots-white`, `shoes-boots-black-warm` y `shoes-knee-pink` asoma a los lados de la rodilla. Ya pasaba con el pantalón vectorial original, y la versión premium lo reduce. Depende del arte vectorial de las botas y del orden de capas, así que se dejó sin cambios.
 
 Capturas: `docs/capturas/prendas-lote-03/` (comparativa original | premium, conjuntos completos con las ocho blusas premium, zapatos y botas, accesorios, cintura, defecto anotado y juego en celular y escritorio).
+
+### Refinamiento 1 — pretinas de los pantalones (paquete `DOLLITUDE_PANTALONES_REFINADOS.zip`)
+
+Solo se sustituyeron los cinco pantalones. Las faldas y los demás recursos no cambiaron: 95 de 95 huellas iguales (91 anteriores y las cuatro faldas).
+
+| Archivo | SHA-256 original (verificado en la rama) | SHA-256 nuevo (verificado en el paquete) | Zona modificada |
+|---|---|---|---|
+| `pants-cargo-denim.webp` | `2d02f26afd219e97637b5732cf5529f3911b35bfa8cd3f8eb4119b135ff5d988` | `120e734c13bdde4637344f21fce47cc12343a82d1054f845d71c080fff1fa549` | x 578–1021, y 2291–2351 |
+| `pants-cargo-black.webp` | `1737ee7c886a1e7f680512de6b6d5b0f868d2acf0fa288fc1b6d5efe6912403d` | `c56fc8bef4ce301cc4115ee6747db65e6cf3b5bc4c23a73846a945cb39dd38e1` | x 582–1019, y 2291–2351 |
+| `pants-flare-pink.webp` | `a2288b1ea550ae2659b79e250a0c45845a3b5bf54e37e1991c1cf6aa3c2fd19f` | `8ee7dfd775f70c49c72ed5c963b6433c5addf1a106a6f80e8722bd76d8f6cca9` | x 583–1016, y 2291–2351 |
+| `pants-skinny-leather.webp` | `f1469f71495a9a8d53b21f15886b149bd547c8db8c06669863e90126333827b9` | `6adaa9e8e3c29fbaa22c639c910dfc253abcd2294fc7ad7b03f640ea6acbaf29` | x 580–1021, y 2293–2351 |
+| `pants-straight-light.webp` | `8f28a549fed9e1653ac490bf2fae037390aba8bf2bae0dd06301db82fdb4d16a` | `36e9d9626b281b757ad32e92c0b845b6b448f46e84849ca1d25d2cd4f97bdb73` | x 577–1022, y 2293–2351 |
+
+- **Debajo de y = 2352 los píxeles son idénticos**: 0 diferencias en RGBA en los cinco archivos. Piernas, bolsillos, cadenas, campanas, separación entre piernas y dobladillos se conservan.
+- Fuera de la zona declarada solo cambia el color oculto de píxeles totalmente transparentes (x 1023–1059; alfa 0 antes y después), sin efecto visible.
+- Dimensiones 1600 × 4000 y modo RGBA correctos.
+- **Ropa interior en las caderas:** antes 230–452 px descubiertos (alfa < 128) en cada pantalón; ahora **0 en los cinco**. Con el umbral estricto (alfa < 248), solo quedan 4 px de antialias en el flare. Las cuatro muñecas comparten la silueta, así que el resultado vale para todas (comprobado también en el juego).
+- **Pretina:** el ancho a la altura de la cadera crece de 26 a 32 px por lado, y en y = 2351 coincide exactamente con la fila 2352, así que no hay escalón. El salto de color entre las filas 2351 y 2352 es igual que antes (por ejemplo, 12,1 → 12,0 en Cargo Denim). La parte central (botón, bragueta y presillas centrales) no cambia.
+- **Costuras:** pespuntes y bordes siguen continuos, sin cortes ni duplicados, y la nitidez de los costados se mantiene (gradiente horizontal medio 2,0–5,1 antes y 2,3–5,0 después). Observación menor: el estiramiento horizontal ensancha un poco las presillas laterales; en el lienzo premium se nota, pero en el juego es imperceptible (`costados_pretina_zoom.jpg`).
+- Sin huecos nuevos en la pretina.
+- **Compatibilidad:** cinturones (studded y brown-gold), las ocho blusas premium, bolsos y las cinco chaquetas se superponen en el orden correcto con las cuatro muñecas.
+- **Juego (celular 390 × 844 y escritorio 1440 × 900):** tienda, probador, compra de las cinco prendas, inventario, toque, arrastre y recarga correctos; sin desplazamiento vertical ni errores en la consola.
+- 37 pruebas, lint, TypeScript y compilación correctos.
+- Pendiente, por indicación: el puño de las botas altas que asoma junto a la rodilla con el flare se resolverá en la fase de calzado premium.
+
+Capturas: `docs/capturas/prendas-lote-03/refinamiento-1/`.
