@@ -24,7 +24,7 @@ export function Home() {
   const { character, look } = useActive();
   return (
     <div className="game-screen home-screen">
-      <Scene name="home" dim={0.5} />
+      <Scene name="home" variant="home-menu" dim={0.5} />
     <div className="home">
       <section className="home-stage">
         <div className="stage-light" aria-hidden="true" />

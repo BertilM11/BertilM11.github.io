@@ -127,6 +127,7 @@ export function buildInventory(): InventoryEntry[] {
   for (const [name, note] of Object.entries(SCENE_NOTES)) {
     add({ key: K.scene(name), group: 'Escenarios', size: SCENE_SIZE, format: 'WebP (calidad 80)', background: 'Sólido', kind: 'fondo', layer: 'escena', depth: null, compat: 'Pantalla completa (se recorta al centro en móvil)', required: true, notes: `${note} Perspectiva frontal a la altura de los ojos; deja libre el tercio central.` });
   }
+  add({ key: K.scene('home-menu'), group: 'Escenarios', size: SCENE_SIZE, format: 'WebP (calidad 80)', background: 'Sólido', kind: 'fondo', layer: 'escena', depth: null, compat: 'Menú principal (si falta se usa scenes/home)', required: false, notes: 'Opcional: variante del salón de inicio sin tarima fija para el menú principal; la tarima la dibuja la interfaz bajo la muñeca.' });
 
   for (const it of CATALOG) add({ key: K.thumbItem(it.id), group: 'Miniaturas', size: THUMB_SIZE, format: 'WebP', background: 'Transparente', kind: 'miniatura', layer: 'interfaz', depth: null, compat: 'Interfaz', required: false, notes: `Opcional: foto de producto de ${it.name}. Si falta se recorta la capa premium o el dibujo provisional.` });
   for (const h of HAIR_STYLES) add({ key: K.thumbHair(h.id), group: 'Miniaturas', size: THUMB_SIZE, format: 'WebP', background: 'Transparente', kind: 'miniatura', layer: 'interfaz', depth: null, compat: 'Interfaz', required: false, notes: `Opcional: ${h.name}.` });

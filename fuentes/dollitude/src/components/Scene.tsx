@@ -326,10 +326,15 @@ function ProvisionalScene({ name }: { name: SceneName }) {
   );
 }
 
-export const Scene = memo(function Scene({ name, dim = 0.35 }: { name: SceneName; dim?: number }) {
-  const a = premium.get(K.scene(name));
+/**
+ * `variant`: fondo adicional opcional (p. ej. `home-menu`, el salón sin tarima fija del
+ * menú principal). Si no hay arte premium para la variante se usa el del escenario.
+ */
+export const Scene = memo(function Scene({ name, variant, dim = 0.35 }: { name: SceneName; variant?: string; dim?: number }) {
+  const v = variant ? premium.get(K.scene(variant)) : null;
+  const a = v ?? premium.get(K.scene(name));
   return (
-    <div className="scene" data-scene={name} data-premium={a ? 'true' : undefined} aria-hidden="true">
+    <div className="scene" data-scene={name} data-variant={v ? variant : undefined} data-premium={a ? 'true' : undefined} aria-hidden="true">
       {a ? <img className="scene-img" src={a.src} alt="" draggable={false} /> : <ProvisionalScene name={name} />}
       <div className="scene-dim" style={{ opacity: dim }} />
     </div>

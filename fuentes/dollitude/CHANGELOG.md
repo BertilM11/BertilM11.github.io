@@ -2,8 +2,9 @@
 
 ## 0.7.0 — Escenarios premium (rama `premium-art-scenes`, en curso)
 
-- Lote 09A: escenario de inicio `scenes/home.webp` (portada, pantalla de inicio y configuración). Pendiente de aprobación visual; la tarima del fondo se duplica con la de la interfaz en la pantalla de inicio (ver `docs/ESCENARIOS_PREMIUM.md`).
-- Ajuste de interfaz separado: sombra oscura del logotipo solo con el escenario premium de inicio (`docs/INTERFAZ_ESCENARIO_INICIO.md`).
+- Lote 09A: escenario de inicio `scenes/home.webp` (portada y configuración). Aprobado.
+- Lote 09B: variante opcional `scenes/home-menu.webp` (sin tarima fija) para el menú principal; `Scene` admite una `variant` opcional con respaldo al escenario. Pendiente de aprobación visual.
+- Ajuste de interfaz separado: sombra oscura del logotipo solo con el escenario premium de inicio (`docs/INTERFAZ_ESCENARIO_INICIO.md`). Aprobado.
 
 ## 0.6.0 — Uñas premium (aprobadas el 7 de diciembre de 2026)
 

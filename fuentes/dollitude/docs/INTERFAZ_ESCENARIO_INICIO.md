@@ -1,6 +1,6 @@
 # Ajuste de interfaz — logotipo sobre el escenario premium de inicio
 
-Rama `premium-art-scenes`, commit separado del recurso. **Pendiente de aprobación.**
+Rama `premium-art-scenes`, commit separado del recurso. **Aprobado el 7 de diciembre de 2026.** También se aplica al menú principal con `home-menu.webp` (el contenedor mantiene `data-scene="home"`).
 
 ## Motivo
 
