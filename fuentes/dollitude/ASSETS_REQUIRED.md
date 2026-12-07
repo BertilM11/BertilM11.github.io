@@ -16,7 +16,7 @@
 
 ### Estado de entrega
 
-**147 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
+**148 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
 
 | Grupo | Entregados | Obligatorios | Pendientes |
 |---|---:|---:|---:|
@@ -25,7 +25,7 @@
 | Peinados | 19 | 19 | 0 |
 | Prendas y accesorios | 58 | 58 | 0 |
 | Diseños de uñas | 6 | 6 | 0 |
-| Escenarios | 0 | 8 | 8 |
+| Escenarios | 1 | 8 | 7 |
 
 Mientras un recurso no exista, el juego usa el **arte vectorial provisional** (no es arte final). En Configuración → *Recursos gráficos* se ve cuántos están cargados.
 
@@ -318,7 +318,7 @@ Los zapatos usan `shoesUnder` cuando la prenda inferior es un pantalón ancho, r
 
 | Archivo | Entregado | Dimensiones | Formato | Fondo | Tipo | Capa (prof.) | Compatibilidad | Oblig. | Notas |
 |---|:-:|---|---|---|---|---|---|:-:|---|
-| `assets-premium/scenes/home.webp` | — | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Estudio/pasarela con luces rosas; centro despejado para la muñeca. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
+| `assets-premium/scenes/home.webp` | ✔ | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Estudio/pasarela con luces rosas; centro despejado para la muñeca. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
 | `assets-premium/scenes/wardrobe.webp` | — | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Vestidor de lujo: espejo con focos, percheros, cortinas, tarima al centro. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
 | `assets-premium/scenes/makeup.webp` | — | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Tocador estilo camerino con espejo y focos, productos en repisas. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
 | `assets-premium/scenes/mall.webp` | — | 2560 × 1440 px (16:9) | WebP (calidad 80) | Sólido | fondo | escena | Pantalla completa (se recorta al centro en móvil) | Sí | Pasillo de centro comercial con las 4 vitrinas iluminadas. Perspectiva frontal a la altura de los ojos; deja libre el tercio central. |
