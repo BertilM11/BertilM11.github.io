@@ -9,11 +9,11 @@ Rama: `premium-art-scenes`, creada desde `main` después de fusionar el PR #14 (
 | Inicio (portada y configuración; respaldo del menú) | `scenes/home.webp` | `9b5978758a4f2448bdc13ce86887e48a2d7a52070df4863a76ed67e44b379afa` | 2560 × 1440, RGB, WebP calidad 80, 270 KB | Aprobado (7 dic 2026) |
 | Vestidor | `scenes/wardrobe.webp` | `c9c66ca765f9ad7a17b0a3fa15d41e97e3058d60abf5a957443c8cc61f8bed30` | 2560 × 1440, RGB, WebP calidad 80, 303 KB | Aprobado (7 dic 2026) |
 | Maquillaje | `scenes/makeup.webp` | `edf5a0556714728090e524e72da33d79df2acdec9a347efe6c68b3221f7d4286` | 2560 × 1440, RGB, WebP calidad 80, 244 KB | Aprobado (7 dic 2026) |
-| Centro comercial | `scenes/mall.webp` | `24f3c9a71d1a94e23c808d0a962c76196c10ced587f950c22aac8beee20be0d4` | 2560 × 1440, RGB, WebP calidad 80, 437 KB | Pendiente de aprobación visual |
-| Fashion Boutique | `scenes/store-fashion.webp` | `29841fc30383bfeed1806773fdc0857deb6148ad304378b3e1cbee48af1d03ee` | 2560 × 1440, RGB, WebP calidad 80, 379 KB | Pendiente de aprobación visual |
-| Shoe Store | `scenes/store-shoes.webp` | `8e5b03a5eb1a0c903bf1d5b3452e376413b399d5c02f1e8811d6723cb0ef71c8` | 2560 × 1440, RGB, WebP calidad 80, 347 KB | Pendiente de aprobación visual |
-| Beauty Studio | `scenes/store-beauty.webp` | `b4bd41215c0ed7bd2cc608248094e033e73a10bbed7ceb2776b9740750d80de1` | 2560 × 1440, RGB, WebP calidad 80, 299 KB | Pendiente de aprobación visual |
-| Accessories Store | `scenes/store-accessories.webp` | `07ddd11702391e43c8c6daa0b0ea1235672e8ed830d39ef772b9845fefb2e204` | 2560 × 1440, RGB, WebP calidad 80, 380 KB | Pendiente de aprobación visual |
+| Centro comercial | `scenes/mall.webp` | `24f3c9a71d1a94e23c808d0a962c76196c10ced587f950c22aac8beee20be0d4` | 2560 × 1440, RGB, WebP calidad 80, 437 KB | Aprobado (7 dic 2026) |
+| Fashion Boutique | `scenes/store-fashion.webp` | `29841fc30383bfeed1806773fdc0857deb6148ad304378b3e1cbee48af1d03ee` | 2560 × 1440, RGB, WebP calidad 80, 379 KB | Aprobado (7 dic 2026) |
+| Shoe Store | `scenes/store-shoes.webp` | `8e5b03a5eb1a0c903bf1d5b3452e376413b399d5c02f1e8811d6723cb0ef71c8` | 2560 × 1440, RGB, WebP calidad 80, 347 KB | Aprobado (7 dic 2026) |
+| Beauty Studio | `scenes/store-beauty.webp` | `b4bd41215c0ed7bd2cc608248094e033e73a10bbed7ceb2776b9740750d80de1` | 2560 × 1440, RGB, WebP calidad 80, 299 KB | Aprobado (7 dic 2026) |
+| Accessories Store | `scenes/store-accessories.webp` | `07ddd11702391e43c8c6daa0b0ea1235672e8ed830d39ef772b9845fefb2e204` | 2560 × 1440, RGB, WebP calidad 80, 380 KB | Aprobado (7 dic 2026) |
 
 ## Recursos adicionales (opcionales, no cuentan como escenario obligatorio)
 
@@ -138,6 +138,8 @@ Capturas comparativas de maquillaje facial y de uñas, con las cuatro muñecas e
 
 ## Lote 09E — escenarios comerciales (paquete `DOLLITUDE_ESCENARIOS_COMERCIALES.zip`, 7 dic 2026)
 
+**Estado: aprobado el 7 de diciembre de 2026.**
+
 Cinco fondos: `mall`, `store-fashion`, `store-shoes`, `store-beauty` y `store-accessories`. Se usan en la pantalla Compras: el centro comercial con un velo del 25 % y cada tienda con uno del 40 %.
 
 - **Sin cambios de código ni de interfaz.** El centro comercial es **solo decorativo**: sus vitrinas y escaleras mecánicas no son interactivas, no hay exploración ni controles nuevos, y se conservan los cuatro accesos de la interfaz. Como la composición fue correcta en los cinco tamaños, no hizo falta ajustar la posición del fondo.
@@ -183,4 +185,4 @@ Capturas comparativas de los cinco escenarios en los cinco tamaños: `docs/captu
 
 ## Estado final
 
-Ocho de ocho escenarios entregados: `home`, `wardrobe` y `makeup` aprobados; los cinco del lote 09E, pendientes de la aprobación visual final. El PR #15 **no se fusiona** hasta esa aprobación.
+Ocho de ocho escenarios entregados y **aprobados el 7 de diciembre de 2026**, junto con la variante `home-menu` y la dirección artística completa de DOLLITUDE.

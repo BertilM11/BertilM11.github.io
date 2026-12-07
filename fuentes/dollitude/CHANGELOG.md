@@ -5,7 +5,7 @@
 - Lote 09A: escenario de inicio `scenes/home.webp` (portada y configuración). Aprobado.
 - Lote 09B: variante opcional `scenes/home-menu.webp` (sin tarima fija) para el menú principal; `Scene` admite una `variant` opcional con respaldo al escenario. Aprobado (7 dic 2026).
 - Lote 09C: vestidor `scenes/wardrobe.webp`, sin tarima fija (se conserva la tarima dinámica). Aprobado (7 dic 2026).
-- Lote 09E: escenarios comerciales `scenes/mall.webp` (solo decorativo) y las cuatro tiendas (`store-fashion`, `store-shoes`, `store-beauty`, `store-accessories`). 155 de 155 recursos obligatorios entregados. Pendiente de la aprobación visual final.
+- Lote 09E: escenarios comerciales `scenes/mall.webp` (solo decorativo) y las cuatro tiendas (`store-fashion`, `store-shoes`, `store-beauty`, `store-accessories`). 155 de 155 recursos obligatorios entregados. Aprobado (7 dic 2026), junto con la dirección artística completa.
 - Lote 09D: estudio de maquillaje `scenes/makeup.webp` (rostro y manos). Aprobado (7 dic 2026).
 - Ajuste de interfaz separado: píldora oscura para el texto de ayuda del estudio de maquillaje (contraste ≥ 4,5:1, sin cambiar la maquetación; `docs/INTERFAZ_ESCENARIO_MAQUILLAJE.md`). Aprobado el 7 dic 2026.
 - Rama actualizada con `main` (PR #16) mediante fusión normal.
