@@ -128,13 +128,18 @@ export const NAIL_POINTS: Pt[] = [
   [116, 674],
 ];
 
-export function Hands({ uid, face, nailColor }: SkinProps & { nailColor?: string }) {
+export function Hands({ uid, face, nailColor, nailOpacity = 1 }: SkinProps & { nailColor?: string; nailOpacity?: number }) {
   const hand = (
     <g>
       <SkinPath uid={uid} d={HAND_L} face={face} vol="V" />
       <path d="M107,658 L106,670 M112,660 L111,676 M117,658 L117,673" stroke={face.skinShade} strokeOpacity="0.6" strokeWidth="1" />
-      {nailColor &&
-        NAIL_POINTS.map(([x, y], i) => <ellipse key={i} cx={x} cy={y} rx="2.4" ry="3.4" fill={nailColor} stroke={shade(nailColor, -0.4)} strokeWidth="0.5" />)}
+      {nailColor && (
+        <g opacity={nailOpacity} data-layer="nails">
+          {NAIL_POINTS.map(([x, y], i) => (
+            <ellipse key={i} cx={x} cy={y} rx="2.4" ry="3.4" fill={nailColor} stroke={shade(nailColor, -0.4)} strokeWidth="0.5" />
+          ))}
+        </g>
+      )}
     </g>
   );
   return (

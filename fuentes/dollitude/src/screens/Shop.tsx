@@ -10,6 +10,8 @@ import { HAIR_COLORS, HAIR_STYLES, MAKEUP_PRODUCTS, MAKEUP_TOOLS } from '../data
 import { CATALOG, ITEM_BY_ID } from '../data/catalog';
 import type { Character, CharacterLook, StoreId } from '../data/types';
 import { Doll } from '../engine/Doll';
+import { K } from '../engine/assets';
+import { premium } from '../engine/premium';
 import { isOwned, priceOf, type CartLine } from '../state/game';
 import { useActive, useGame } from '../state/store';
 
@@ -109,7 +111,11 @@ export function Shop({ initialStore }: { initialStore?: StoreId }) {
 
   const fittingEntry = fitting ? ALL_ENTRIES[`${fitting.kind}:${fitting.id}`] : null;
   const preview = fitting ? tryOn(look, fitting) : look;
-  const faceView = fitting?.kind === 'makeup' || fitting?.kind === 'hairStyle' || fitting?.kind === 'hairColor';
+  // probador: esmaltes → manos (si la muñeca tiene manos premium); maquillaje facial y cabello → rostro
+  const fittingNails = fitting?.kind === 'makeup' && MAKEUP_PRODUCTS.find((m) => m.id === fitting.id)?.type === 'nails';
+  const handsView = fittingNails && premium.has(K.hands(character.id));
+  const faceView = !fittingNails && (fitting?.kind === 'makeup' || fitting?.kind === 'hairStyle' || fitting?.kind === 'hairColor');
+  const closeView = handsView || faceView;
 
   const cartBtn = (
     <button className="icon-btn cart-btn" aria-label={`Carrito (${state.cart.length})`} onClick={() => (sfx.play('tap'), setCartOpen(true))}>
@@ -148,7 +154,7 @@ export function Shop({ initialStore }: { initialStore?: StoreId }) {
       ) : (
         <div className="game-body">
           <Stage className="fitting" sparkleKey={fitting ? fitting.kind + fitting.id : ''} label="Probador">
-            <Doll character={character} look={preview} view={faceView ? 'face' : 'full'} className={faceView ? 'face-doll' : 'stage-doll'} animated={!faceView} />
+            <Doll character={character} look={preview} view={handsView ? 'hands' : faceView ? 'face' : 'full'} className={closeView ? 'face-doll' : 'stage-doll'} animated={!closeView} />
             <div className="fitting-info glass">
               {fittingEntry && fitting ? (
                 <>

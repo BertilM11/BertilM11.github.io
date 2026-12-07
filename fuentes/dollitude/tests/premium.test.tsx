@@ -115,3 +115,28 @@ describe('uñas sobre manos premium', () => {
     expect(container.querySelector('[data-layer="nails"] rect[mask]')?.getAttribute('fill')).toBe('#17111a');
   });
 });
+
+describe('intensidad del esmalte (color base y diseño)', () => {
+  const c = CHARACTERS[0];
+  const reg = createRegistry({
+    [P(K.hands(c.id))]: 'hands.webp',
+    [P(K.nailsMask(c.id))]: 'nm.webp',
+    [P(K.nailDesign('stars'))]: 'stars.webp',
+  });
+  const at = (intensity: number) => {
+    const look = { ...c.defaultLook, makeup: { nails: { productId: 'nail-stars', color: '#1d1430', variant: 'stars', intensity } } };
+    const { container, unmount } = render(<Doll character={c} look={look} registry={reg} view="hands" />);
+    const base = Number(container.querySelector('[data-layer="nails"] rect[mask]')?.getAttribute('opacity'));
+    const design = container.querySelector('image[href="stars.webp"]') as SVGElement | null;
+    const r = { base, design: Number(design?.style.opacity) };
+    unmount();
+    return r;
+  };
+
+  it('0 % = uña natural, 50 % = parcial, 100 % = diseño completo', () => {
+    expect(at(0)).toEqual({ base: 0, design: 0 });
+    expect(at(0.5)).toEqual({ base: 0.5, design: 0.5 });
+    expect(at(1)).toEqual({ base: 1, design: 1 });
+  });
+});
+

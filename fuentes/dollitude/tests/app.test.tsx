@@ -56,6 +56,19 @@ describe('flujo del juego', () => {
     expect(screen.getByRole('button', { name: 'Mini Disco Glitter' })).toBeInTheDocument();
   });
 
+  it('Beauty Studio: el probador muestra las manos con esmaltes y el rostro con maquillaje facial', async () => {
+    const user = await start();
+    await user.click(screen.getByRole('button', { name: 'Compras' }));
+    await user.click(screen.getByRole('button', { name: /Beauty Studio/ }));
+    const probador = () => document.querySelector('.fitting svg')?.getAttribute('viewBox');
+    await user.click(screen.getByRole('button', { name: /Esmalte Rosa Barbie/ }));
+    expect(probador()).toBe('60 584 116 116');
+    await user.click(screen.getByRole('button', { name: /Labial Bubblegum/ }));
+    expect(probador()).toBe('78 70 244 280');
+    await user.click(screen.getByRole('button', { name: /Estrellitas/ }));
+    expect(probador()).toBe('60 584 116 116');
+  });
+
   it('maquillaje: aplicar en la zona correcta, deshacer y limpiar', async () => {
     const user = await start();
     await user.click(screen.getByRole('button', { name: 'Maquillaje' }));
