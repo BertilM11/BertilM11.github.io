@@ -16,7 +16,7 @@
 
 ### Estado de entrega
 
-**141 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
+**147 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
 
 | Grupo | Entregados | Obligatorios | Pendientes |
 |---|---:|---:|---:|
@@ -24,7 +24,7 @@
 | Máscaras de maquillaje | 48 | 48 | 0 |
 | Peinados | 19 | 19 | 0 |
 | Prendas y accesorios | 58 | 58 | 0 |
-| Diseños de uñas | 0 | 6 | 6 |
+| Diseños de uñas | 6 | 6 | 0 |
 | Escenarios | 0 | 8 | 8 |
 
 Mientras un recurso no exista, el juego usa el **arte vectorial provisional** (no es arte final). En Configuración → *Recursos gráficos* se ve cuántos están cargados.
@@ -307,12 +307,12 @@ Los zapatos usan `shoesUnder` cuando la prenda inferior es un pantalón ancho, r
 
 | Archivo | Entregado | Dimensiones | Formato | Fondo | Tipo | Capa (prof.) | Compatibilidad | Oblig. | Notas |
 |---|:-:|---|---|---|---|---|---|:-:|---|
-| `assets-premium/nail-designs/french.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | nails (93) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Decoración «french» colocada exactamente sobre las 10 uñas de la pose estándar. |
-| `assets-premium/nail-designs/glitter.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | nails (93) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Decoración «glitter» colocada exactamente sobre las 10 uñas de la pose estándar. |
-| `assets-premium/nail-designs/stars.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | nails (93) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Decoración «stars» colocada exactamente sobre las 10 uñas de la pose estándar. |
-| `assets-premium/nail-designs/hearts.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | nails (93) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Decoración «hearts» colocada exactamente sobre las 10 uñas de la pose estándar. |
-| `assets-premium/nail-designs/leopard.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | nails (93) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Decoración «leopard» colocada exactamente sobre las 10 uñas de la pose estándar. |
-| `assets-premium/nail-designs/chrome.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | nails (93) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Decoración «chrome» colocada exactamente sobre las 10 uñas de la pose estándar. |
+| `assets-premium/nail-designs/french.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | nails (93) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Decoración «french» colocada exactamente sobre las 10 uñas de la pose estándar. |
+| `assets-premium/nail-designs/glitter.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | nails (93) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Decoración «glitter» colocada exactamente sobre las 10 uñas de la pose estándar. |
+| `assets-premium/nail-designs/stars.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | nails (93) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Decoración «stars» colocada exactamente sobre las 10 uñas de la pose estándar. |
+| `assets-premium/nail-designs/hearts.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | nails (93) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Decoración «hearts» colocada exactamente sobre las 10 uñas de la pose estándar. |
+| `assets-premium/nail-designs/leopard.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | nails (93) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Decoración «leopard» colocada exactamente sobre las 10 uñas de la pose estándar. |
+| `assets-premium/nail-designs/chrome.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | nails (93) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Decoración «chrome» colocada exactamente sobre las 10 uñas de la pose estándar. |
 
 ### Escenarios (8 obligatorios)
 

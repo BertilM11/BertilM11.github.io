@@ -1,5 +1,10 @@
 # Cambios
 
+## 0.6.0 — Uñas premium (rama `premium-art-nails`, en revisión)
+
+- Seis diseños premium de uñas a color en `nail-designs/` (`french`, `glitter`, `stars`, `hearts`, `leopard`, `chrome`), construidos sobre la máscara de uñas aprobada. Los dos esmaltes sólidos siguen igual. Pendientes de aprobación visual.
+- Registro y verificación en `docs/UNAS_PREMIUM.md`.
+
 ## 0.5.0 — Prendas y accesorios premium (aprobados el 7 de diciembre de 2026)
 
 - Piloto 01: `items/top-butterfly-cami` y `items/top-heart-cami` (capas premium de las blusas iniciales de Nina y Lia). Refinamiento 1: costados ajustados al contorno del torso. Aprobadas.
