@@ -7,7 +7,7 @@ Rama de trabajo: `premium-art-clothing`, creada desde `main` después de fusiona
 - Las prendas se dibujan sobre la [base oficial de personajes](BASE_PERSONAJES.md): cuatro cuerpos premium con la ropa interior integrada, los diez peinados aprobados ([PEINADOS_PREMIUM.md](PEINADOS_PREMIUM.md)) y el encuadre móvil ([INTERFAZ_ENCUADRE_MOVIL.md](INTERFAZ_ENCUADRE_MOVIL.md)).
 - Cada prenda es una capa a color RGBA de 1600 × 4000 px en la ruta `assets-premium/items/<id>.webp`, compartida por las cuatro muñecas (silueta común). Se conservan sus identificadores, nombres, precios, categorías, ranura y orden de profundidad del catálogo.
 - No se genera arte provisional nuevo ni se modifican personajes, peinados, máscaras, motor o mecánicas.
-- Pendiente acordado desde la base: el centro del sostén asomaba en los escotes en V profundos de Mini Disco Glitter y Top Chrome Liquid. **Top Chrome Liquid: resuelto en su versión premium (lote 02).** Mini Disco Glitter sigue pendiente.
+- Pendiente acordado desde la base: el centro del sostén asomaba en los escotes en V profundos de Mini Disco Glitter y Top Chrome Liquid. **Top Chrome Liquid: resuelto en su versión premium (lote 02).** **Mini Disco Glitter: resuelto en su versión premium (lote 04, escote en V poco profundo).**
 
 ## Registro
 
@@ -21,15 +21,19 @@ Rama de trabajo: `premium-art-clothing`, creada desde `main` después de fusiona
 | Top Lila Puff (`top-lilac-puff`, Blusas, 130) | `items/top-lilac-puff.webp` | `922eb9b3588eb946b8bfaef8e7277a6a72c693a3106568bcb6f6b500ebd8ca02` | x 450–1151, y 1550–1971 | Aprobado (6 dic 2026) |
 | Top Chrome Liquid (`top-chrome-halter`, Blusas, 180) | `items/top-chrome-halter.webp` (refinamiento 1) | `4b1df01987437e96cd6a47bef636a806bf636d039cfa964a0392df6fdc4e2714` | x 558–1043, y 1425–1971 | Aprobado (6 dic 2026) |
 | Crop Tejido Rosé (`top-knit-long`, Blusas, 140) | `items/top-knit-long.webp` | `b3794bb18ce4a62e13e6643f622d2a5585ede7aecf95875bfb1ea06ab002c064` | x 410–1190, y 1530–2501 | Aprobado (6 dic 2026) |
-| Cargo Denim Y2K (`pants-cargo-denim`, Pantalones, 190, capa `bottom`) | `items/pants-cargo-denim.webp` (refinamiento 1) | `120e734c13bdde4637344f21fce47cc12343a82d1054f845d71c080fff1fa549` | x 492–1108, y 2291–3769 | Pendiente de aprobación visual |
-| Cargo Rock Chains (`pants-cargo-black`, Pantalones, 210) | `items/pants-cargo-black.webp` (refinamiento 1) | `c56fc8bef4ce301cc4115ee6747db65e6cf3b5bc4c23a73846a945cb39dd38e1` | x 491–1110, y 2291–3769 | Pendiente de aprobación visual |
-| Flare Rosa Satín (`pants-flare-pink`, Pantalones, 170) | `items/pants-flare-pink.webp` (refinamiento 1) | `8ee7dfd775f70c49c72ed5c963b6433c5addf1a106a6f80e8722bd76d8f6cca9` | x 488–1113, y 2291–3769 | Pendiente de aprobación visual |
-| Skinny Leather (`pants-skinny-leather`, Pantalones, 200) | `items/pants-skinny-leather.webp` (refinamiento 1) | `6adaa9e8e3c29fbaa22c639c910dfc253abcd2294fc7ad7b03f640ea6acbaf29` | x 569–1032, y 2293–3769 | Pendiente de aprobación visual |
-| Jeans Ice Wash (`pants-straight-light`, Pantalones, 160) | `items/pants-straight-light.webp` (refinamiento 1) | `36e9d9626b281b757ad32e92c0b845b6b448f46e84849ca1d25d2cd4f97bdb73` | x 555–1046, y 2293–3759 | Pendiente de aprobación visual |
+| Cargo Denim Y2K (`pants-cargo-denim`, Pantalones, 190, capa `bottom`) | `items/pants-cargo-denim.webp` (refinamiento 1) | `120e734c13bdde4637344f21fce47cc12343a82d1054f845d71c080fff1fa549` | x 492–1108, y 2291–3769 | Aprobado (6 dic 2026) |
+| Cargo Rock Chains (`pants-cargo-black`, Pantalones, 210) | `items/pants-cargo-black.webp` (refinamiento 1) | `c56fc8bef4ce301cc4115ee6747db65e6cf3b5bc4c23a73846a945cb39dd38e1` | x 491–1110, y 2291–3769 | Aprobado (6 dic 2026) |
+| Flare Rosa Satín (`pants-flare-pink`, Pantalones, 170) | `items/pants-flare-pink.webp` (refinamiento 1) | `8ee7dfd775f70c49c72ed5c963b6433c5addf1a106a6f80e8722bd76d8f6cca9` | x 488–1113, y 2291–3769 | Aprobado (6 dic 2026) |
+| Skinny Leather (`pants-skinny-leather`, Pantalones, 200) | `items/pants-skinny-leather.webp` (refinamiento 1) | `6adaa9e8e3c29fbaa22c639c910dfc253abcd2294fc7ad7b03f640ea6acbaf29` | x 569–1032, y 2293–3769 | Aprobado (6 dic 2026) |
+| Jeans Ice Wash (`pants-straight-light`, Pantalones, 160) | `items/pants-straight-light.webp` (refinamiento 1) | `36e9d9626b281b757ad32e92c0b845b6b448f46e84849ca1d25d2cd4f97bdb73` | x 555–1046, y 2293–3759 | Aprobado (6 dic 2026) |
 | Mini Plisada Glam (`skirt-pleated-pink`, Faldas, 140) | `items/skirt-pleated-pink.webp` | `8231f0238602d49f792f0db08142c6516c948e448d9e13fc450c22abdc116b38` | x 517–1084, y 2292–2619 | Aprobado (6 dic 2026) |
 | Mini Utility Oliva (`skirt-olive-utility`, Faldas, 120) | `items/skirt-olive-utility.webp` | `5eede74914a5ae807521637686004aa5d1632e1617bde9af4e78258d9a227eef` | x 541–1060, y 2291–2605 | Aprobado (6 dic 2026) |
 | Mini Tartán Mora (`skirt-plaid`, Faldas, 130) | `items/skirt-plaid.webp` | `e35ab243be20a56397a59f9daea78e3baa9af661852a7d5d78f74c0c2382495e` | x 507–1094, y 2291–2629 | Aprobado (6 dic 2026) |
 | Mini Denim (`skirt-denim-mini`, Faldas, 110) | `items/skirt-denim-mini.webp` | `73f0e633fb08b97790097427c958f29ffa0f4e6451db9f521aecd3ded0411df5` | x 536–1065, y 2291–2605 | Aprobado (6 dic 2026) |
+| Slip Dress Champagne (`dress-slip-satin`, Vestidos, 260, capa `dress`) | `items/dress-slip-satin.webp` | `3fdb786fc99d45f8f07712ee095f76bcb7e745ccc4180983e17e6f11c9472677` | x 462–1137, y 1515–2850 | Pendiente de aprobación visual |
+| Bodycon Star Night (`dress-star-bodycon`, Vestidos, 240) | `items/dress-star-bodycon.webp` | `9353b03c67ec72502c9ed48cc62b2ad3fbd4152ea92281afca99e6e7970cfefa` | x 544–1061, y 1610–2710 | Pendiente de aprobación visual |
+| Babydoll Bubblegum (`dress-babydoll`, Vestidos, 220) | `items/dress-babydoll.webp` | `86d36729e4e1070e5df53e9b42298a41a7ea5fc35e2dfb3c0b92eedb977b7ff5` | x 401–1196, y 1515–2860 | Pendiente de aprobación visual |
+| Mini Disco Glitter (`dress-glitter-mini`, Vestidos, 280) | `items/dress-glitter-mini.webp` | `430325936178de0bba18682d2de7b9cad7c47c66a062dbdc41b7a499c7e2eb23` | x 422–1179, y 1515–2770 | Pendiente de aprobación visual |
 
 ## Piloto 01 — blusas (paquete `DOLLITUDE_ROPA_PILOTO.zip`, 6 dic 2026)
 
@@ -112,7 +116,7 @@ Capturas: `docs/capturas/prendas-lote-02/refinamiento-1/`.
 
 ## Lote 03 — pantalones y faldas (paquete `DOLLITUDE_PANTALONES_FALDAS.zip`, 6 dic 2026)
 
-**Estado:** las cuatro faldas quedaron aprobadas el 6 de diciembre de 2026. Los cinco pantalones recibieron el refinamiento 1 (pretina) y están pendientes de aprobación visual.
+**Estado:** las nueve prendas quedaron aprobadas el 6 de diciembre de 2026 (las cuatro faldas en su versión original y los cinco pantalones con el refinamiento 1). Con las ocho blusas, suman 17 prendas premium aprobadas.
 
 Nueve capas `bottom`: cinco pantalones (`pants-cargo-denim`, `pants-cargo-black`, `pants-flare-pink`, `pants-skinny-leather`, `pants-straight-light`) y cuatro faldas (`skirt-pleated-pink`, `skirt-olive-utility`, `skirt-plaid`, `skirt-denim-mini`).
 
@@ -171,3 +175,40 @@ Solo se sustituyeron los cinco pantalones. Las faldas y los demás recursos no c
 - Pendiente, por indicación: el puño de las botas altas que asoma junto a la rodilla con el flare se resolverá en la fase de calzado premium.
 
 Capturas: `docs/capturas/prendas-lote-03/refinamiento-1/`.
+
+## Lote 04 — vestidos (paquete `DOLLITUDE_VESTIDOS_LOTE04.zip`, 6 dic 2026)
+
+Cuatro capas `dress`: `dress-slip-satin`, `dress-star-bodycon`, `dress-babydoll` y `dress-glitter-mini`.
+
+Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA y las cajas alfa coinciden con su `validacion.json`. Los 100 recursos anteriores no cambiaron (100 de 100 huellas iguales). Catálogo sin cambios: mismos identificadores, nombres, precios, categoría, ranura y profundidad. Opacidad interior igual que en las prendas aprobadas (mediana de alfa 253; mínimo 222–246 en el antialias de pliegues).
+
+**Verificado:**
+- **Escote de Mini Disco Glitter corregido:** el escote en V es poco profundo y cubre por completo el centro del sostén en las cuatro muñecas (en el vestido vectorial original asomaba).
+- **Ropa interior:** el Bodycon Star Night la cubre por completo (0 px descubiertos). Con los otros tres no asoma a escala de juego. Solo quedan píxeles sueltos en el contorno de la banda del sostén, bajo las axilas, de 1 a 9 px de ancho en el lienzo premium (0 a 2 px en pantalla). Están en x 586–593, y 1805–1810 y x 1009–1016, y 1799–1810 en los tres vestidos, y en x 1026–1034, y 1735–1764 en el slip y el glitter. Total descubierto (alfa < 128): slip 94 px, babydoll 36 px, glitter 142 px (`costados_sosten_residuo.jpg`).
+- **Busto y axilas:** el slip y el glitter siguen el contorno del busto (como mucho 3–5 px fuera, en el antialias). El babydoll y el bodycon sobresalen hasta 11–14 px hacia la axila a la altura del busto (y 1678–1850; bodycon derecho x 1000–1051), un volumen apenas visible en el juego. Bajo la axila, el slip, el babydoll y el glitter quedan de 5 a 12 px por dentro del costado del torso, dejando ver una franja de piel (no ropa interior).
+- **Cintura y caderas:** la caída sigue la silueta de las cuatro muñecas. El bodycon se separa hasta 21–26 px de la cintura a cada lado (y 2006–2249), así que la cintura queda menos marcada que en el vectorial original. El babydoll y el glitter se abren desde el talle como fue diseñado.
+- **Texturas y costuras:** satén, vinilo con estrellas bordadas, encaje y glitter continuos, sin bandas ni huecos. Lazo del babydoll y bordes del escote limpios. Dobladillos terminados (volante de encaje en el babydoll).
+- **Manos:** la capa de manos queda sobre los vuelos del babydoll y del glitter; no tapan ni cortan los dedos.
+- **Diez peinados:** sin choques; el cabello largo cae por detrás o por delante según su capa.
+- **Chaquetas, bolsos, zapatos y joyas:** las cinco chaquetas, los cinco bolsos, los nueve pares de zapatos, el collar y las pulseras se superponen en el orden correcto.
+- **Juego (celular 390 × 844 y escritorio 1440 × 900):**
+  - Miniaturas premium en la tienda y el vestidor; el probador muestra la versión premium.
+  - Babydoll aparece como «Tuyo» (kit inicial).
+  - Compra de Slip (260), Bodycon (240) y Mini Disco (280): carrito de 3 líneas.
+  - Inventario, toque, arrastre al escenario y recarga, con las cuatro muñecas.
+  - Sin desplazamiento vertical ni errores en la consola.
+- 37 pruebas, lint, TypeScript y compilación correctos.
+
+**Defecto pendiente — puntas de los tirantes fuera del hombro (slip, babydoll y glitter).** Las puntas de los tirantes suben por encima del contorno del hombro y se ven contra el fondo, sobre todo con peinados cortos o recogidos (bob, space buns, moño). Sobresalen hasta 17–22 px en el lienzo premium (unos 5 px en pantalla). Es el mismo caso que se corrigió en el Tank Rock Star. Coordenadas (lienzo 1600 × 4000):
+
+| Vestido | Hombro izquierdo | Hombro derecho |
+|---|---|---|
+| Slip Dress Champagne | x 584–649, y 1518–1560 (701 px) | x 954–1025, y 1518–1568 (859 px) |
+| Babydoll Bubblegum | x 585–642, y 1518–1560 (745 px) | x 961–1022, y 1518–1566 (860 px) |
+| Mini Disco Glitter | x 576–642, y 1518–1567 (862 px) | x 964–1035, y 1518–1575 (1139 px) |
+
+Corrección sugerida para el artista: terminar o redondear las puntas sobre la curva del hombro (y ≥ 1540 en esas columnas), sin salir del contorno del cuerpo. No se modificó el arte.
+
+**Observaciones (no son defectos del arte nuevo):** los cinturones vectoriales quedan a la altura de la cadera con la anchura del cuerpo, así que sobre el vuelo del babydoll no lo rodean; ya pasaba con el vestido vectorial y se revisará en la fase de accesorios premium.
+
+Capturas: `docs/capturas/prendas-lote-04/` (comparativa original | premium de los cuatro vestidos sobre las cuatro muñecas, busto, costados, tirantes, manos y dobladillos, diez peinados, chaquetas, bolsos y cinturones, zapatos y juego en celular y escritorio).

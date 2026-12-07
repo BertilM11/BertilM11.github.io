@@ -16,14 +16,14 @@
 
 ### Estado de entrega
 
-**100 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
+**104 de 155 obligatorios entregados** (0 de 128 opcionales). No aplica: `assets-premium/characters/base/underwear.webp` (lo cubren los cuerpos premium).
 
 | Grupo | Entregados | Obligatorios | Pendientes |
 |---|---:|---:|---:|
 | Personajes | 16 | 16 | 0 |
 | Máscaras de maquillaje | 48 | 48 | 0 |
 | Peinados | 19 | 19 | 0 |
-| Prendas y accesorios | 17 | 58 | 41 |
+| Prendas y accesorios | 21 | 58 | 37 |
 | Diseños de uñas | 0 | 6 | 6 |
 | Escenarios | 0 | 8 | 8 |
 
@@ -251,10 +251,10 @@ Los zapatos usan `shoesUnder` cuando la prenda inferior es un pantalón ancho, r
 | `assets-premium/items/skirt-olive-utility.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bottom (50) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Mini Utility Oliva (Faldas). |
 | `assets-premium/items/skirt-plaid.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bottom (50) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Mini Tartán Mora (Faldas). |
 | `assets-premium/items/skirt-denim-mini.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | bottom (50) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Mini Denim (Faldas). |
-| `assets-premium/items/dress-slip-satin.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | dress (62) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Slip Dress Champagne (Vestidos). |
-| `assets-premium/items/dress-star-bodycon.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | dress (62) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Bodycon Star Night (Vestidos). |
-| `assets-premium/items/dress-babydoll.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | dress (62) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Babydoll Bubblegum (Vestidos). |
-| `assets-premium/items/dress-glitter-mini.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | dress (62) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Mini Disco Glitter (Vestidos). |
+| `assets-premium/items/dress-slip-satin.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | dress (62) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Slip Dress Champagne (Vestidos). |
+| `assets-premium/items/dress-star-bodycon.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | dress (62) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Bodycon Star Night (Vestidos). |
+| `assets-premium/items/dress-babydoll.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | dress (62) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Babydoll Bubblegum (Vestidos). |
+| `assets-premium/items/dress-glitter-mini.webp` | ✔ | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | dress (62) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Mini Disco Glitter (Vestidos). |
 | `assets-premium/items/jacket-fur-pink.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | jacket (80) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Fur Crop Rosa (Chaquetas). |
 | `assets-premium/items/jacket-fur-pink-back.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | itemBack (15) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | No | Opcional: parte trasera de Fur Crop Rosa (interior del cuello, correa por la espalda). |
 | `assets-premium/items/jacket-fur-black.webp` | — | 1600 × 4000 px (lienzo completo 2:5) | WebP (o PNG-32) | Transparente | capa a color | jacket (80) | Las 4 muñecas (Nina, Lia, Vera, Sofi) | Sí | Fur Crop Noir (Chaquetas). |
