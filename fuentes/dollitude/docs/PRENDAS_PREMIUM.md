@@ -15,12 +15,21 @@ Rama de trabajo: `premium-art-clothing`, creada desde `main` después de fusiona
 |---|---|---|---|---|
 | Cami Butterfly Noir (`top-butterfly-cami`, Blusas, 120, capa `top`) | `items/top-butterfly-cami.webp` (refinamiento 1) | `ec87a63eba210b71e685b4223f7da5438a2ea9c20759c2c6996fab2fdfa6d6ae` | x 535–1066, y 1545–1919 | Aprobado (6 dic 2026) |
 | Cami Heart Candy (`top-heart-cami`, Blusas, 110, capa `top`) | `items/top-heart-cami.webp` (refinamiento 1) | `f9c84504a5e7c7ac6c019e1705bcf19feafbe992cb26c2bc5132680fa4a1de1f` | x 533–1067, y 1545–1906 | Aprobado (6 dic 2026) |
-| Tank Rock Star (`top-star-tank`, Blusas, 100) | `items/top-star-tank.webp` (refinamiento 1) | `bf312ede27b1435289df1b6b7bb29250c058368d4509bfe89fd8df6894ec0921` | x 559–1041, y 1542–1966 | Pendiente de aprobación visual |
-| Corset Leopardo (`top-leopard-corset`, Blusas, 160) | `items/top-leopard-corset.webp` (refinamiento 1) | `507302719417252d216d27046d7ccc00656eec8d3687a07fd91a470e2f82c1ff` | x 559–1041, y 1550–2011 | Pendiente de aprobación visual |
+| Tank Rock Star (`top-star-tank`, Blusas, 100) | `items/top-star-tank.webp` (refinamiento 1) | `bf312ede27b1435289df1b6b7bb29250c058368d4509bfe89fd8df6894ec0921` | x 559–1041, y 1542–1966 | Aprobado (6 dic 2026) |
+| Corset Leopardo (`top-leopard-corset`, Blusas, 160) | `items/top-leopard-corset.webp` (refinamiento 1) | `507302719417252d216d27046d7ccc00656eec8d3687a07fd91a470e2f82c1ff` | x 559–1041, y 1550–2011 | Aprobado (6 dic 2026) |
 | Baby Tee Glitter (`top-baby-tee`, Blusas, 90) | `items/top-baby-tee.webp` | `d3e7b7a3d6a4836250c2173ac63e6400b682f1815d058afd78f85ec8a8c091fa` | x 464–1137, y 1505–1976 | Aprobado (6 dic 2026) |
 | Top Lila Puff (`top-lilac-puff`, Blusas, 130) | `items/top-lilac-puff.webp` | `922eb9b3588eb946b8bfaef8e7277a6a72c693a3106568bcb6f6b500ebd8ca02` | x 450–1151, y 1550–1971 | Aprobado (6 dic 2026) |
-| Top Chrome Liquid (`top-chrome-halter`, Blusas, 180) | `items/top-chrome-halter.webp` (refinamiento 1) | `4b1df01987437e96cd6a47bef636a806bf636d039cfa964a0392df6fdc4e2714` | x 558–1043, y 1425–1971 | Pendiente de aprobación visual |
+| Top Chrome Liquid (`top-chrome-halter`, Blusas, 180) | `items/top-chrome-halter.webp` (refinamiento 1) | `4b1df01987437e96cd6a47bef636a806bf636d039cfa964a0392df6fdc4e2714` | x 558–1043, y 1425–1971 | Aprobado (6 dic 2026) |
 | Crop Tejido Rosé (`top-knit-long`, Blusas, 140) | `items/top-knit-long.webp` | `b3794bb18ce4a62e13e6643f622d2a5585ede7aecf95875bfb1ea06ab002c064` | x 410–1190, y 1530–2501 | Aprobado (6 dic 2026) |
+| Cargo Denim Y2K (`pants-cargo-denim`, Pantalones, 190, capa `bottom`) | `items/pants-cargo-denim.webp` | `2d02f26afd219e97637b5732cf5529f3911b35bfa8cd3f8eb4119b135ff5d988` | x 492–1108, y 2291–3769 | Pendiente de aprobación visual |
+| Cargo Rock Chains (`pants-cargo-black`, Pantalones, 210) | `items/pants-cargo-black.webp` | `1737ee7c886a1e7f680512de6b6d5b0f868d2acf0fa288fc1b6d5efe6912403d` | x 491–1110, y 2291–3769 | Pendiente de aprobación visual |
+| Flare Rosa Satín (`pants-flare-pink`, Pantalones, 170) | `items/pants-flare-pink.webp` | `a2288b1ea550ae2659b79e250a0c45845a3b5bf54e37e1991c1cf6aa3c2fd19f` | x 488–1113, y 2291–3769 | Pendiente de aprobación visual |
+| Skinny Leather (`pants-skinny-leather`, Pantalones, 200) | `items/pants-skinny-leather.webp` | `f1469f71495a9a8d53b21f15886b149bd547c8db8c06669863e90126333827b9` | x 569–1032, y 2293–3769 | Pendiente de aprobación visual |
+| Jeans Ice Wash (`pants-straight-light`, Pantalones, 160) | `items/pants-straight-light.webp` | `8f28a549fed9e1653ac490bf2fae037390aba8bf2bae0dd06301db82fdb4d16a` | x 555–1046, y 2293–3759 | Pendiente de aprobación visual |
+| Mini Plisada Glam (`skirt-pleated-pink`, Faldas, 140) | `items/skirt-pleated-pink.webp` | `8231f0238602d49f792f0db08142c6516c948e448d9e13fc450c22abdc116b38` | x 517–1084, y 2292–2619 | Pendiente de aprobación visual |
+| Mini Utility Oliva (`skirt-olive-utility`, Faldas, 120) | `items/skirt-olive-utility.webp` | `5eede74914a5ae807521637686004aa5d1632e1617bde9af4e78258d9a227eef` | x 541–1060, y 2291–2605 | Pendiente de aprobación visual |
+| Mini Tartán Mora (`skirt-plaid`, Faldas, 130) | `items/skirt-plaid.webp` | `e35ab243be20a56397a59f9daea78e3baa9af661852a7d5d78f74c0c2382495e` | x 507–1094, y 2291–2629 | Pendiente de aprobación visual |
+| Mini Denim (`skirt-denim-mini`, Faldas, 110) | `items/skirt-denim-mini.webp` | `73f0e633fb08b97790097427c958f29ffa0f4e6451db9f521aecd3ded0411df5` | x 536–1065, y 2291–2605 | Pendiente de aprobación visual |
 
 ## Piloto 01 — blusas (paquete `DOLLITUDE_ROPA_PILOTO.zip`, 6 dic 2026)
 
@@ -63,6 +72,8 @@ Capturas: `docs/capturas/prendas-piloto-01/refinamiento-1/`.
 
 ## Lote 02 — seis blusas (paquete `DOLLITUDE_BLUSAS_LOTE_02.zip`, 6 dic 2026)
 
+**Estado:** las seis blusas quedaron aprobadas el 6 de diciembre de 2026: Baby Tee Glitter, Top Lila Puff y Crop Tejido Rosé en su versión original; Tank Rock Star, Corset Leopardo y Top Chrome Liquid con el refinamiento 1. Las ocho blusas premium del catálogo están aprobadas.
+
 Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA y las cajas alfa de las seis capas coinciden con su `validacion.json`. Las dos camis aprobadas, los personajes, los peinados y las máscaras no cambiaron (85 de 85 huellas iguales). Catálogo sin cambios.
 
 **Verificado:**
@@ -98,3 +109,37 @@ Capturas: `docs/capturas/prendas-lote-02/` (incluye la comparativa de las ocho b
 - Verificado en el juego: la ropa interior no asoma; costuras y texturas continuas; compatibles con las cuatro muñecas, los diez peinados, chaquetas y accesorios; tienda, probador, compra, vestidor (inventario, toque, arrastre, recarga) correctos en celular y escritorio, sin desplazamiento vertical ni errores en la consola.
 
 Capturas: `docs/capturas/prendas-lote-02/refinamiento-1/`.
+
+## Lote 03 — pantalones y faldas (paquete `DOLLITUDE_PANTALONES_FALDAS.zip`, 6 dic 2026)
+
+Nueve capas `bottom`: cinco pantalones (`pants-cargo-denim`, `pants-cargo-black`, `pants-flare-pink`, `pants-skinny-leather`, `pants-straight-light`) y cuatro faldas (`skirt-pleated-pink`, `skirt-olive-utility`, `skirt-plaid`, `skirt-denim-mini`).
+
+Las huellas SHA-256 completas, las dimensiones (1600 × 4000), el modo RGBA y las cajas alfa coinciden con su `validacion.json`. Los 91 recursos anteriores (8 blusas aprobadas, personajes, 10 peinados y máscaras) no cambiaron: 91 de 91 huellas iguales. Catálogo sin cambios: mismos identificadores, nombres, precios, categorías, ranura y profundidad.
+
+**Verificado:**
+- Cintura, cadera y piernas: las nueve capas siguen la silueta común de las cuatro muñecas; la pretina queda a la altura de la cadera (y ≈ 2291) y el ombligo queda descubierto como en el diseño original.
+- Ropa interior con las faldas: no asoma en ninguna de las cuatro (0 px descubiertos en las cuatro muñecas).
+- Continuidad de texturas: denim, cuero, satín, glitter y tartán sin cortes ni bandas; costuras, pespuntes, botones, bolsillos y cadenas continuos. Sin huecos internos salvo la abertura natural entre las piernas del flare.
+- Separación entre piernas: cargos y jeans rectos con una abertura natural de 8–9 px (lienzo 1600) de la entrepierna al bajo; skinny de 21 px en el muslo a 82 px en el tobillo; el flare se separa de la entrepierna hasta y ≈ 3457, sus campanas se tocan entre y 3458 y 3730 y se vuelven a abrir en el bajo, como un pantalón acampanado real.
+- Bajos: dobladillos limpios; los pantalones anchos, rectos y acampanados caen sobre el zapato y el skinny entra en las botas.
+- Zapatos y botas: los nueve pares del catálogo se probaron con los cinco pantalones y las cuatro faldas.
+- Cinturones, cadenas, bolsos y chaquetas: el cinturón queda sobre la pretina, las cadenas de Cargo Rock Chains siguen visibles y bolsos y chaquetas se superponen en el orden correcto.
+- Blusas premium: las ocho combinan con las nueve prendas sin choques en la cintura.
+- Juego (celular 390 × 844 y escritorio 1440 × 900): miniaturas premium en la tienda y el vestidor; probador con la capa premium; compra de las cinco prendas que no vienen en el kit inicial (Flare, Skinny, Jeans Ice Wash, Mini Tartán y Mini Denim; carrito de 5 líneas); inventario, selección por toque y arrastre al escenario con las cuatro muñecas; el conjunto se conserva al recargar; sin desplazamiento vertical ni errores en la consola.
+- 37 pruebas, lint, TypeScript y compilación correctos.
+
+**Defecto pendiente — la ropa interior asoma en las caderas con los cinco pantalones.** El corte alto lateral de la ropa interior integrada sobresale por encima de la pretina en ambas caderas, en las cuatro muñecas (silueta común). Coordenadas en el lienzo 1600 × 4000:
+
+| Pantalón | Cadera izquierda | Cadera derecha |
+|---|---|---|
+| Cargo Denim Y2K | x 601–614, y 2304–2326 | x 986–998, y 2305–2327 |
+| Cargo Rock Chains | x 601–613, y 2304–2327 | x 988–998, y 2305–2325 |
+| Flare Rosa Satín | x 599–616, y 2304–2340 | x 985–999, y 2305–2333 |
+| Skinny Leather | x 599–616, y 2304–2339 | x 984–1000, y 2305–2337 |
+| Jeans Ice Wash | x 600–613, y 2304–2329 | x 987–998, y 2305–2327 |
+
+Son de 13 a 18 px de ancho y de 21 a 37 px de alto en el lienzo premium (unos 4 × 9 px en pantalla). Corrección sugerida para el artista: extender la pretina hasta y ≈ 2300 en esas zonas o cubrir la esquina con el borde del pantalón. No se modificó el arte.
+
+**Observación (no es defecto del arte nuevo):** con el flare, el puño de las botas `shoes-boots-white`, `shoes-boots-black-warm` y `shoes-knee-pink` asoma a los lados de la rodilla. Ya pasaba con el pantalón vectorial original, y la versión premium lo reduce. Depende del arte vectorial de las botas y del orden de capas, así que se dejó sin cambios.
+
+Capturas: `docs/capturas/prendas-lote-03/` (comparativa original | premium, conjuntos completos con las ocho blusas premium, zapatos y botas, accesorios, cintura, defecto anotado y juego en celular y escritorio).
