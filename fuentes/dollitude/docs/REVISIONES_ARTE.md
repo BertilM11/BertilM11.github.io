@@ -1,6 +1,8 @@
 # Revisiones del arte premium
 
-## Revisión 1 — cabezas refinadas (diciembre de 2026, PR #10)
+## Revisión 1 — cabezas refinadas (diciembre de 2026, PR #10) — **aprobada**
+
+**Estado:** aprobada y fusionada el 6 de diciembre de 2026. Es la nueva base oficial de personajes (ver `BASE_PERSONAJES.md`).
 
 Es una **revisión posterior** de la cabeza de Nina aprobada y de las tres cabezas derivadas de ella. **No sustituye el respaldo histórico:** la rama `base/nina-premium-v1` conserva sin cambios la versión aprobada original (commit `2facdcd`).
 
@@ -23,4 +25,4 @@ Es una **revisión posterior** de la cabeza de Nina aprobada y de las tres cabez
 
 Capturas comparativas en `docs/capturas/rostros-refinados/`.
 
-Cuando se apruebe, `docs/BASE_PERSONAJES.md` (PR #9) debe actualizar la huella de referencia de `characters/nina/head.webp` a la de la revisión 1. El respaldo `base/nina-premium-v1` no se modifica.
+`docs/BASE_PERSONAJES.md` (PR #9) ya usa la huella de la revisión 1 para `characters/nina/head.webp`. El respaldo `base/nina-premium-v1` no se modifica.
