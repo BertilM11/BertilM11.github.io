@@ -1,5 +1,24 @@
 # Cambios
 
+## 1.0.1 — Compatibilidad con dispositivos móviles (rama `hotfix/dollitude-v1.0.1-mobile`, pendiente de prueba en iPhone)
+
+**Causa:** en iPhone, WebKit cerraba la pestaña por exceso de memoria de imágenes. La portada dibujaba las cuatro muñecas con 76 capas de 1600 × 4000 a la vez, unos 1 870 MiB decodificados, y las miniaturas de una tienda pedían hasta 1 064 MiB. Detalle en `docs/MOVIL_1.0.1.md`.
+
+- **Recursos derivados** (`assets-derived/`, generados con `npm run assets:derive` y `npm run assets:splash` a partir de los 158 originales, que no cambian):
+  - capas recortadas a su contenido y escaladas al 40 % para el cuerpo entero en móviles;
+  - recortes de rostro y manos a resolución original para los primeros planos;
+  - 58 miniaturas de prendas;
+  - las cuatro muñecas de la portada prerenderizadas.
+- **Perfiles de calidad:**
+  - «móvil» en pantallas táctiles (iPhone, iPad, Android);
+  - «escritorio» con las capas originales, sin cambios;
+  - se puede forzar uno con `?perfil=`.
+- **Arranque y caché:**
+  - Carga de la partida con un tiempo de espera de 6 s. Si IndexedDB no responde, el juego arranca sin sobrescribir la partida guardada y la recupera cuando IndexedDB contesta.
+  - Cuando el service worker se actualiza, la página se recarga una sola vez para no mezclar versiones.
+- **Pruebas:** 11 pruebas de regresión para móviles (presupuestos de memoria, derivados, huellas de los originales e IndexedDB lento) y una prueba de humo en WebKit en la CI.
+- Sin cambios de interfaz, funciones, personajes ni mecánicas.
+
 ## 1.0.0 — Primera edición premium completa (7 de diciembre de 2026)
 
 Base oficial de DOLLITUDE. Etiqueta `dollitude-v1.0.0`.

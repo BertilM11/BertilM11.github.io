@@ -8,7 +8,7 @@ import { premium } from '../engine/premium';
 import { RasterImage } from '../engine/RasterLayer';
 
 function PremiumThumb({ src }: { src: string }) {
-  return <img className="thumb-svg thumb-img" src={src} alt="" draggable={false} />;
+  return <img className="thumb-svg thumb-img" src={src} alt="" draggable={false} loading="lazy" decoding="async" />;
 }
 
 const THUMB_BOX: Record<Slot, string> = {
@@ -52,7 +52,7 @@ export const ItemThumb = memo(function ItemThumb({ item }: { item: ClothingItem 
 export const HairThumb = memo(function HairThumb({ character, style, color }: { character: Character; style: string; color: string }) {
   const pt = premium.get(K.thumbHair(style));
   if (pt) return <PremiumThumb src={pt.src} />;
-  return <Doll character={character} look={{ outfit: {}, makeup: character.defaultLook.makeup, hair: { style, color } }} view="portrait" className="thumb-svg" />;
+  return <Doll character={character} look={{ outfit: {}, makeup: character.defaultLook.makeup, hair: { style, color } }} view="portrait" className="thumb-svg" detail="thumb" />;
 });
 
 /** Muestra de producto de maquillaje dibujada en SVG. */

@@ -53,8 +53,17 @@ export const toCanvas = (b: NormBox) => ({ x: b.x * CANVAS.w, y: b.y * CANVAS.h,
 
 const KEY_RE = /assets-premium\/(.+)\.(webp|png|avif|json)$/i;
 
-export function keyOf(path: string): string | null {
-  const m = path.replace(/\\/g, '/').match(KEY_RE);
+/** Clave de un archivo: su ruta relativa a `root` sin extensión (por defecto, assets-premium/). */
+export function keyOf(path: string, root?: string): string | null {
+  const p = path.replace(/\\/g, '/');
+  if (root) {
+    const i = p.indexOf(root.endsWith('/') ? root : root + '/');
+    if (i < 0) return null;
+    const rest = p.slice(i + root.length + (root.endsWith('/') ? 0 : 1));
+    const m = rest.match(/^(.+)\.(webp|png|avif|json)$/i);
+    return m ? m[1] : null;
+  }
+  const m = p.match(KEY_RE);
   return m ? m[1] : null;
 }
 
@@ -65,15 +74,15 @@ export interface Registry {
 }
 
 /** Crea un registro a partir de rutas de archivo → URL y rutas de .json → metadatos. */
-export function createRegistry(files: Record<string, string>, metas: Record<string, AssetMeta> = {}): Registry {
+export function createRegistry(files: Record<string, string>, metas: Record<string, AssetMeta> = {}, root?: string): Registry {
   const byKey = new Map<string, Asset>();
   const metaByKey = new Map<string, AssetMeta>();
   for (const [path, meta] of Object.entries(metas)) {
-    const k = keyOf(path);
+    const k = keyOf(path, root);
     if (k) metaByKey.set(k, meta ?? {});
   }
   for (const [path, src] of Object.entries(files)) {
-    const k = keyOf(path);
+    const k = keyOf(path, root);
     if (!k || path.endsWith('.json')) continue;
     // si hay varios formatos del mismo recurso, se prefiere AVIF > WebP > PNG
     const prev = byKey.get(k);
@@ -94,6 +103,27 @@ export function createRegistry(files: Record<string, string>, metas: Record<stri
       return this.get(key, characterId) !== null;
     },
     keys: () => [...byKey.keys()].sort(),
+  };
+}
+
+/**
+ * Registro en capas: busca primero en `primary` y, si no tiene la clave, en los siguientes.
+ * Así un derivado sustituye al original sin que el motor cambie, y lo que no tenga
+ * derivado sigue usando el original.
+ */
+export function layeredRegistry(...regs: Registry[]): Registry {
+  return {
+    get(key, characterId) {
+      for (const r of regs) {
+        const a = r.get(key, characterId);
+        if (a) return a;
+      }
+      return null;
+    },
+    has(key, characterId) {
+      return this.get(key, characterId) !== null;
+    },
+    keys: () => [...new Set(regs.flatMap((r) => r.keys()))].sort(),
   };
 }
 
@@ -118,6 +148,8 @@ export const K = {
   thumbItem: (id: string) => `thumbs/items/${id}`,
   thumbHair: (id: string) => `thumbs/hair/${id}`,
   thumbMakeup: (id: string) => `thumbs/makeup/${id}`,
+  /** Muñeca de la portada prerenderizada con su look inicial (recurso derivado). */
+  splash: (c: string) => `splash/${c}`,
 };
 
 /** Máscara de maquillaje por tipo (y variante cuando aplica). */

@@ -1,0 +1,43 @@
+name: DOLLITUDE · WebKit
+
+# Prueba de humo de DOLLITUDE en WebKit (Playwright) con emulación de iPhone, iPad y Safari de
+# escritorio. Solo se ejecuta cuando un pull request toca fuentes/dollitude/. Solo lee el
+# repositorio; no publica nada. No sustituye a una prueba en un iPhone físico.
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "fuentes/dollitude/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  webkit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: fuentes/dollitude
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Dependencias
+        run: npm ci
+      - name: WebKit de Playwright
+        run: npx playwright install --with-deps webkit
+      - name: Pruebas, lint y TypeScript
+        run: |
+          npm test
+          npm run lint
+          npm run typecheck
+      - name: Compilación
+        run: npm run build
+        env:
+          BASE_PATH: /dollitude/
+      - name: Prueba de humo en WebKit
+        run: node scripts/webkit-smoke.mjs
+        env:
+          BASE_PATH: /dollitude/

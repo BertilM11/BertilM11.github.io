@@ -1,0 +1,3436 @@
+{
+  "generado": "2026-12-08",
+  "escala_m": 0.4,
+  "regiones": {
+    "face": {
+      "x": 0,
+      "y": 0,
+      "w": 1600,
+      "h": 1800
+    },
+    "hands": {
+      "x": 0,
+      "y": 2160,
+      "w": 1200,
+      "h": 880
+    }
+  },
+  "derivados": [
+    {
+      "archivo": "assets-derived/face/characters/lia/body.webp",
+      "origen": "assets-premium/characters/lia/body.webp",
+      "sha256_origen": "f9fe121b93049341b31936441084215ee185a62819c94293eaea98ad65557652",
+      "sha256": "91716c658c89f93871e73c9118fdcb484112d1955ec3c41d0fcfafc79ee5b6fa",
+      "ancho": 800,
+      "alto": 610,
+      "bytes": 23292
+    },
+    {
+      "archivo": "assets-derived/face/characters/lia/head.webp",
+      "origen": "assets-premium/characters/lia/head.webp",
+      "sha256_origen": "e76cdec711e53cb0f9b400141e5b89cb93077afdf60e1f9f244b14defaa0dbc2",
+      "sha256": "d53f0d724cfdd3fed1c14a725b7bba5aab901b41b4699d60d10071cc48ae58b4",
+      "ancho": 950,
+      "alto": 1085,
+      "bytes": 71224
+    },
+    {
+      "archivo": "assets-derived/face/characters/nina/body.webp",
+      "origen": "assets-premium/characters/nina/body.webp",
+      "sha256_origen": "1f4f9357d273875f1b6422f68c208bfa00716124316536299810d91d4dce5069",
+      "sha256": "89af3b19f7d8bdaf2f80187da316518ddd2edbeb987b2db271a3b228b881bf0b",
+      "ancho": 800,
+      "alto": 610,
+      "bytes": 23070
+    },
+    {
+      "archivo": "assets-derived/face/characters/nina/head.webp",
+      "origen": "assets-premium/characters/nina/head.webp",
+      "sha256_origen": "486d5aecd4ad842448cd1faceb46dfc50f7c6c0a95e6667a72705faa13481f96",
+      "sha256": "7c38610088640f2079de65cecc414dd522e1ca9f69f5dfb7bf3eec268aeb5b08",
+      "ancho": 950,
+      "alto": 1085,
+      "bytes": 75502
+    },
+    {
+      "archivo": "assets-derived/face/characters/sofi/body.webp",
+      "origen": "assets-premium/characters/sofi/body.webp",
+      "sha256_origen": "9b97c006bcd6ee47f74ec72b677958f5ea49ab7fc13734555cd9355c45846b49",
+      "sha256": "d4415f57ff15e6a17760c663e195943562c9451345837857127ab5c8501ff9fd",
+      "ancho": 800,
+      "alto": 610,
+      "bytes": 23322
+    },
+    {
+      "archivo": "assets-derived/face/characters/sofi/head.webp",
+      "origen": "assets-premium/characters/sofi/head.webp",
+      "sha256_origen": "9a9f419527d958389b0a6adab579aef571a954671b14a148983098f740571f28",
+      "sha256": "f3d4160b063b648649cc850a676f2ccbbb30fc37afafab86cc858e840088d3e9",
+      "ancho": 950,
+      "alto": 1085,
+      "bytes": 69486
+    },
+    {
+      "archivo": "assets-derived/face/characters/vera/body.webp",
+      "origen": "assets-premium/characters/vera/body.webp",
+      "sha256_origen": "75dec373875c022fa65b2997b4f67751ef84f580b345486345ad8850f3a06b9c",
+      "sha256": "a6ba888acbf62e0253708664c75b0b75931194aa89c088e1589e8bd3a5301d77",
+      "ancho": 800,
+      "alto": 610,
+      "bytes": 22858
+    },
+    {
+      "archivo": "assets-derived/face/characters/vera/head.webp",
+      "origen": "assets-premium/characters/vera/head.webp",
+      "sha256_origen": "9cb483e50d91bd19a5cb3afc0c1b8d4e827c26e4dbdc4a1e3a230ef52a316624",
+      "sha256": "d377c75bc24f69313dc3abd50b7537866c6f40675ff470820e53e502d5b56181",
+      "ancho": 950,
+      "alto": 1085,
+      "bytes": 70500
+    },
+    {
+      "archivo": "assets-derived/face/hair/bangs-long/back.webp",
+      "origen": "assets-premium/hair/bangs-long/back.webp",
+      "sha256_origen": "43a27ffcd02f9adda0ecec44789db358ae7b4b0c645c2614461662b29373c6fc",
+      "sha256": "1026c5cefd2e747a3d95c60558187111078b2e1a6d422f854454d2d73c8e2206",
+      "ancho": 1380,
+      "alto": 1555,
+      "bytes": 97784
+    },
+    {
+      "archivo": "assets-derived/face/hair/bangs-long/front.webp",
+      "origen": "assets-premium/hair/bangs-long/front.webp",
+      "sha256_origen": "22a2767e024f73431dab0eab9e96102e1d10197d37445e804f8d8ecec109c610",
+      "sha256": "19b7e35d133d91f8e5bb717125a741ce46bf2edd0f13c0e0032dfec35e5e4d64",
+      "ancho": 1380,
+      "alto": 1560,
+      "bytes": 133972
+    },
+    {
+      "archivo": "assets-derived/face/hair/bob/back.webp",
+      "origen": "assets-premium/hair/bob/back.webp",
+      "sha256_origen": "3637bc41a0b8b8f2f4af0acb066d5b2dd60583f04d6cd756faf6607105c49856",
+      "sha256": "90cfa8ed6bef55bd85864612c3e723fcc11fc37d07adc997d24cbcdd433d25bb",
+      "ancho": 1300,
+      "alto": 1425,
+      "bytes": 192852
+    },
+    {
+      "archivo": "assets-derived/face/hair/bob/front.webp",
+      "origen": "assets-premium/hair/bob/front.webp",
+      "sha256_origen": "0d173c03bf2fb7bee41bec2ecac30c1fce4ca52b2626305fb2a302c213ec79fb",
+      "sha256": "960d276f319d996e04992d55055f03a6dd2d0fb268cc3c9c6c5ed1da907377e3",
+      "ancho": 1320,
+      "alto": 1355,
+      "bytes": 190814
+    },
+    {
+      "archivo": "assets-derived/face/hair/braids-twin/back.webp",
+      "origen": "assets-premium/hair/braids-twin/back.webp",
+      "sha256_origen": "b1b3225ca92071a8780ec1f3426713e302bc6822fe35da0ce3f85f1d5e53d90b",
+      "sha256": "5289b91b16f7790e904b18162924cdaa21df172b64e9518d1c839e131242080c",
+      "ancho": 1160,
+      "alto": 1020,
+      "bytes": 145758
+    },
+    {
+      "archivo": "assets-derived/face/hair/braids-twin/front.webp",
+      "origen": "assets-premium/hair/braids-twin/front.webp",
+      "sha256_origen": "25bf42da4cb358dcd584c11b5ad4c4fc15d10946c8e24337aeb7adb4338fa53c",
+      "sha256": "d53f7fdf2f38c5cdabd9042c14ae5a8744ef7f33080dab92ca3cb2fdfc309a4c",
+      "ancho": 1200,
+      "alto": 1550,
+      "bytes": 196656
+    },
+    {
+      "archivo": "assets-derived/face/hair/curls-long/back.webp",
+      "origen": "assets-premium/hair/curls-long/back.webp",
+      "sha256_origen": "32a4af891c44cb60ff99acbc53dfd3c2df7422ef1222571676f66fcae719f898",
+      "sha256": "43dc5d72d125db9da62d2d87653014ae169d113d4f8b2f91e1a33a5cbf4c4211",
+      "ancho": 1480,
+      "alto": 1570,
+      "bytes": 148612
+    },
+    {
+      "archivo": "assets-derived/face/hair/curls-long/front.webp",
+      "origen": "assets-premium/hair/curls-long/front.webp",
+      "sha256_origen": "c880bf60ec7c0347b7d96583aab24e260b6bf487b650b58cd82aaadf6266d639",
+      "sha256": "18d35a64f5366ce8fc091b02569425a8af68bb4cfbd3d68abaa01a3947eb0e84",
+      "ancho": 1470,
+      "alto": 1560,
+      "bytes": 133066
+    },
+    {
+      "archivo": "assets-derived/face/hair/half-up/back.webp",
+      "origen": "assets-premium/hair/half-up/back.webp",
+      "sha256_origen": "f32b61685a4c1377ef957a9206eabdbc7ccbbebad1ee298ce28d8030aeb3d409",
+      "sha256": "acb0f54ef4f1defccddaa851036ca8c960cbf3715ba7f5beebbe5218f115615b",
+      "ancho": 1340,
+      "alto": 1545,
+      "bytes": 79318
+    },
+    {
+      "archivo": "assets-derived/face/hair/half-up/front.webp",
+      "origen": "assets-premium/hair/half-up/front.webp",
+      "sha256_origen": "023777af8fba9e223c749fabb2f47369e030ff995899f1405bea6c7a48a6b177",
+      "sha256": "1d7e4ae4074f0b05b37a361c5bff163b1cca05db2784397ebf6df2bc004a2768",
+      "ancho": 1300,
+      "alto": 1285,
+      "bytes": 72938
+    },
+    {
+      "archivo": "assets-derived/face/hair/ponytail-high/back.webp",
+      "origen": "assets-premium/hair/ponytail-high/back.webp",
+      "sha256_origen": "9e34fc007a660e694c0bf1af09c51608158873949241e3eadf84657d80def8e2",
+      "sha256": "cf2f35b69b827c4fbdcbe3d7283e5114f3be467bb01ec366ed1d5fe994be020e",
+      "ancho": 1090,
+      "alto": 1800,
+      "bytes": 132094
+    },
+    {
+      "archivo": "assets-derived/face/hair/ponytail-high/front.webp",
+      "origen": "assets-premium/hair/ponytail-high/front.webp",
+      "sha256_origen": "ea6fb0080a97576fa47c029147eb9807848e74e314d7d615d929ebd2dc6180de",
+      "sha256": "e863ee7285c7e4bba07d548c22f828fd222845779f5405d42649c6112e498565",
+      "ancho": 1150,
+      "alto": 1395,
+      "bytes": 170702
+    },
+    {
+      "archivo": "assets-derived/face/hair/sleek-bun/front.webp",
+      "origen": "assets-premium/hair/sleek-bun/front.webp",
+      "sha256_origen": "c19750810f6ba87c205c42776131abb8d09263962650b3b477ac23aa71fbacaf",
+      "sha256": "17d6ebbf734b044e79b7917c9a7e1510016459c052d0842c464bf6de24f1f7c0",
+      "ancho": 1220,
+      "alto": 1070,
+      "bytes": 54746
+    },
+    {
+      "archivo": "assets-derived/face/hair/space-buns/back.webp",
+      "origen": "assets-premium/hair/space-buns/back.webp",
+      "sha256_origen": "fcf3520c90d9f447a269979ca4eb53d1508362b223ed877d620d72a2083dd92b",
+      "sha256": "cc8b2d8b0b21a62de6b26cf1097e574c6c424bc57705c917f3cf9e630e339212",
+      "ancho": 1380,
+      "alto": 1215,
+      "bytes": 154972
+    },
+    {
+      "archivo": "assets-derived/face/hair/space-buns/front.webp",
+      "origen": "assets-premium/hair/space-buns/front.webp",
+      "sha256_origen": "4661b2c6352cf3797b63cb94f27991637e22112fb81233a2ec75c636494566a0",
+      "sha256": "bd9fd3e5e15864a9bf54b991e358538f39d802f3d7013f6e2674b68ee8f0e5ec",
+      "ancho": 1380,
+      "alto": 760,
+      "bytes": 113042
+    },
+    {
+      "archivo": "assets-derived/face/hair/straight-long/back.webp",
+      "origen": "assets-premium/hair/straight-long/back.webp",
+      "sha256_origen": "416282eee510a233b908a446058d3790409bfe02c80935c966115016da7099b8",
+      "sha256": "775a13ff595f666e5f8a58f23e92b0464bdfb2d1f8ffa673f652c0735aa8b2fb",
+      "ancho": 1240,
+      "alto": 1555,
+      "bytes": 119168
+    },
+    {
+      "archivo": "assets-derived/face/hair/straight-long/front.webp",
+      "origen": "assets-premium/hair/straight-long/front.webp",
+      "sha256_origen": "e8acc6bc7837bfd723681553e01753aed1abdf87350e31da497aa841913574d8",
+      "sha256": "bde76bee90d70209180ecf0b1d924a2b68189f450afb7768d1234c9c860ae263",
+      "ancho": 1390,
+      "alto": 1545,
+      "bytes": 177086
+    },
+    {
+      "archivo": "assets-derived/face/hair/waves-long/back.webp",
+      "origen": "assets-premium/hair/waves-long/back.webp",
+      "sha256_origen": "0e61d0e97cdeb50a74ceb2b4fdbe5a1985da56954227fd21cd3bcc802c9de60d",
+      "sha256": "3b25d9d7ca067b8fc9d10d84d4e19f2c67278b97104dce4a56967bd2ed8020f3",
+      "ancho": 1220,
+      "alto": 1550,
+      "bytes": 276960
+    },
+    {
+      "archivo": "assets-derived/face/hair/waves-long/front.webp",
+      "origen": "assets-premium/hair/waves-long/front.webp",
+      "sha256_origen": "4c53d784797f6d50311445bbe97b1da35619834e34e9e014674864fac816afc0",
+      "sha256": "ca13555a4eb094fbbdde637735ad3c679e199a31454b8d544c32b9ac498a1e63",
+      "ancho": 920,
+      "alto": 1540,
+      "bytes": 87764
+    },
+    {
+      "archivo": "assets-derived/face/items/bag-baguette-black.webp",
+      "origen": "assets-premium/items/bag-baguette-black.webp",
+      "sha256_origen": "3d455f26888a5d5e409f81ed98c2a85ec0bd17140d178c246363a9e5197ba6a9",
+      "sha256": "14af6f7408164162a84bb7ac7a8ac906de89b394af9cc527998c08e1babae55d",
+      "ancho": 320,
+      "alto": 255,
+      "bytes": 7688
+    },
+    {
+      "archivo": "assets-derived/face/items/bag-baguette-cream.webp",
+      "origen": "assets-premium/items/bag-baguette-cream.webp",
+      "sha256_origen": "7b785dacdf7b770a7ee6e2eb7740b8e39d31735ce99ea35f35832870279a617f",
+      "sha256": "14af6f7408164162a84bb7ac7a8ac906de89b394af9cc527998c08e1babae55d",
+      "ancho": 320,
+      "alto": 255,
+      "bytes": 7688
+    },
+    {
+      "archivo": "assets-derived/face/items/bag-baguette-pink.webp",
+      "origen": "assets-premium/items/bag-baguette-pink.webp",
+      "sha256_origen": "34cfc85bdc6661c930f7df9cc325a027e6d76eac87817a2d6027aab354c85c80",
+      "sha256": "1c1d261fea66639101e5a0f4597e2cdae849bb2e2830d7a79190351da3a29177",
+      "ancho": 320,
+      "alto": 255,
+      "bytes": 6590
+    },
+    {
+      "archivo": "assets-derived/face/items/bag-heart-chrome.webp",
+      "origen": "assets-premium/items/bag-heart-chrome.webp",
+      "sha256_origen": "32bf602a86389b78496e36114d9380ba6e042a920bf02d1932e114e9d068601e",
+      "sha256": "ddce34726563df6cb9ee9f2de94ff8911d8ed94a8dfac2152f5f99cb936db8c0",
+      "ancho": 325,
+      "alto": 255,
+      "bytes": 7070
+    },
+    {
+      "archivo": "assets-derived/face/items/bag-tote-glitter.webp",
+      "origen": "assets-premium/items/bag-tote-glitter.webp",
+      "sha256_origen": "a2ab2000649c62d14ab0864ebeada2e9e3bf3da64ba8365b9b23c3a92c14bf1a",
+      "sha256": "f3a8c9c124d402faa5e8ccce9369118756cc85e745c22afdef5193722071a813",
+      "ancho": 355,
+      "alto": 255,
+      "bytes": 6624
+    },
+    {
+      "archivo": "assets-derived/face/items/dress-babydoll.webp",
+      "origen": "assets-premium/items/dress-babydoll.webp",
+      "sha256_origen": "82956b1aa6ed665fd983e0b4b24cf39342fe1d98fe5b18fd96229be903e60d94",
+      "sha256": "0982c358b51b496a99c8065f441422ef61ba120f372b203c4ae3da69d94f1f0c",
+      "ancho": 815,
+      "alto": 280,
+      "bytes": 38952
+    },
+    {
+      "archivo": "assets-derived/face/items/dress-glitter-mini.webp",
+      "origen": "assets-premium/items/dress-glitter-mini.webp",
+      "sha256_origen": "b545a832f0384b2d99a4f83cc0bb4d6c087f9b1d7b4cb08e2b5992d3aada4edd",
+      "sha256": "47568e885c758abc890194c194a6ae04645bf22cc60a9101c3db4c563e482ace",
+      "ancho": 780,
+      "alto": 275,
+      "bytes": 46234
+    },
+    {
+      "archivo": "assets-derived/face/items/dress-slip-satin.webp",
+      "origen": "assets-premium/items/dress-slip-satin.webp",
+      "sha256_origen": "83cf866e571f225908f8233be554a5558afddbf431a5902eca3521bbc4ad1572",
+      "sha256": "d6e52f1ff8d2ff1ff7bbcc901d773d79cd6109e1f92dfd98e2eaf63242073d79",
+      "ancho": 700,
+      "alto": 280,
+      "bytes": 33080
+    },
+    {
+      "archivo": "assets-derived/face/items/dress-star-bodycon.webp",
+      "origen": "assets-premium/items/dress-star-bodycon.webp",
+      "sha256_origen": "9353b03c67ec72502c9ed48cc62b2ad3fbd4152ea92281afca99e6e7970cfefa",
+      "sha256": "2dc1f9aa603d1c645d61aed2d63aed6658c298c60e39af717fb2147fb33acb4d",
+      "ancho": 535,
+      "alto": 200,
+      "bytes": 29558
+    },
+    {
+      "archivo": "assets-derived/face/items/earrings-drops.webp",
+      "origen": "assets-premium/items/earrings-drops.webp",
+      "sha256_origen": "ea64ba37b66d7c0729556e3e677fbb85339fa959464a15fb628333e06304c384",
+      "sha256": "f3666e431a3a480a6004cd910fb453613cce9a5ad69a42adf558a468fd2a1b9c",
+      "ancho": 900,
+      "alto": 215,
+      "bytes": 7384
+    },
+    {
+      "archivo": "assets-derived/face/items/earrings-hoops-gold.webp",
+      "origen": "assets-premium/items/earrings-hoops-gold.webp",
+      "sha256_origen": "d34be76979d25c1dffd7cd389f0d73174413b3408a049db86f458a4c130d3f7e",
+      "sha256": "0a4e7633dcb17efca9d741531da1847d198864e522cdb348745f6c259d8eee96",
+      "ancho": 1030,
+      "alto": 230,
+      "bytes": 16164
+    },
+    {
+      "archivo": "assets-derived/face/items/earrings-hoops-silver.webp",
+      "origen": "assets-premium/items/earrings-hoops-silver.webp",
+      "sha256_origen": "cc656eb9ecff3e6784f8879d59526294f5f1e92dcb589149aeaf3be119cb259a",
+      "sha256": "3d4eea5cb6546cac912abe570dcc75bfb9018e19d02159138562cda038c8328f",
+      "ancho": 1030,
+      "alto": 230,
+      "bytes": 12910
+    },
+    {
+      "archivo": "assets-derived/face/items/earrings-stars.webp",
+      "origen": "assets-premium/items/earrings-stars.webp",
+      "sha256_origen": "b326bb6d4356441c03cd7129fbb4987e881d28e3b035e9c51ecc4b14b89041b6",
+      "sha256": "0643490553143c6b509c64049afb5452455e1de4a861c55065ab89ca0b8c2af7",
+      "ancho": 930,
+      "alto": 150,
+      "bytes": 6280
+    },
+    {
+      "archivo": "assets-derived/face/items/glasses-cat-pink-head.webp",
+      "origen": "assets-premium/items/glasses-cat-pink-head.webp",
+      "sha256_origen": "b0d07170c78c93d3aa0068fc988d07891c41e3afdf73da80899c79803c3783b0",
+      "sha256": "0248dbf4897e401dafcded247058ae4b15db069f57be531d61b5268479ddf831",
+      "ancho": 780,
+      "alto": 230,
+      "bytes": 21896
+    },
+    {
+      "archivo": "assets-derived/face/items/glasses-cat-pink.webp",
+      "origen": "assets-premium/items/glasses-cat-pink.webp",
+      "sha256_origen": "d6fbc70cd1e25b60e7ff163eef04c58b16b920da07cecbc21af6fe41ff0242dd",
+      "sha256": "063a697b45af7984f246e7616cfefa5833b99383d217dcbbe2dc6ba314012e55",
+      "ancho": 880,
+      "alto": 230,
+      "bytes": 22226
+    },
+    {
+      "archivo": "assets-derived/face/items/glasses-heart.webp",
+      "origen": "assets-premium/items/glasses-heart.webp",
+      "sha256_origen": "78106d8c1b9efdf98a725713b20756ef4bb09118400cbb48eb8f0055ab8ae0c2",
+      "sha256": "24fd1eabd4be781e921ba470382bb543487e01d3b83396abcf97479cf6381895",
+      "ancho": 880,
+      "alto": 255,
+      "bytes": 22100
+    },
+    {
+      "archivo": "assets-derived/face/items/glasses-round-chrome.webp",
+      "origen": "assets-premium/items/glasses-round-chrome.webp",
+      "sha256_origen": "8c29e7803e7903876256308c7313364409bf7ea44b7a4605778affa7d4bae26e",
+      "sha256": "3f645cacb462c8f77bc3fe96dc32125e0b61a7a8e5af8314f99c9ef3f6e98518",
+      "ancho": 880,
+      "alto": 235,
+      "bytes": 17382
+    },
+    {
+      "archivo": "assets-derived/face/items/hair-clips-gold.webp",
+      "origen": "assets-premium/items/hair-clips-gold.webp",
+      "sha256_origen": "699a6562ed0db753dfc2a11f80505b35cdaf5cbed79f92ad07d816de3b4f18f1",
+      "sha256": "936a559bc443464480842da9fd26484d72918f933f3042507a9971efa7cc8839",
+      "ancho": 160,
+      "alto": 155,
+      "bytes": 5132
+    },
+    {
+      "archivo": "assets-derived/face/items/hair-headband-pink.webp",
+      "origen": "assets-premium/items/hair-headband-pink.webp",
+      "sha256_origen": "9571989d44babd91136b5791e6c04dbec1fb11528d2512d8c039f1c83c0051dc",
+      "sha256": "0cc0cec75f41c0855c10c8866500ae22242f5f9ed81e3c5b33e7907696d3960a",
+      "ancho": 880,
+      "alto": 315,
+      "bytes": 17022
+    },
+    {
+      "archivo": "assets-derived/face/items/hair-star-clip.webp",
+      "origen": "assets-premium/items/hair-star-clip.webp",
+      "sha256_origen": "113415fe3a0f58c871fb1a49088eab2c9ef352d0496189b605663f594e2b6792",
+      "sha256": "0c2a3da35d29f7ffc97caebd4e9cef700989f3f74791391f0ac6701c0ac87058",
+      "ancho": 155,
+      "alto": 150,
+      "bytes": 3826
+    },
+    {
+      "archivo": "assets-derived/face/items/jacket-bomber-lilac.webp",
+      "origen": "assets-premium/items/jacket-bomber-lilac.webp",
+      "sha256_origen": "713424d9507131a8fe807d9b06a2c4856a13e64f2f3e27a881950c72a46e60c6",
+      "sha256": "6ebc45326b98bf08f993dc78d6166ff78da521f1f00c7e096f847e6bc5fcf3c0",
+      "ancho": 910,
+      "alto": 360,
+      "bytes": 32552
+    },
+    {
+      "archivo": "assets-derived/face/items/jacket-denim.webp",
+      "origen": "assets-premium/items/jacket-denim.webp",
+      "sha256_origen": "2ee47101091fab6b331aaa980115823778c1e5369d35ac3aab02ec4392c1b970",
+      "sha256": "5858cb27c0ee46c6fc990fa2897cf49ca91192dfd93d408293564c5174a4ece2",
+      "ancho": 835,
+      "alto": 365,
+      "bytes": 49662
+    },
+    {
+      "archivo": "assets-derived/face/items/jacket-fur-black.webp",
+      "origen": "assets-premium/items/jacket-fur-black.webp",
+      "sha256_origen": "68dc83d935070ec658a73242d27db1924d0164d7ad11a84af6f4823c4eabf24b",
+      "sha256": "1196dccfd1d3b9bf4da87ae98ae4e858ad761f7d0a417170681ff5aa6fb9c0e2",
+      "ancho": 885,
+      "alto": 350,
+      "bytes": 33970
+    },
+    {
+      "archivo": "assets-derived/face/items/jacket-fur-pink.webp",
+      "origen": "assets-premium/items/jacket-fur-pink.webp",
+      "sha256_origen": "c92171f6d166f1dfe85720ec3f89ac7d0aca6491ccf517cd25762b38cb8ce107",
+      "sha256": "e5f083efdb9998c15edd0cce21dbbc0c32fd06df41888eb8063026357d3204fd",
+      "ancho": 880,
+      "alto": 355,
+      "bytes": 40482
+    },
+    {
+      "archivo": "assets-derived/face/items/jacket-moto.webp",
+      "origen": "assets-premium/items/jacket-moto.webp",
+      "sha256_origen": "b05202c6742525772b966763b892355553e8029c86291e2806fef08dd83c852f",
+      "sha256": "d7c2cd139de5ebd9d8404ff9e493d4463de47f52693d38c4bcd7e16f3b61b8a8",
+      "ancho": 850,
+      "alto": 345,
+      "bytes": 29200
+    },
+    {
+      "archivo": "assets-derived/face/items/necklace-choker.webp",
+      "origen": "assets-premium/items/necklace-choker.webp",
+      "sha256_origen": "8046d213d28ba569aac6111e1e0127ddd9019cec9c4407aa309ec0a1c912fb3a",
+      "sha256": "f653717828126f2e8c82644ebbf8901966409cc8550ea1b9a217965a88781b2d",
+      "ancho": 150,
+      "alto": 75,
+      "bytes": 1912
+    },
+    {
+      "archivo": "assets-derived/face/items/necklace-heart.webp",
+      "origen": "assets-premium/items/necklace-heart.webp",
+      "sha256_origen": "5393570928f228826506dad236d5de9c9f228b1f5f70efdf0295e706e49f2dae",
+      "sha256": "637b982cb4c89e7fc952d52cb61aac47beaca725fb81ed26681edd4b248061fe",
+      "ancho": 220,
+      "alto": 180,
+      "bytes": 8302
+    },
+    {
+      "archivo": "assets-derived/face/items/necklace-pearls.webp",
+      "origen": "assets-premium/items/necklace-pearls.webp",
+      "sha256_origen": "024d1697a4daa6d72976ec525dd21bbea041d0fdfa83298ddde192bfd9ad7fa8",
+      "sha256": "4862db739cf7a8e6cfc7b3d03adb6d75fac23fdcc7f4e1fb13ee813f49392b57",
+      "ancho": 210,
+      "alto": 120,
+      "bytes": 3874
+    },
+    {
+      "archivo": "assets-derived/face/items/top-baby-tee.webp",
+      "origen": "assets-premium/items/top-baby-tee.webp",
+      "sha256_origen": "d3e7b7a3d6a4836250c2173ac63e6400b682f1815d058afd78f85ec8a8c091fa",
+      "sha256": "6dfd0eef1413e5da1a7f52178a3d1b75a29490ab9c91bc0bc03b9a6e27e43496",
+      "ancho": 690,
+      "alto": 305,
+      "bytes": 63118
+    },
+    {
+      "archivo": "assets-derived/face/items/top-butterfly-cami.webp",
+      "origen": "assets-premium/items/top-butterfly-cami.webp",
+      "sha256_origen": "ec87a63eba210b71e685b4223f7da5438a2ea9c20759c2c6996fab2fdfa6d6ae",
+      "sha256": "5358dfd8e173c962c615f69e5f6ab8a5ba116ed7498b3fad2ff25691f6c93e58",
+      "ancho": 525,
+      "alto": 265,
+      "bytes": 53470
+    },
+    {
+      "archivo": "assets-derived/face/items/top-chrome-halter.webp",
+      "origen": "assets-premium/items/top-chrome-halter.webp",
+      "sha256_origen": "4b1df01987437e96cd6a47bef636a806bf636d039cfa964a0392df6fdc4e2714",
+      "sha256": "af263341e42cde70f7075de408fa43812962d7945ef5ec68a6ea65acbe8f8664",
+      "ancho": 505,
+      "alto": 385,
+      "bytes": 36550
+    },
+    {
+      "archivo": "assets-derived/face/items/top-heart-cami.webp",
+      "origen": "assets-premium/items/top-heart-cami.webp",
+      "sha256_origen": "f9c84504a5e7c7ac6c019e1705bcf19feafbe992cb26c2bc5132680fa4a1de1f",
+      "sha256": "0d2a34c12bedfec1f7b7ddd7f1d2f416767f2e3c4e3b72938459b9dec7068869",
+      "ancho": 530,
+      "alto": 265,
+      "bytes": 35188
+    },
+    {
+      "archivo": "assets-derived/face/items/top-knit-long.webp",
+      "origen": "assets-premium/items/top-knit-long.webp",
+      "sha256_origen": "b3794bb18ce4a62e13e6643f622d2a5585ede7aecf95875bfb1ea06ab002c064",
+      "sha256": "9365921817aa064168c49907189cfac25243302bee666a25f48d553b207041ff",
+      "ancho": 800,
+      "alto": 280,
+      "bytes": 44232
+    },
+    {
+      "archivo": "assets-derived/face/items/top-leopard-corset.webp",
+      "origen": "assets-premium/items/top-leopard-corset.webp",
+      "sha256_origen": "507302719417252d216d27046d7ccc00656eec8d3687a07fd91a470e2f82c1ff",
+      "sha256": "67434600790355ab52e9a516a75503abce3f142c4abb23cff17f54008bd5e843",
+      "ancho": 500,
+      "alto": 260,
+      "bytes": 42334
+    },
+    {
+      "archivo": "assets-derived/face/items/top-lilac-puff.webp",
+      "origen": "assets-premium/items/top-lilac-puff.webp",
+      "sha256_origen": "922eb9b3588eb946b8bfaef8e7277a6a72c693a3106568bcb6f6b500ebd8ca02",
+      "sha256": "ed1c2aab2f401b8300480eea905b12f1b635a1bc9df8ea75285ec5f6f42c96e5",
+      "ancho": 720,
+      "alto": 260,
+      "bytes": 39852
+    },
+    {
+      "archivo": "assets-derived/face/items/top-star-tank.webp",
+      "origen": "assets-premium/items/top-star-tank.webp",
+      "sha256_origen": "bf312ede27b1435289df1b6b7bb29250c058368d4509bfe89fd8df6894ec0921",
+      "sha256": "690aa9367f2c26d992c460639bccde12d9e59d97d2e36045a8a89b9d554058d0",
+      "ancho": 500,
+      "alto": 270,
+      "bytes": 39744
+    },
+    {
+      "archivo": "assets-derived/face/masks/lia/blush.webp",
+      "origen": "assets-premium/masks/lia/blush.webp",
+      "sha256_origen": "c4a0acd0f4aefd3d1242a20bc4e474235ed97d915d7b8b962fcd6e4f1f69ad23",
+      "sha256": "4c3fda3fafe34dcb5fe2aeb7e3992161bbc5a9e4720b96dc4dc201ed098cdf74",
+      "ancho": 785,
+      "alto": 280,
+      "bytes": 2784
+    },
+    {
+      "archivo": "assets-derived/face/masks/lia/brows.webp",
+      "origen": "assets-premium/masks/lia/brows.webp",
+      "sha256_origen": "ded252fba2fb07f3db52a78c215f33ef31c59e9567f8f093e5e9bda0ce89205e",
+      "sha256": "23f1ab4d5255abf4bd489586bbb83cd12defe3cc535fc1ba6786bb8b7c282b6e",
+      "ancho": 820,
+      "alto": 120,
+      "bytes": 2348
+    },
+    {
+      "archivo": "assets-derived/face/masks/lia/eyeliner-cat.webp",
+      "origen": "assets-premium/masks/lia/eyeliner-cat.webp",
+      "sha256_origen": "f94e60136399a973887d44c216f64379b0ba16d6bd5a35ea5acc0e83dc916088",
+      "sha256": "40587c67d26048e1060d0d1b04887594d73cbab637f15441d16b8eea65233606",
+      "ancho": 820,
+      "alto": 200,
+      "bytes": 3658
+    },
+    {
+      "archivo": "assets-derived/face/masks/lia/eyeliner-smoky.webp",
+      "origen": "assets-premium/masks/lia/eyeliner-smoky.webp",
+      "sha256_origen": "c2c73ca8c5e19003a2dfe7c9e7a568e1d2b4d43de2eb628c436b3b3d7a1fd0f4",
+      "sha256": "35be68acc64644fa08276a2277732fcf9b08bcb5efb69651c9a33dce0c26c610",
+      "ancho": 810,
+      "alto": 210,
+      "bytes": 2742
+    },
+    {
+      "archivo": "assets-derived/face/masks/lia/eyeliner-wing.webp",
+      "origen": "assets-premium/masks/lia/eyeliner-wing.webp",
+      "sha256_origen": "bb9153c56d25c03d4cec49610a51ff554c2b94bcbb786e728dc2c76139a3a690",
+      "sha256": "d877ad87ec2cad96c5171da6bd1237358361ebdc903bb87136fdbd92da6522d2",
+      "ancho": 790,
+      "alto": 180,
+      "bytes": 2986
+    },
+    {
+      "archivo": "assets-derived/face/masks/lia/eyeshadow.webp",
+      "origen": "assets-premium/masks/lia/eyeshadow.webp",
+      "sha256_origen": "efe571d251d018d9757a7d430f60b8e60e81937a19be73afbe3d69148a5323c8",
+      "sha256": "e57ca10cc34e721952c4344b52f23f8a0b83749aca81b9ac575d07df6d65c2e3",
+      "ancho": 755,
+      "alto": 195,
+      "bytes": 2376
+    },
+    {
+      "archivo": "assets-derived/face/masks/lia/gloss.webp",
+      "origen": "assets-premium/masks/lia/gloss.webp",
+      "sha256_origen": "7ea3343134d1ba7b1a03cfedc5235dc16f9d6d21292d00839339918bf316d237",
+      "sha256": "77802ba813288a8196fc535f3376356ee5eae16c2d56e85858df1430b55843ff",
+      "ancho": 155,
+      "alto": 140,
+      "bytes": 676
+    },
+    {
+      "archivo": "assets-derived/face/masks/lia/highlighter.webp",
+      "origen": "assets-premium/masks/lia/highlighter.webp",
+      "sha256_origen": "5be2f9560169548860cc3e3dd544ff6bc57967555353bc57530742b9c6c98b48",
+      "sha256": "03c6ea97e2397b44f3e25d35aa25f260c1bafff8d3d2dab16f0864079167126d",
+      "ancho": 710,
+      "alto": 460,
+      "bytes": 2568
+    },
+    {
+      "archivo": "assets-derived/face/masks/lia/lashes-drama.webp",
+      "origen": "assets-premium/masks/lia/lashes-drama.webp",
+      "sha256_origen": "05be12b8970d17300e98282e2be9fa7681bade679ad894122faf43af2e11ba16",
+      "sha256": "ca22dea3143355f3d88ce8b6b598fa01b3f590c87b666c3573aefc50eb26cee3",
+      "ancho": 800,
+      "alto": 130,
+      "bytes": 6082
+    },
+    {
+      "archivo": "assets-derived/face/masks/lia/lashes-natural.webp",
+      "origen": "assets-premium/masks/lia/lashes-natural.webp",
+      "sha256_origen": "f5151eb6d9cf976f52eb154f823f1becc311e8d86b2031b56d273ca116fed9ae",
+      "sha256": "6ea7b1a3e15901fa19eb1484611543ae01a1da2fa97ffcb0d166481ac1e6ecb3",
+      "ancho": 750,
+      "alto": 100,
+      "bytes": 1954
+    },
+    {
+      "archivo": "assets-derived/face/masks/lia/lashes-volume.webp",
+      "origen": "assets-premium/masks/lia/lashes-volume.webp",
+      "sha256_origen": "6ddf615df251f634733f8a905fd43211ec30a64710eda189fdec70e872722548",
+      "sha256": "5ee920c5eb991ed6e78875ab2aefce992da9f020040ef7c24218b02da383d810",
+      "ancho": 780,
+      "alto": 115,
+      "bytes": 3986
+    },
+    {
+      "archivo": "assets-derived/face/masks/lia/lips.webp",
+      "origen": "assets-premium/masks/lia/lips.webp",
+      "sha256_origen": "4cfd15165ced7163aa2b625076972980c03714923b2e9763b5833b8299e42ac8",
+      "sha256": "e49925f06beddef27d595ce1dc298d0ed32503af405b2751ba28ce30ea354d04",
+      "ancho": 285,
+      "alto": 195,
+      "bytes": 1304
+    },
+    {
+      "archivo": "assets-derived/face/masks/nina/blush.webp",
+      "origen": "assets-premium/masks/nina/blush.webp",
+      "sha256_origen": "3a0d0173f697f9d48b0cad20b47e9f80c9f577eeb35815b21b400f3e9d5a9905",
+      "sha256": "844a1e116ae59cc0db126f187b8f1a6c24cb5fdf98a9f7f94b4c1d1303b2f63c",
+      "ancho": 785,
+      "alto": 280,
+      "bytes": 2794
+    },
+    {
+      "archivo": "assets-derived/face/masks/nina/brows.webp",
+      "origen": "assets-premium/masks/nina/brows.webp",
+      "sha256_origen": "e0bb7c34f153b83d46e227ba3307e010ecdf0d584733bd8198b6a275eeb1420d",
+      "sha256": "697b70a2da7168d7364755f0aa5676ee356e75a0730b7fe893308785d86c0d6d",
+      "ancho": 820,
+      "alto": 125,
+      "bytes": 2346
+    },
+    {
+      "archivo": "assets-derived/face/masks/nina/eyeliner-cat.webp",
+      "origen": "assets-premium/masks/nina/eyeliner-cat.webp",
+      "sha256_origen": "e3d10b825f79fb5d1e0cd6e5c2f4c9647db134b0af054ed1456cb437bd6bc638",
+      "sha256": "1f6a033a89a260ddff0dab240940ef8a08e0bbc5bcc329b8507a2ce0a482e53d",
+      "ancho": 820,
+      "alto": 205,
+      "bytes": 3650
+    },
+    {
+      "archivo": "assets-derived/face/masks/nina/eyeliner-smoky.webp",
+      "origen": "assets-premium/masks/nina/eyeliner-smoky.webp",
+      "sha256_origen": "0125f7845763486ea974fd7cdfa17d1a32b6fc72a3ce99a1765db813350e0a44",
+      "sha256": "e75a7f648eaed8a28a18db30f6d05bf2bc8216dcf2a82e479be5d8747960e6c9",
+      "ancho": 810,
+      "alto": 215,
+      "bytes": 2754
+    },
+    {
+      "archivo": "assets-derived/face/masks/nina/eyeliner-wing.webp",
+      "origen": "assets-premium/masks/nina/eyeliner-wing.webp",
+      "sha256_origen": "eee20ba862156b1462a289e377db07121379f995f42b37de5d210ae8c02c496c",
+      "sha256": "73876ef54fed17f6fa572963f13aaf13dd71935c69b9c660a1fda525d93dbdf3",
+      "ancho": 780,
+      "alto": 190,
+      "bytes": 2878
+    },
+    {
+      "archivo": "assets-derived/face/masks/nina/eyeshadow.webp",
+      "origen": "assets-premium/masks/nina/eyeshadow.webp",
+      "sha256_origen": "fb9c654d559c0de7e0803b29ba9d123301e572f754817a9c593283221c9e039a",
+      "sha256": "93e18ae17dcbbe4135ef115ec79c37fee3d02cce2c34819a8363e6239f7ac67a",
+      "ancho": 750,
+      "alto": 200,
+      "bytes": 2322
+    },
+    {
+      "archivo": "assets-derived/face/masks/nina/gloss.webp",
+      "origen": "assets-premium/masks/nina/gloss.webp",
+      "sha256_origen": "95758e95295ea46a687686796940e0a13e0335b66d779d1bbdabab462d018280",
+      "sha256": "d74eb09e2732a48c9789d2e27248521db932dc594480b0384de7f07c3b2ce6e9",
+      "ancho": 160,
+      "alto": 145,
+      "bytes": 716
+    },
+    {
+      "archivo": "assets-derived/face/masks/nina/highlighter.webp",
+      "origen": "assets-premium/masks/nina/highlighter.webp",
+      "sha256_origen": "d7c169812379b8f13a96a4989c03f2bf7c5ea634e3f9ce014ade4cdc4e7d8c61",
+      "sha256": "822b5d2b1972b3ccff6af50fc676cde777adf16f62d19eee2d38d8c1a3568d0d",
+      "ancho": 710,
+      "alto": 455,
+      "bytes": 2504
+    },
+    {
+      "archivo": "assets-derived/face/masks/nina/lashes-drama.webp",
+      "origen": "assets-premium/masks/nina/lashes-drama.webp",
+      "sha256_origen": "01a4e79b5c00917f88d23904a8131411c97c926e27d5194e1583d0546f7068dd",
+      "sha256": "6da65e078a36b7cd364a741dc1a29806cad8cdd7c6c081e6624a68a164f88041",
+      "ancho": 790,
+      "alto": 130,
+      "bytes": 6468
+    },
+    {
+      "archivo": "assets-derived/face/masks/nina/lashes-natural.webp",
+      "origen": "assets-premium/masks/nina/lashes-natural.webp",
+      "sha256_origen": "acd3285f9cef065a90e7edf3fd8f31d61f5461d1bd17717223cf22c40b996491",
+      "sha256": "236b7d47a3f3c40ddfb33ec929d64bcf9373ade0383d60b5f09c6bc3ec8fbd2e",
+      "ancho": 750,
+      "alto": 105,
+      "bytes": 2076
+    },
+    {
+      "archivo": "assets-derived/face/masks/nina/lashes-volume.webp",
+      "origen": "assets-premium/masks/nina/lashes-volume.webp",
+      "sha256_origen": "a9a7b6a9601330f3980c1e8f0ef418704c516c5b833c2ce536d055277d252578",
+      "sha256": "2d8d840229d0ed74b5a19c202aa5f2fd6cac5e02eb4c26992a77902a978cde19",
+      "ancho": 770,
+      "alto": 115,
+      "bytes": 4192
+    },
+    {
+      "archivo": "assets-derived/face/masks/nina/lips.webp",
+      "origen": "assets-premium/masks/nina/lips.webp",
+      "sha256_origen": "595b95965e7be40301ff437933ea2ebb2743f4e46c9e54de01ebd0481e78f3b4",
+      "sha256": "4387321c43d7f4b30d9a028690f61a30f0c1ba1a088bc0eebaae2ad3d643cf4f",
+      "ancho": 295,
+      "alto": 205,
+      "bytes": 1318
+    },
+    {
+      "archivo": "assets-derived/face/masks/sofi/blush.webp",
+      "origen": "assets-premium/masks/sofi/blush.webp",
+      "sha256_origen": "307aec9194a188153eb1e10827cb291e0765796b7f05c23cded12e9ba4e1402b",
+      "sha256": "a75bd2f773bbaedac45ef67a1f1e29db77b3ff2ebf3e696b95a28571226cfee8",
+      "ancho": 785,
+      "alto": 280,
+      "bytes": 2810
+    },
+    {
+      "archivo": "assets-derived/face/masks/sofi/brows.webp",
+      "origen": "assets-premium/masks/sofi/brows.webp",
+      "sha256_origen": "41802af861db272ac846f4c3b74f768496c28a63dbc639650f5768c48af2d6f7",
+      "sha256": "4895b3ec09b601b1b6c31b1efa9f27b64d9ee982a6d938ec4ab6db633af2eab6",
+      "ancho": 820,
+      "alto": 125,
+      "bytes": 2380
+    },
+    {
+      "archivo": "assets-derived/face/masks/sofi/eyeliner-cat.webp",
+      "origen": "assets-premium/masks/sofi/eyeliner-cat.webp",
+      "sha256_origen": "775fd071e16ae68862c413ceb0b7ee4508449c92260cef646b315622e46fc644",
+      "sha256": "f0ec620a9152d726f83a1f2fc93167b3c2f6d1e963acf957806ef195093d99e3",
+      "ancho": 820,
+      "alto": 200,
+      "bytes": 3634
+    },
+    {
+      "archivo": "assets-derived/face/masks/sofi/eyeliner-smoky.webp",
+      "origen": "assets-premium/masks/sofi/eyeliner-smoky.webp",
+      "sha256_origen": "f01556f298328c2fba70a7e004f9c88d138aaf10efb581783ed9ea8a07ee115b",
+      "sha256": "0c5cd000703d6c05353fa65ea5701c0d489a1c407a19e3005155e1a72f24485e",
+      "ancho": 810,
+      "alto": 215,
+      "bytes": 2748
+    },
+    {
+      "archivo": "assets-derived/face/masks/sofi/eyeliner-wing.webp",
+      "origen": "assets-premium/masks/sofi/eyeliner-wing.webp",
+      "sha256_origen": "8b81af63b3b55a42b91904eeaec009fa4cca933a93848325da61a5d30ffa5b9a",
+      "sha256": "9cd4c58b918d7e24359a81fd603739a15331656fe12c8380932ed08f5d0255fa",
+      "ancho": 790,
+      "alto": 190,
+      "bytes": 2936
+    },
+    {
+      "archivo": "assets-derived/face/masks/sofi/eyeshadow.webp",
+      "origen": "assets-premium/masks/sofi/eyeshadow.webp",
+      "sha256_origen": "6442da351e28fa426627a142ee8972eade4417cdea75e39dc9153c59a95167ff",
+      "sha256": "da9361e8f5b5d19410cd821c2692e9ef4c2e73970d9f7b2ca452a35cfe70be0c",
+      "ancho": 750,
+      "alto": 195,
+      "bytes": 2352
+    },
+    {
+      "archivo": "assets-derived/face/masks/sofi/gloss.webp",
+      "origen": "assets-premium/masks/sofi/gloss.webp",
+      "sha256_origen": "aaabd91d8befd63aed1ed74617b703248b28b5978398b40399b5e0edca89d2d6",
+      "sha256": "6c70bdbba0fc6f30727ddd0c87e6282c85bea6a0fbca8f55496398ae81d5ef2c",
+      "ancho": 165,
+      "alto": 145,
+      "bytes": 744
+    },
+    {
+      "archivo": "assets-derived/face/masks/sofi/highlighter.webp",
+      "origen": "assets-premium/masks/sofi/highlighter.webp",
+      "sha256_origen": "1ce211158b6829566c39b8256e444844cb83d56f1d2acd32d21b853c4902068e",
+      "sha256": "8bb46f042387493a1529e0aa1d12bc5978fee9833e97d8e16dbcb4db34f7871e",
+      "ancho": 710,
+      "alto": 460,
+      "bytes": 2516
+    },
+    {
+      "archivo": "assets-derived/face/masks/sofi/lashes-drama.webp",
+      "origen": "assets-premium/masks/sofi/lashes-drama.webp",
+      "sha256_origen": "db40263a668019e3b9dccea29b24cd31b72ff73c2cb9b5519963cc3d6b6fea79",
+      "sha256": "a990d0750d18242563317f4d99bf1d7bc138866e14ef30ee7da7e12a4e4abadb",
+      "ancho": 800,
+      "alto": 130,
+      "bytes": 6160
+    },
+    {
+      "archivo": "assets-derived/face/masks/sofi/lashes-natural.webp",
+      "origen": "assets-premium/masks/sofi/lashes-natural.webp",
+      "sha256_origen": "2eefae79859987d3ccc3b7503f114bc3966ea2b1e993193e87fb27ea1a19aa25",
+      "sha256": "f5d0d80d20cc6380d2f3a50a089f74f40bd783aedf6b2447508196c7613da1cc",
+      "ancho": 750,
+      "alto": 105,
+      "bytes": 1978
+    },
+    {
+      "archivo": "assets-derived/face/masks/sofi/lashes-volume.webp",
+      "origen": "assets-premium/masks/sofi/lashes-volume.webp",
+      "sha256_origen": "a42168138b3cacfedb98d151288bc5953defc47adddb6d441b96f2e515e51e31",
+      "sha256": "f330abb89765e9027cf1d3bde420bdc22e5d48f60fbbb11b085b73eca22246bc",
+      "ancho": 780,
+      "alto": 115,
+      "bytes": 4008
+    },
+    {
+      "archivo": "assets-derived/face/masks/sofi/lips.webp",
+      "origen": "assets-premium/masks/sofi/lips.webp",
+      "sha256_origen": "2df57f815d5ab7f95b4ce82ee3e5af006365b521e7fae9970f5bffdfdcc48d21",
+      "sha256": "9b6a5d7a1c8852c5b27fc0afe56e6ae72b2e6ca071c853a3a3c52d373596c10e",
+      "ancho": 305,
+      "alto": 205,
+      "bytes": 1370
+    },
+    {
+      "archivo": "assets-derived/face/masks/vera/blush.webp",
+      "origen": "assets-premium/masks/vera/blush.webp",
+      "sha256_origen": "0cb3e84f13339289edda2a88ef3a0f52d86e85f0e4c2e26fd8f60920006f72e8",
+      "sha256": "28371443255beab378b6298ce6874622ee50968014980b87588852661372980f",
+      "ancho": 790,
+      "alto": 280,
+      "bytes": 2828
+    },
+    {
+      "archivo": "assets-derived/face/masks/vera/brows.webp",
+      "origen": "assets-premium/masks/vera/brows.webp",
+      "sha256_origen": "4f4e4ffdef5e8f4f9daf24486dd9c20b96878f4705812bf95d13ca74842c4440",
+      "sha256": "d4b47a39e08a49faa71c3efe495e95c97f8d542c97693c01db24fc62bfcff1d6",
+      "ancho": 815,
+      "alto": 130,
+      "bytes": 2422
+    },
+    {
+      "archivo": "assets-derived/face/masks/vera/eyeliner-cat.webp",
+      "origen": "assets-premium/masks/vera/eyeliner-cat.webp",
+      "sha256_origen": "9d206c7b199743168b4beda34b029c8d4a539ce457cc2cb91c20a0690930d435",
+      "sha256": "76b021f5b02f798d5f65c0b75b4d234c02e9b7c448dbfc64cba38e96350ad7a6",
+      "ancho": 810,
+      "alto": 210,
+      "bytes": 3726
+    },
+    {
+      "archivo": "assets-derived/face/masks/vera/eyeliner-smoky.webp",
+      "origen": "assets-premium/masks/vera/eyeliner-smoky.webp",
+      "sha256_origen": "2bf5e09d1a74a96acf100e4fa51db6b155533f8ee1bc438615ce58f456dce1f4",
+      "sha256": "820197f5c651c3ebe87b73711b2aa4cfb26c1d3e3cb90e82591c784ff61d1018",
+      "ancho": 800,
+      "alto": 220,
+      "bytes": 2874
+    },
+    {
+      "archivo": "assets-derived/face/masks/vera/eyeliner-wing.webp",
+      "origen": "assets-premium/masks/vera/eyeliner-wing.webp",
+      "sha256_origen": "cf39892bc62a3321d07ee02d39d83267de8965448208d49332ff4a47e9eee85d",
+      "sha256": "55a6e4b8604f287239d8e65073cde150e31bf40a042635ec732165b107f03124",
+      "ancho": 780,
+      "alto": 200,
+      "bytes": 2986
+    },
+    {
+      "archivo": "assets-derived/face/masks/vera/eyeshadow.webp",
+      "origen": "assets-premium/masks/vera/eyeshadow.webp",
+      "sha256_origen": "2cf761ebfb631548225fc7743d4b30d05fe408d3e22b66d433c0cb2176d6a85b",
+      "sha256": "7aa3937c841ea30b74f34f7c8d9ba1a4215d7acaedba4177d3e425575c8d6080",
+      "ancho": 740,
+      "alto": 205,
+      "bytes": 2340
+    },
+    {
+      "archivo": "assets-derived/face/masks/vera/gloss.webp",
+      "origen": "assets-premium/masks/vera/gloss.webp",
+      "sha256_origen": "e11e6b8b439921e9f8b86d2987d1e93318ff4f020019509f077b107a36c4761e",
+      "sha256": "ca3b02f63f88ef39e8d40d6567e62d9ed101db22116570cc53c5b131c6d05c15",
+      "ancho": 160,
+      "alto": 145,
+      "bytes": 704
+    },
+    {
+      "archivo": "assets-derived/face/masks/vera/highlighter.webp",
+      "origen": "assets-premium/masks/vera/highlighter.webp",
+      "sha256_origen": "c754d8fa69c5466de2f2fb4e6fda732471eed7e015b864a12cbf85d08fb91d83",
+      "sha256": "ed50433a6bb9bb3f85cf668ddd8290f4af7cee80fdab606ce077f0f295254311",
+      "ancho": 710,
+      "alto": 450,
+      "bytes": 2484
+    },
+    {
+      "archivo": "assets-derived/face/masks/vera/lashes-drama.webp",
+      "origen": "assets-premium/masks/vera/lashes-drama.webp",
+      "sha256_origen": "36c11064c6487fd8b29bda9db1410f611012ed705638026d3fb20b7765c67aa2",
+      "sha256": "c53ae8838c0075b297614cb7f03ed083a3966b0de53da0ab1d60ca9a199e8bbc",
+      "ancho": 790,
+      "alto": 140,
+      "bytes": 6026
+    },
+    {
+      "archivo": "assets-derived/face/masks/vera/lashes-natural.webp",
+      "origen": "assets-premium/masks/vera/lashes-natural.webp",
+      "sha256_origen": "ad4965aedb4293dfb8a0fa8594e388ab30597a5420f1d0e58da56f42fb589ae9",
+      "sha256": "b92c33d9d7979c6ac9e6304f12e43f3a3144b91beae89e9854aa65912d9db035",
+      "ancho": 740,
+      "alto": 110,
+      "bytes": 1914
+    },
+    {
+      "archivo": "assets-derived/face/masks/vera/lashes-volume.webp",
+      "origen": "assets-premium/masks/vera/lashes-volume.webp",
+      "sha256_origen": "8163db8fd246d3e4850aef8ca93525b62906af706bb5c5df30c3311287363512",
+      "sha256": "358e4f68bac5c3783da7c5a51c5dc169b1f7a9c2182f80b11b37fc6d6eefdb0f",
+      "ancho": 770,
+      "alto": 125,
+      "bytes": 3880
+    },
+    {
+      "archivo": "assets-derived/face/masks/vera/lips.webp",
+      "origen": "assets-premium/masks/vera/lips.webp",
+      "sha256_origen": "ea79efbc9c8f0657e0e475875933bd0360f6b9333a54f7ea4c5450e4b7f0b3de",
+      "sha256": "decb07acc6655dbe4c88e08a5a936c7ab2e0bd7f7f5eb71cf5c7d6bd199140fb",
+      "ancho": 295,
+      "alto": 200,
+      "bytes": 1344
+    },
+    {
+      "archivo": "assets-derived/hands/characters/lia/body.webp",
+      "origen": "assets-premium/characters/lia/body.webp",
+      "sha256_origen": "f9fe121b93049341b31936441084215ee185a62819c94293eaea98ad65557652",
+      "sha256": "7c9ab7bf15189776bc1db9caf993cab7a849397d9f096b8d4ffcd431ab23f1ba",
+      "ancho": 800,
+      "alto": 880,
+      "bytes": 38466
+    },
+    {
+      "archivo": "assets-derived/hands/characters/lia/hands.webp",
+      "origen": "assets-premium/characters/lia/hands.webp",
+      "sha256_origen": "43fe928560dc0470ce8c497375ecc027080c59900c6667f7de3556db1ad64bc4",
+      "sha256": "57ff5892c1cd68a22f881290150f74d6e64ad7eedf92c020fecef8cfb346ded0",
+      "ancho": 820,
+      "alto": 265,
+      "bytes": 18110
+    },
+    {
+      "archivo": "assets-derived/hands/characters/lia/nails-mask.webp",
+      "origen": "assets-premium/characters/lia/nails-mask.webp",
+      "sha256_origen": "d7c971dcf7ad4f8daf6104938936209681371111aab7b4395c3a123f732fa48c",
+      "sha256": "ca822bab4d57b9089ffd6550dc277b94e15e7687ca6acc7544e1af2799a82057",
+      "ancho": 810,
+      "alto": 115,
+      "bytes": 1296
+    },
+    {
+      "archivo": "assets-derived/hands/characters/nina/body.webp",
+      "origen": "assets-premium/characters/nina/body.webp",
+      "sha256_origen": "1f4f9357d273875f1b6422f68c208bfa00716124316536299810d91d4dce5069",
+      "sha256": "8faed6f94f6f50c5a848b569efb3f52ed7abe0a969567e4aa44daa7892ab7a32",
+      "ancho": 800,
+      "alto": 880,
+      "bytes": 37872
+    },
+    {
+      "archivo": "assets-derived/hands/characters/nina/hands.webp",
+      "origen": "assets-premium/characters/nina/hands.webp",
+      "sha256_origen": "91b117f81457d605ae20b0de5e369b8fd9e3bc27bdf47044de45311ba30d17d1",
+      "sha256": "1edaa4c5d8cc8ff6387bd25403e26892ab71033512ed03d55297ed95b36ec50a",
+      "ancho": 820,
+      "alto": 265,
+      "bytes": 18374
+    },
+    {
+      "archivo": "assets-derived/hands/characters/nina/nails-mask.webp",
+      "origen": "assets-premium/characters/nina/nails-mask.webp",
+      "sha256_origen": "d7c971dcf7ad4f8daf6104938936209681371111aab7b4395c3a123f732fa48c",
+      "sha256": "ca822bab4d57b9089ffd6550dc277b94e15e7687ca6acc7544e1af2799a82057",
+      "ancho": 810,
+      "alto": 115,
+      "bytes": 1296
+    },
+    {
+      "archivo": "assets-derived/hands/characters/sofi/body.webp",
+      "origen": "assets-premium/characters/sofi/body.webp",
+      "sha256_origen": "9b97c006bcd6ee47f74ec72b677958f5ea49ab7fc13734555cd9355c45846b49",
+      "sha256": "514651f8fd7157acc7860acb4310e433ceae989483d4d70a8b97d8d2bf6d3ba8",
+      "ancho": 800,
+      "alto": 880,
+      "bytes": 37528
+    },
+    {
+      "archivo": "assets-derived/hands/characters/sofi/hands.webp",
+      "origen": "assets-premium/characters/sofi/hands.webp",
+      "sha256_origen": "6279f6d9068ce35367635f8ab4110712ccae10b07abf663ed512719380e0a199",
+      "sha256": "de6d90a069caffc607c738337a881fc0e49626febadbfd87f71bc541221e3bb4",
+      "ancho": 820,
+      "alto": 265,
+      "bytes": 18216
+    },
+    {
+      "archivo": "assets-derived/hands/characters/sofi/nails-mask.webp",
+      "origen": "assets-premium/characters/sofi/nails-mask.webp",
+      "sha256_origen": "d7c971dcf7ad4f8daf6104938936209681371111aab7b4395c3a123f732fa48c",
+      "sha256": "ca822bab4d57b9089ffd6550dc277b94e15e7687ca6acc7544e1af2799a82057",
+      "ancho": 810,
+      "alto": 115,
+      "bytes": 1296
+    },
+    {
+      "archivo": "assets-derived/hands/characters/vera/body.webp",
+      "origen": "assets-premium/characters/vera/body.webp",
+      "sha256_origen": "75dec373875c022fa65b2997b4f67751ef84f580b345486345ad8850f3a06b9c",
+      "sha256": "04cca98110a73833005de8e8ed8a7acb6cfdfc206c639b9a6ebf89a4f83978bc",
+      "ancho": 800,
+      "alto": 880,
+      "bytes": 38066
+    },
+    {
+      "archivo": "assets-derived/hands/characters/vera/hands.webp",
+      "origen": "assets-premium/characters/vera/hands.webp",
+      "sha256_origen": "1d26722e33683530d4870ffb240125fb2ec9345591ad863549e155df9d5f808b",
+      "sha256": "6b03f6daea5d6411f875a6943560b11a53627c5c6044a12acb8fb25d08a9b8fe",
+      "ancho": 820,
+      "alto": 265,
+      "bytes": 18110
+    },
+    {
+      "archivo": "assets-derived/hands/characters/vera/nails-mask.webp",
+      "origen": "assets-premium/characters/vera/nails-mask.webp",
+      "sha256_origen": "d7c971dcf7ad4f8daf6104938936209681371111aab7b4395c3a123f732fa48c",
+      "sha256": "ca822bab4d57b9089ffd6550dc277b94e15e7687ca6acc7544e1af2799a82057",
+      "ancho": 810,
+      "alto": 115,
+      "bytes": 1296
+    },
+    {
+      "archivo": "assets-derived/hands/hair/bangs-long/back.webp",
+      "origen": "assets-premium/hair/bangs-long/back.webp",
+      "sha256_origen": "43a27ffcd02f9adda0ecec44789db358ae7b4b0c645c2614461662b29373c6fc",
+      "sha256": "e13d6d8682c59e181e5bab628940eaad08256d39f6e1a5117789d26484a2ed28",
+      "ancho": 1090,
+      "alto": 520,
+      "bytes": 53356
+    },
+    {
+      "archivo": "assets-derived/hands/hair/bangs-long/front.webp",
+      "origen": "assets-premium/hair/bangs-long/front.webp",
+      "sha256_origen": "22a2767e024f73431dab0eab9e96102e1d10197d37445e804f8d8ecec109c610",
+      "sha256": "1c50530a8772c9fdec49edc6273641e3623f27464786b6921ef26ab840e8754e",
+      "ancho": 1090,
+      "alto": 370,
+      "bytes": 14996
+    },
+    {
+      "archivo": "assets-derived/hands/hair/curls-long/back.webp",
+      "origen": "assets-premium/hair/curls-long/back.webp",
+      "sha256_origen": "32a4af891c44cb60ff99acbc53dfd3c2df7422ef1222571676f66fcae719f898",
+      "sha256": "26439eabd3d906e01aa4a78ea3e89c7b3265cd5d3dac0456014a0ce315816f8b",
+      "ancho": 1140,
+      "alto": 635,
+      "bytes": 63024
+    },
+    {
+      "archivo": "assets-derived/hands/hair/curls-long/front.webp",
+      "origen": "assets-premium/hair/curls-long/front.webp",
+      "sha256_origen": "c880bf60ec7c0347b7d96583aab24e260b6bf487b650b58cd82aaadf6266d639",
+      "sha256": "c35dbdbf888bdee53ae1b37fac6a64ac3560602ae4f5390dc4ff91ab909c7ac8",
+      "ancho": 1135,
+      "alto": 505,
+      "bytes": 23470
+    },
+    {
+      "archivo": "assets-derived/hands/hair/half-up/back.webp",
+      "origen": "assets-premium/hair/half-up/back.webp",
+      "sha256_origen": "f32b61685a4c1377ef957a9206eabdbc7ccbbebad1ee298ce28d8030aeb3d409",
+      "sha256": "702151b446c8e0f828fb0547e7132d67ecfea065c18396166fc04a932803b1d9",
+      "ancho": 1070,
+      "alto": 500,
+      "bytes": 33160
+    },
+    {
+      "archivo": "assets-derived/hands/hair/ponytail-high/back.webp",
+      "origen": "assets-premium/hair/ponytail-high/back.webp",
+      "sha256_origen": "9e34fc007a660e694c0bf1af09c51608158873949241e3eadf84657d80def8e2",
+      "sha256": "12f9542e8f30a73afade228e7d0a18aa443c6175920c2cc4c15da246ceb00fdd",
+      "ancho": 945,
+      "alto": 520,
+      "bytes": 71116
+    },
+    {
+      "archivo": "assets-derived/hands/hair/straight-long/back.webp",
+      "origen": "assets-premium/hair/straight-long/back.webp",
+      "sha256_origen": "416282eee510a233b908a446058d3790409bfe02c80935c966115016da7099b8",
+      "sha256": "d9b29128850ec221c0af2c507b7d1d98a395ce11a5a8b8f498bfe03d45716475",
+      "ancho": 1020,
+      "alto": 655,
+      "bytes": 83080
+    },
+    {
+      "archivo": "assets-derived/hands/hair/straight-long/front.webp",
+      "origen": "assets-premium/hair/straight-long/front.webp",
+      "sha256_origen": "e8acc6bc7837bfd723681553e01753aed1abdf87350e31da497aa841913574d8",
+      "sha256": "19e550f6d4478785664bde3533c79ee88eaa13df1eb9d918b562764824bef783",
+      "ancho": 1095,
+      "alto": 370,
+      "bytes": 27918
+    },
+    {
+      "archivo": "assets-derived/hands/hair/waves-long/back.webp",
+      "origen": "assets-premium/hair/waves-long/back.webp",
+      "sha256_origen": "0e61d0e97cdeb50a74ceb2b4fdbe5a1985da56954227fd21cd3bcc802c9de60d",
+      "sha256": "b3e057a39f2351a1bc677d93983ab31590d4bc193417cd484eac826ea887964e",
+      "ancho": 1010,
+      "alto": 440,
+      "bytes": 89612
+    },
+    {
+      "archivo": "assets-derived/hands/hair/waves-long/front.webp",
+      "origen": "assets-premium/hair/waves-long/front.webp",
+      "sha256_origen": "4c53d784797f6d50311445bbe97b1da35619834e34e9e014674864fac816afc0",
+      "sha256": "5fec3fe9a0a58934db4eea27a0e9933d57adad7f8b5c5866e37d593d776f238b",
+      "ancho": 855,
+      "alto": 25,
+      "bytes": 536
+    },
+    {
+      "archivo": "assets-derived/hands/items/bag-baguette-black.webp",
+      "origen": "assets-premium/items/bag-baguette-black.webp",
+      "sha256_origen": "3d455f26888a5d5e409f81ed98c2a85ec0bd17140d178c246363a9e5197ba6a9",
+      "sha256": "32c34f166b98eb877268a3572dfe87478614ac48b9089e909c7226c0835f7bde",
+      "ancho": 320,
+      "alto": 190,
+      "bytes": 20810
+    },
+    {
+      "archivo": "assets-derived/hands/items/bag-baguette-cream.webp",
+      "origen": "assets-premium/items/bag-baguette-cream.webp",
+      "sha256_origen": "7b785dacdf7b770a7ee6e2eb7740b8e39d31735ce99ea35f35832870279a617f",
+      "sha256": "fb9b7d3fa15fe0ca12fa54fa1864e1be0d170a9e2f76c53ac2ed256173ee7326",
+      "ancho": 320,
+      "alto": 190,
+      "bytes": 18670
+    },
+    {
+      "archivo": "assets-derived/hands/items/bag-baguette-pink.webp",
+      "origen": "assets-premium/items/bag-baguette-pink.webp",
+      "sha256_origen": "34cfc85bdc6661c930f7df9cc325a027e6d76eac87817a2d6027aab354c85c80",
+      "sha256": "9d25cac5beb4dcaaa25374bc42d873db8748a540be413d47c5e76cd464b2439a",
+      "ancho": 320,
+      "alto": 190,
+      "bytes": 22860
+    },
+    {
+      "archivo": "assets-derived/hands/items/bag-heart-chrome.webp",
+      "origen": "assets-premium/items/bag-heart-chrome.webp",
+      "sha256_origen": "32bf602a86389b78496e36114d9380ba6e042a920bf02d1932e114e9d068601e",
+      "sha256": "e8ed6c772ca936748fb4b804cae2ceb8adeb000a1804f9010c0092032d775464",
+      "ancho": 325,
+      "alto": 215,
+      "bytes": 19332
+    },
+    {
+      "archivo": "assets-derived/hands/items/bag-tote-glitter.webp",
+      "origen": "assets-premium/items/bag-tote-glitter.webp",
+      "sha256_origen": "a2ab2000649c62d14ab0864ebeada2e9e3bf3da64ba8365b9b23c3a92c14bf1a",
+      "sha256": "2b8d4ae77af91ab91124e4715ecfdc3b48d8e2a32c522c29f82630154a40ef53",
+      "ancho": 355,
+      "alto": 250,
+      "bytes": 47352
+    },
+    {
+      "archivo": "assets-derived/hands/items/belt-brown-gold.webp",
+      "origen": "assets-premium/items/belt-brown-gold.webp",
+      "sha256_origen": "3b2eacd1b034158e117679f178b7a8daefb5c002f6b9ce5045c7c203d4d6b97a",
+      "sha256": "e1de7468daa33ebd8e69422d322cea1157ad5ffd7563cc17920a0e9d3e5d5dec",
+      "ancho": 480,
+      "alto": 110,
+      "bytes": 6952
+    },
+    {
+      "archivo": "assets-derived/hands/items/belt-studded.webp",
+      "origen": "assets-premium/items/belt-studded.webp",
+      "sha256_origen": "cf9ec2c4b2bb5f87b2a9fc780a0a90529e55965c430702a485427fb1123d50c3",
+      "sha256": "7ed25261cbbb58c8c348e3fb12d753ed25e559c12beff18674d529cc5990d582",
+      "ancho": 480,
+      "alto": 110,
+      "bytes": 7330
+    },
+    {
+      "archivo": "assets-derived/hands/items/bracelet-bangles.webp",
+      "origen": "assets-premium/items/bracelet-bangles.webp",
+      "sha256_origen": "cd59030e4da7b594c2763554217fd58f1ca737d6c7560dcd9ae74f7433bba094",
+      "sha256": "507e36f2a3ac880087a976b8e4e66e31f9ed2ef7b81e9aff316e6eb527edfc55",
+      "ancho": 815,
+      "alto": 90,
+      "bytes": 5854
+    },
+    {
+      "archivo": "assets-derived/hands/items/bracelet-studded.webp",
+      "origen": "assets-premium/items/bracelet-studded.webp",
+      "sha256_origen": "a45a0e2839812ab05d3df0a933ffc35f18e3acdc3b000e029eec878735b71a9c",
+      "sha256": "456204b7b3731b2d1c625ee5e4eb7cc43317d8544de65b5ac1f22e5785d38d5e",
+      "ancho": 820,
+      "alto": 75,
+      "bytes": 2868
+    },
+    {
+      "archivo": "assets-derived/hands/items/dress-babydoll.webp",
+      "origen": "assets-premium/items/dress-babydoll.webp",
+      "sha256_origen": "82956b1aa6ed665fd983e0b4b24cf39342fe1d98fe5b18fd96229be903e60d94",
+      "sha256": "eca6e567bc0cbe73cf66804881396a57bd2c77992ede08b9fd3ed1ed929b5719",
+      "ancho": 810,
+      "alto": 710,
+      "bytes": 89390
+    },
+    {
+      "archivo": "assets-derived/hands/items/dress-glitter-mini.webp",
+      "origen": "assets-premium/items/dress-glitter-mini.webp",
+      "sha256_origen": "b545a832f0384b2d99a4f83cc0bb4d6c087f9b1d7b4cb08e2b5992d3aada4edd",
+      "sha256": "a45e747f4120e97775db7dae61d8c99408f13ffb4a7352634d933b64ccdc387f",
+      "ancho": 780,
+      "alto": 620,
+      "bytes": 129526
+    },
+    {
+      "archivo": "assets-derived/hands/items/dress-slip-satin.webp",
+      "origen": "assets-premium/items/dress-slip-satin.webp",
+      "sha256_origen": "83cf866e571f225908f8233be554a5558afddbf431a5902eca3521bbc4ad1572",
+      "sha256": "02815e785469ebaba4451ba9004ea542fd48c621c50842aae6fa18de465c41ea",
+      "ancho": 700,
+      "alto": 700,
+      "bytes": 64364
+    },
+    {
+      "archivo": "assets-derived/hands/items/dress-star-bodycon.webp",
+      "origen": "assets-premium/items/dress-star-bodycon.webp",
+      "sha256_origen": "9353b03c67ec72502c9ed48cc62b2ad3fbd4152ea92281afca99e6e7970cfefa",
+      "sha256": "e227ee8780e632537493f17fb9d92d21c41cf02bd104a0a70b520edd6c936be0",
+      "ancho": 535,
+      "alto": 560,
+      "bytes": 63626
+    },
+    {
+      "archivo": "assets-derived/hands/items/jacket-bomber-lilac.webp",
+      "origen": "assets-premium/items/jacket-bomber-lilac.webp",
+      "sha256_origen": "713424d9507131a8fe807d9b06a2c4856a13e64f2f3e27a881950c72a46e60c6",
+      "sha256": "dc6b6751090818b2fca8320916df84a79f6057a78264d46988f50ae3f87abff0",
+      "ancho": 860,
+      "alto": 320,
+      "bytes": 18086
+    },
+    {
+      "archivo": "assets-derived/hands/items/jacket-denim.webp",
+      "origen": "assets-premium/items/jacket-denim.webp",
+      "sha256_origen": "2ee47101091fab6b331aaa980115823778c1e5369d35ac3aab02ec4392c1b970",
+      "sha256": "eeaa69cba5a821e6a5567a205bc36b93100f9744b0b2afc37bac6ae23b127794",
+      "ancho": 825,
+      "alto": 320,
+      "bytes": 22634
+    },
+    {
+      "archivo": "assets-derived/hands/items/jacket-fur-black.webp",
+      "origen": "assets-premium/items/jacket-fur-black.webp",
+      "sha256_origen": "68dc83d935070ec658a73242d27db1924d0164d7ad11a84af6f4823c4eabf24b",
+      "sha256": "bf21b58f152023589e2d1897d4806823f0b5a16dfd1f76497c1b20d62d54bf9a",
+      "ancho": 845,
+      "alto": 320,
+      "bytes": 24554
+    },
+    {
+      "archivo": "assets-derived/hands/items/jacket-fur-pink.webp",
+      "origen": "assets-premium/items/jacket-fur-pink.webp",
+      "sha256_origen": "c92171f6d166f1dfe85720ec3f89ac7d0aca6491ccf517cd25762b38cb8ce107",
+      "sha256": "bbb64ebfe2cd6032d1cc3db6c38ca936114e4276e9fd413b1cc3f6ee164c7907",
+      "ancho": 845,
+      "alto": 320,
+      "bytes": 30822
+    },
+    {
+      "archivo": "assets-derived/hands/items/jacket-moto.webp",
+      "origen": "assets-premium/items/jacket-moto.webp",
+      "sha256_origen": "b05202c6742525772b966763b892355553e8029c86291e2806fef08dd83c852f",
+      "sha256": "10ecacb96ea86114f3c9c4a2c13a7282f5be937ea387e48ee017c97c41a3c851",
+      "ancho": 835,
+      "alto": 320,
+      "bytes": 13640
+    },
+    {
+      "archivo": "assets-derived/hands/items/pants-cargo-black.webp",
+      "origen": "assets-premium/items/pants-cargo-black.webp",
+      "sha256_origen": "c56fc8bef4ce301cc4115ee6747db65e6cf3b5bc4c23a73846a945cb39dd38e1",
+      "sha256": "7a910f876ab289bda563d461b994ac314ab29672d58dd3400f207bf51e9c7a21",
+      "ancho": 640,
+      "alto": 760,
+      "bytes": 74366
+    },
+    {
+      "archivo": "assets-derived/hands/items/pants-cargo-denim.webp",
+      "origen": "assets-premium/items/pants-cargo-denim.webp",
+      "sha256_origen": "120e734c13bdde4637344f21fce47cc12343a82d1054f845d71c080fff1fa549",
+      "sha256": "5b1c2db481ee9596e7ca94255a83ebb643ce35164c2c28d3d55dd81b540cdf89",
+      "ancho": 640,
+      "alto": 760,
+      "bytes": 80250
+    },
+    {
+      "archivo": "assets-derived/hands/items/pants-flare-pink.webp",
+      "origen": "assets-premium/items/pants-flare-pink.webp",
+      "sha256_origen": "8ee7dfd775f70c49c72ed5c963b6433c5addf1a106a6f80e8722bd76d8f6cca9",
+      "sha256": "ce1e822903719be4be0bd3adf50b217a99e7cd6e714cf57c19ed63f292586388",
+      "ancho": 645,
+      "alto": 760,
+      "bytes": 52948
+    },
+    {
+      "archivo": "assets-derived/hands/items/pants-skinny-leather.webp",
+      "origen": "assets-premium/items/pants-skinny-leather.webp",
+      "sha256_origen": "6adaa9e8e3c29fbaa22c639c910dfc253abcd2294fc7ad7b03f640ea6acbaf29",
+      "sha256": "84f4f4a5ee6cb49c8d2463f7a187e4a6afc3cc0dac397d7cb5b9f06501d6772d",
+      "ancho": 480,
+      "alto": 755,
+      "bytes": 43318
+    },
+    {
+      "archivo": "assets-derived/hands/items/pants-straight-light.webp",
+      "origen": "assets-premium/items/pants-straight-light.webp",
+      "sha256_origen": "36e9d9626b281b757ad32e92c0b845b6b448f46e84849ca1d25d2cd4f97bdb73",
+      "sha256": "6e8a705bf5bc5b8ac261f5bc3d0e2bc771b8230c50aad4365dd1052e6cd72121",
+      "ancho": 510,
+      "alto": 755,
+      "bytes": 65936
+    },
+    {
+      "archivo": "assets-derived/hands/items/skirt-denim-mini.webp",
+      "origen": "assets-premium/items/skirt-denim-mini.webp",
+      "sha256_origen": "73f0e633fb08b97790097427c958f29ffa0f4e6451db9f521aecd3ded0411df5",
+      "sha256": "15d3fede829e0f6b7cc6def39060abdcda1ff226c66d59942cfdb49f443033bd",
+      "ancho": 550,
+      "alto": 335,
+      "bytes": 52162
+    },
+    {
+      "archivo": "assets-derived/hands/items/skirt-olive-utility.webp",
+      "origen": "assets-premium/items/skirt-olive-utility.webp",
+      "sha256_origen": "5eede74914a5ae807521637686004aa5d1632e1617bde9af4e78258d9a227eef",
+      "sha256": "37440a7c97ff2b65b2dc22f9c9d8e8d3f3b02b8b56ebc7d51073c3e8d87726e6",
+      "ancho": 540,
+      "alto": 335,
+      "bytes": 44124
+    },
+    {
+      "archivo": "assets-derived/hands/items/skirt-plaid.webp",
+      "origen": "assets-premium/items/skirt-plaid.webp",
+      "sha256_origen": "e35ab243be20a56397a59f9daea78e3baa9af661852a7d5d78f74c0c2382495e",
+      "sha256": "3c9f3ab99dcceb0767bad65ffffe8e845cdbb5753628be5eac6effb7cd845c79",
+      "ancho": 610,
+      "alto": 360,
+      "bytes": 56652
+    },
+    {
+      "archivo": "assets-derived/hands/items/skirt-pleated-pink.webp",
+      "origen": "assets-premium/items/skirt-pleated-pink.webp",
+      "sha256_origen": "8231f0238602d49f792f0db08142c6516c948e448d9e13fc450c22abdc116b38",
+      "sha256": "b6be0f75040d6b9295ec850c1fd84b822e8a42bb6723bed108f61edbc8a7e426",
+      "ancho": 590,
+      "alto": 350,
+      "bytes": 68798
+    },
+    {
+      "archivo": "assets-derived/hands/items/top-knit-long.webp",
+      "origen": "assets-premium/items/top-knit-long.webp",
+      "sha256_origen": "b3794bb18ce4a62e13e6643f622d2a5585ede7aecf95875bfb1ea06ab002c064",
+      "sha256": "e837ac1c9ad9d0b47099b0c058f514cf33d2ae5b66f9ac74b6b91ae76a0b5c66",
+      "ancho": 800,
+      "alto": 350,
+      "bytes": 19712
+    },
+    {
+      "archivo": "assets-derived/hands/items/variants/dress-babydoll/belt-brown-gold.webp",
+      "origen": "assets-premium/items/variants/dress-babydoll/belt-brown-gold.webp",
+      "sha256_origen": "9b62797c17cc8fcb5df89c9779c1d45d99d349d793d8d39558abcc7b3c552819",
+      "sha256": "bfbf36e2c45e902906b562e8cf0f8ee63ef46f116fd8cdbdd77c70da6996e065",
+      "ancho": 570,
+      "alto": 110,
+      "bytes": 8090
+    },
+    {
+      "archivo": "assets-derived/hands/items/variants/dress-babydoll/belt-studded.webp",
+      "origen": "assets-premium/items/variants/dress-babydoll/belt-studded.webp",
+      "sha256_origen": "e52c4db5d1675bc7a9382d5454d6cb107b5b323acb8c3d444bce254ddbe05482",
+      "sha256": "f06dd82ec73970837dc861fe4f32c418c5614245c3ecdd8d5db50d2d9a8a96ef",
+      "ancho": 570,
+      "alto": 110,
+      "bytes": 8710
+    },
+    {
+      "archivo": "assets-derived/hands/nail-designs/chrome.webp",
+      "origen": "assets-premium/nail-designs/chrome.webp",
+      "sha256_origen": "b7c9e8d18aad107d0d2a784ffe3452696f9b7c1a3f8ca43cc77cac7b302dce83",
+      "sha256": "03dda88e356d62883511379efc2261aa512c9118aa3d28c08c69ee0a5702af02",
+      "ancho": 805,
+      "alto": 115,
+      "bytes": 2874
+    },
+    {
+      "archivo": "assets-derived/hands/nail-designs/french.webp",
+      "origen": "assets-premium/nail-designs/french.webp",
+      "sha256_origen": "e90ea2a78aed06a5ad96c3e06035ce6bfb88bb62a4d85259d237c2368ea7a4d8",
+      "sha256": "8e561e963e4f261d9e8964b3c24cacdc51fffc0ac9b273928bafbdd8c8591bcf",
+      "ancho": 805,
+      "alto": 115,
+      "bytes": 2438
+    },
+    {
+      "archivo": "assets-derived/hands/nail-designs/glitter.webp",
+      "origen": "assets-premium/nail-designs/glitter.webp",
+      "sha256_origen": "7176b88b82ca33eaedba132d3ef7e60ef740f8a248c2d723b9e350af15acb324",
+      "sha256": "747aa07f3963e946d829d4b0540bde09c0a674c715269740a892ecc6d1e6c07a",
+      "ancho": 805,
+      "alto": 115,
+      "bytes": 3906
+    },
+    {
+      "archivo": "assets-derived/hands/nail-designs/hearts.webp",
+      "origen": "assets-premium/nail-designs/hearts.webp",
+      "sha256_origen": "ebda19c78705f67277b4c660819833386cab6430823c4e9758d7994dc374cd7d",
+      "sha256": "ce2fceb4c5127a11e031fe6c734adc030139cc445afed9afb2c1e79830c826ec",
+      "ancho": 805,
+      "alto": 115,
+      "bytes": 3174
+    },
+    {
+      "archivo": "assets-derived/hands/nail-designs/leopard.webp",
+      "origen": "assets-premium/nail-designs/leopard.webp",
+      "sha256_origen": "1f640370ca956b8dc5084394b3c048e3fb70af6224e96468fe3315a4a92af935",
+      "sha256": "83d46c473a2a7fe4b3fd1da02afe5e3170524a610c8f98e60d116f49cb3df907",
+      "ancho": 805,
+      "alto": 115,
+      "bytes": 3968
+    },
+    {
+      "archivo": "assets-derived/hands/nail-designs/stars.webp",
+      "origen": "assets-premium/nail-designs/stars.webp",
+      "sha256_origen": "d32ce82dc3b879c05e4c790d96513f862e341eb704d65a67960d2a9190c88991",
+      "sha256": "9da6f947c5d0e615bfe7f8fdb738265ae48444e5ade7f110e209e6e44d141dca",
+      "ancho": 805,
+      "alto": 115,
+      "bytes": 2964
+    },
+    {
+      "archivo": "assets-derived/m/characters/lia/body.webp",
+      "origen": "assets-premium/characters/lia/body.webp",
+      "sha256_origen": "f9fe121b93049341b31936441084215ee185a62819c94293eaea98ad65557652",
+      "sha256": "67cc8b212f370d1ad4844ee2a8b00875a13eb302824962714757493be93d3ee0",
+      "ancho": 320,
+      "alto": 1096,
+      "bytes": 51782
+    },
+    {
+      "archivo": "assets-derived/m/characters/lia/hands.webp",
+      "origen": "assets-premium/characters/lia/hands.webp",
+      "sha256_origen": "43fe928560dc0470ce8c497375ecc027080c59900c6667f7de3556db1ad64bc4",
+      "sha256": "e1a6fde9cc0bdf7e41f0dea0d981179b71b9a13e0a2e8f68ab4aa6a7f0a72f87",
+      "ancho": 336,
+      "alto": 106,
+      "bytes": 5926
+    },
+    {
+      "archivo": "assets-derived/m/characters/lia/head.webp",
+      "origen": "assets-premium/characters/lia/head.webp",
+      "sha256_origen": "e76cdec711e53cb0f9b400141e5b89cb93077afdf60e1f9f244b14defaa0dbc2",
+      "sha256": "c2a69f7a3825a0b3ea1cf0d9e0b032e2c423eefa0bde89abbd8ebf0be7443425",
+      "ancho": 380,
+      "alto": 434,
+      "bytes": 25102
+    },
+    {
+      "archivo": "assets-derived/m/characters/lia/nails-mask.webp",
+      "origen": "assets-premium/characters/lia/nails-mask.webp",
+      "sha256_origen": "d7c971dcf7ad4f8daf6104938936209681371111aab7b4395c3a123f732fa48c",
+      "sha256": "efce0dfd16207b55b55fd4abe7639a9b476bfaf87527340ad23171a1873a47b4",
+      "ancho": 328,
+      "alto": 46,
+      "bytes": 648
+    },
+    {
+      "archivo": "assets-derived/m/characters/nina/body.webp",
+      "origen": "assets-premium/characters/nina/body.webp",
+      "sha256_origen": "1f4f9357d273875f1b6422f68c208bfa00716124316536299810d91d4dce5069",
+      "sha256": "5eae1cfd903400de120d5d7ab82bd1b5e26e41054e73e7e65b3f023ebf526fa6",
+      "ancho": 320,
+      "alto": 1096,
+      "bytes": 51916
+    },
+    {
+      "archivo": "assets-derived/m/characters/nina/hands.webp",
+      "origen": "assets-premium/characters/nina/hands.webp",
+      "sha256_origen": "91b117f81457d605ae20b0de5e369b8fd9e3bc27bdf47044de45311ba30d17d1",
+      "sha256": "c230e2f0d4479215d693c9198f03d26c725ab1f56b453327fca9a0871a57987c",
+      "ancho": 336,
+      "alto": 106,
+      "bytes": 6058
+    },
+    {
+      "archivo": "assets-derived/m/characters/nina/head.webp",
+      "origen": "assets-premium/characters/nina/head.webp",
+      "sha256_origen": "486d5aecd4ad842448cd1faceb46dfc50f7c6c0a95e6667a72705faa13481f96",
+      "sha256": "34dfa29fcbea62ded8fc1a51c3bc18bb15930622b6f1063a6404dbe82c1c22d1",
+      "ancho": 380,
+      "alto": 434,
+      "bytes": 24652
+    },
+    {
+      "archivo": "assets-derived/m/characters/nina/nails-mask.webp",
+      "origen": "assets-premium/characters/nina/nails-mask.webp",
+      "sha256_origen": "d7c971dcf7ad4f8daf6104938936209681371111aab7b4395c3a123f732fa48c",
+      "sha256": "efce0dfd16207b55b55fd4abe7639a9b476bfaf87527340ad23171a1873a47b4",
+      "ancho": 328,
+      "alto": 46,
+      "bytes": 648
+    },
+    {
+      "archivo": "assets-derived/m/characters/sofi/body.webp",
+      "origen": "assets-premium/characters/sofi/body.webp",
+      "sha256_origen": "9b97c006bcd6ee47f74ec72b677958f5ea49ab7fc13734555cd9355c45846b49",
+      "sha256": "fa11a241d893f0b0e2258e8f3515d283701b834234d24de6d6457c98846887ae",
+      "ancho": 320,
+      "alto": 1096,
+      "bytes": 48602
+    },
+    {
+      "archivo": "assets-derived/m/characters/sofi/hands.webp",
+      "origen": "assets-premium/characters/sofi/hands.webp",
+      "sha256_origen": "6279f6d9068ce35367635f8ab4110712ccae10b07abf663ed512719380e0a199",
+      "sha256": "59612f53d5dc7a84cfd1fe34d0beea87b8a2f2dcfee61dbdd543612fd9243436",
+      "ancho": 336,
+      "alto": 106,
+      "bytes": 5832
+    },
+    {
+      "archivo": "assets-derived/m/characters/sofi/head.webp",
+      "origen": "assets-premium/characters/sofi/head.webp",
+      "sha256_origen": "9a9f419527d958389b0a6adab579aef571a954671b14a148983098f740571f28",
+      "sha256": "ed8e5057c4f3313045dfe638d4ab52196cc658a357b5f6caa38c39767192449e",
+      "ancho": 380,
+      "alto": 434,
+      "bytes": 23316
+    },
+    {
+      "archivo": "assets-derived/m/characters/sofi/nails-mask.webp",
+      "origen": "assets-premium/characters/sofi/nails-mask.webp",
+      "sha256_origen": "d7c971dcf7ad4f8daf6104938936209681371111aab7b4395c3a123f732fa48c",
+      "sha256": "efce0dfd16207b55b55fd4abe7639a9b476bfaf87527340ad23171a1873a47b4",
+      "ancho": 328,
+      "alto": 46,
+      "bytes": 648
+    },
+    {
+      "archivo": "assets-derived/m/characters/vera/body.webp",
+      "origen": "assets-premium/characters/vera/body.webp",
+      "sha256_origen": "75dec373875c022fa65b2997b4f67751ef84f580b345486345ad8850f3a06b9c",
+      "sha256": "ee74ef386b293b82258799375903f7e7229cb8d4bf5f4c8b4fd516197b4a6ae2",
+      "ancho": 320,
+      "alto": 1096,
+      "bytes": 51908
+    },
+    {
+      "archivo": "assets-derived/m/characters/vera/hands.webp",
+      "origen": "assets-premium/characters/vera/hands.webp",
+      "sha256_origen": "1d26722e33683530d4870ffb240125fb2ec9345591ad863549e155df9d5f808b",
+      "sha256": "38de0df6f72627a7a2bc4d23972cf600f168f04c8f6ed74bf6d7c7d85f5cad73",
+      "ancho": 336,
+      "alto": 106,
+      "bytes": 6026
+    },
+    {
+      "archivo": "assets-derived/m/characters/vera/head.webp",
+      "origen": "assets-premium/characters/vera/head.webp",
+      "sha256_origen": "9cb483e50d91bd19a5cb3afc0c1b8d4e827c26e4dbdc4a1e3a230ef52a316624",
+      "sha256": "eb6ee40488177ac1b75e70ce7bf4b1a4bec8ce6fc2c599d7312e848dfc9cc8ee",
+      "ancho": 380,
+      "alto": 434,
+      "bytes": 24934
+    },
+    {
+      "archivo": "assets-derived/m/characters/vera/nails-mask.webp",
+      "origen": "assets-premium/characters/vera/nails-mask.webp",
+      "sha256_origen": "d7c971dcf7ad4f8daf6104938936209681371111aab7b4395c3a123f732fa48c",
+      "sha256": "efce0dfd16207b55b55fd4abe7639a9b476bfaf87527340ad23171a1873a47b4",
+      "ancho": 328,
+      "alto": 46,
+      "bytes": 648
+    },
+    {
+      "archivo": "assets-derived/m/hair/bangs-long/back.webp",
+      "origen": "assets-premium/hair/bangs-long/back.webp",
+      "sha256_origen": "43a27ffcd02f9adda0ecec44789db358ae7b4b0c645c2614461662b29373c6fc",
+      "sha256": "854d89959c7e52a4fcb44defeffec1eb479f467ef7aa9b929c0444bb71999aa9",
+      "ancho": 552,
+      "alto": 974,
+      "bytes": 61020
+    },
+    {
+      "archivo": "assets-derived/m/hair/bangs-long/front.webp",
+      "origen": "assets-premium/hair/bangs-long/front.webp",
+      "sha256_origen": "22a2767e024f73431dab0eab9e96102e1d10197d37445e804f8d8ecec109c610",
+      "sha256": "3343af236b4cb3e5961ffc5626c791ed7cf475d7e15cc1f7e995cadbf22e9d6e",
+      "ancho": 552,
+      "alto": 916,
+      "bytes": 61448
+    },
+    {
+      "archivo": "assets-derived/m/hair/bob/back.webp",
+      "origen": "assets-premium/hair/bob/back.webp",
+      "sha256_origen": "3637bc41a0b8b8f2f4af0acb066d5b2dd60583f04d6cd756faf6607105c49856",
+      "sha256": "c03f8a59d6c466ce2ef964b4806e6c66f299bf0512852ed15d22e0b4879626cb",
+      "ancho": 520,
+      "alto": 570,
+      "bytes": 52672
+    },
+    {
+      "archivo": "assets-derived/m/hair/bob/front.webp",
+      "origen": "assets-premium/hair/bob/front.webp",
+      "sha256_origen": "0d173c03bf2fb7bee41bec2ecac30c1fce4ca52b2626305fb2a302c213ec79fb",
+      "sha256": "903d56883d7effd592f74bf171d0836f16d84da36c163398085e9cdd645641cd",
+      "ancho": 528,
+      "alto": 542,
+      "bytes": 52972
+    },
+    {
+      "archivo": "assets-derived/m/hair/braids-twin/back.webp",
+      "origen": "assets-premium/hair/braids-twin/back.webp",
+      "sha256_origen": "b1b3225ca92071a8780ec1f3426713e302bc6822fe35da0ce3f85f1d5e53d90b",
+      "sha256": "96acc6ff01b47138cafe8976b602efbbe473ca99e955f0a11bb05f942a9e4b8d",
+      "ancho": 464,
+      "alto": 408,
+      "bytes": 39832
+    },
+    {
+      "archivo": "assets-derived/m/hair/braids-twin/front.webp",
+      "origen": "assets-premium/hair/braids-twin/front.webp",
+      "sha256_origen": "25bf42da4cb358dcd584c11b5ad4c4fc15d10946c8e24337aeb7adb4338fa53c",
+      "sha256": "b5477e5a5c7b43759f712df726fbeaecd072c8c8aee5478d5343fc61f6675d60",
+      "ancho": 480,
+      "alto": 756,
+      "bytes": 62720
+    },
+    {
+      "archivo": "assets-derived/m/hair/curls-long/back.webp",
+      "origen": "assets-premium/hair/curls-long/back.webp",
+      "sha256_origen": "32a4af891c44cb60ff99acbc53dfd3c2df7422ef1222571676f66fcae719f898",
+      "sha256": "14bc0b1a27a6e9defa9dc54e4d862891b09c6dee6b1f1ff80bab49e1f2beb46c",
+      "ancho": 592,
+      "alto": 1026,
+      "bytes": 103686
+    },
+    {
+      "archivo": "assets-derived/m/hair/curls-long/front.webp",
+      "origen": "assets-premium/hair/curls-long/front.webp",
+      "sha256_origen": "c880bf60ec7c0347b7d96583aab24e260b6bf487b650b58cd82aaadf6266d639",
+      "sha256": "99e3d767af4884df28c6bca6b1bc414a4f67d4d92314db8e188829335968d319",
+      "ancho": 588,
+      "alto": 970,
+      "bytes": 77116
+    },
+    {
+      "archivo": "assets-derived/m/hair/half-up/back.webp",
+      "origen": "assets-premium/hair/half-up/back.webp",
+      "sha256_origen": "f32b61685a4c1377ef957a9206eabdbc7ccbbebad1ee298ce28d8030aeb3d409",
+      "sha256": "f81d17b32707f816355075eb4df79dc1b2e846130c55393a36140ff9434ec08c",
+      "ancho": 536,
+      "alto": 962,
+      "bytes": 53622
+    },
+    {
+      "archivo": "assets-derived/m/hair/half-up/front.webp",
+      "origen": "assets-premium/hair/half-up/front.webp",
+      "sha256_origen": "023777af8fba9e223c749fabb2f47369e030ff995899f1405bea6c7a48a6b177",
+      "sha256": "b7985408020324d29968a921aeb6b591fe090f2355f18b792fb6380c7136c522",
+      "ancho": 520,
+      "alto": 514,
+      "bytes": 29608
+    },
+    {
+      "archivo": "assets-derived/m/hair/ponytail-high/back.webp",
+      "origen": "assets-premium/hair/ponytail-high/back.webp",
+      "sha256_origen": "9e34fc007a660e694c0bf1af09c51608158873949241e3eadf84657d80def8e2",
+      "sha256": "c9b49ef50a791f34c1b6119b087a5d88020d15dfdbfd179fd2adee6f648e73aa",
+      "ancho": 436,
+      "alto": 1072,
+      "bytes": 84286
+    },
+    {
+      "archivo": "assets-derived/m/hair/ponytail-high/front.webp",
+      "origen": "assets-premium/hair/ponytail-high/front.webp",
+      "sha256_origen": "ea6fb0080a97576fa47c029147eb9807848e74e314d7d615d929ebd2dc6180de",
+      "sha256": "2ae6a0d19013e4d2cef1caee4ef9e4a3db23ecdc80d94f15521682b7ad8b47df",
+      "ancho": 460,
+      "alto": 558,
+      "bytes": 49200
+    },
+    {
+      "archivo": "assets-derived/m/hair/sleek-bun/front.webp",
+      "origen": "assets-premium/hair/sleek-bun/front.webp",
+      "sha256_origen": "c19750810f6ba87c205c42776131abb8d09263962650b3b477ac23aa71fbacaf",
+      "sha256": "b02dfe0b2d61f326f418178c4ef3a9fac1d0ac59f8bd1f2b5b236c5bbdab5dc8",
+      "ancho": 488,
+      "alto": 428,
+      "bytes": 22466
+    },
+    {
+      "archivo": "assets-derived/m/hair/space-buns/back.webp",
+      "origen": "assets-premium/hair/space-buns/back.webp",
+      "sha256_origen": "fcf3520c90d9f447a269979ca4eb53d1508362b223ed877d620d72a2083dd92b",
+      "sha256": "a811b9dfe68ab6f3bc429934c1455c49516a48a2c52b830f966a0789e52cf56f",
+      "ancho": 552,
+      "alto": 486,
+      "bytes": 43654
+    },
+    {
+      "archivo": "assets-derived/m/hair/space-buns/front.webp",
+      "origen": "assets-premium/hair/space-buns/front.webp",
+      "sha256_origen": "4661b2c6352cf3797b63cb94f27991637e22112fb81233a2ec75c636494566a0",
+      "sha256": "96dfc192f5c78b3c6e72f56c2566fee23b93f221e015a4e09efafa802ac24710",
+      "ancho": 552,
+      "alto": 304,
+      "bytes": 32998
+    },
+    {
+      "archivo": "assets-derived/m/hair/straight-long/back.webp",
+      "origen": "assets-premium/hair/straight-long/back.webp",
+      "sha256_origen": "416282eee510a233b908a446058d3790409bfe02c80935c966115016da7099b8",
+      "sha256": "f150e40662f10d006f4c8a3cc65b8ea190e6d6a720522a14a644fb80a4f34e39",
+      "ancho": 496,
+      "alto": 1028,
+      "bytes": 83742
+    },
+    {
+      "archivo": "assets-derived/m/hair/straight-long/front.webp",
+      "origen": "assets-premium/hair/straight-long/front.webp",
+      "sha256_origen": "e8acc6bc7837bfd723681553e01753aed1abdf87350e31da497aa841913574d8",
+      "sha256": "fc79be59fcdda06271a8b4ec356f7fba253622ebdb911a90db612fb5d77c36b9",
+      "ancho": 556,
+      "alto": 910,
+      "bytes": 84960
+    },
+    {
+      "archivo": "assets-derived/m/hair/waves-long/back.webp",
+      "origen": "assets-premium/hair/waves-long/back.webp",
+      "sha256_origen": "0e61d0e97cdeb50a74ceb2b4fdbe5a1985da56954227fd21cd3bcc802c9de60d",
+      "sha256": "76dfbb283b3546ed38936ed87d12396d663719c0af2ebfacf9f2b37a54246f2e",
+      "ancho": 488,
+      "alto": 940,
+      "bytes": 112332
+    },
+    {
+      "archivo": "assets-derived/m/hair/waves-long/front.webp",
+      "origen": "assets-premium/hair/waves-long/front.webp",
+      "sha256_origen": "4c53d784797f6d50311445bbe97b1da35619834e34e9e014674864fac816afc0",
+      "sha256": "786b25bdb5759a0484ca41b8662300a66d01055a3cba9e4273534247c959de34",
+      "ancho": 368,
+      "alto": 770,
+      "bytes": 39270
+    },
+    {
+      "archivo": "assets-derived/m/items/bag-baguette-black.webp",
+      "origen": "assets-premium/items/bag-baguette-black.webp",
+      "sha256_origen": "3d455f26888a5d5e409f81ed98c2a85ec0bd17140d178c246363a9e5197ba6a9",
+      "sha256": "2d738a297c5874ebaa79061f3d99f108db5d4956ed7819a6e9c0775108a08da1",
+      "ancho": 128,
+      "alto": 322,
+      "bytes": 11396
+    },
+    {
+      "archivo": "assets-derived/m/items/bag-baguette-cream.webp",
+      "origen": "assets-premium/items/bag-baguette-cream.webp",
+      "sha256_origen": "7b785dacdf7b770a7ee6e2eb7740b8e39d31735ce99ea35f35832870279a617f",
+      "sha256": "f09001caabcfea79c23d4c093d19eeb2e6985b9e2e978851fbd9169638f7d115",
+      "ancho": 128,
+      "alto": 322,
+      "bytes": 11534
+    },
+    {
+      "archivo": "assets-derived/m/items/bag-baguette-pink.webp",
+      "origen": "assets-premium/items/bag-baguette-pink.webp",
+      "sha256_origen": "34cfc85bdc6661c930f7df9cc325a027e6d76eac87817a2d6027aab354c85c80",
+      "sha256": "dbea7b5ebce8014e6d92360c3129fc6fda405d2fffe70fcd58c37a80d3c9c797",
+      "ancho": 128,
+      "alto": 322,
+      "bytes": 11308
+    },
+    {
+      "archivo": "assets-derived/m/items/bag-heart-chrome.webp",
+      "origen": "assets-premium/items/bag-heart-chrome.webp",
+      "sha256_origen": "32bf602a86389b78496e36114d9380ba6e042a920bf02d1932e114e9d068601e",
+      "sha256": "2067bbba0a0d7c8c867e21e86d08dfe35e1f6ea8ba2fff1b80db93058d4693e4",
+      "ancho": 130,
+      "alto": 332,
+      "bytes": 12644
+    },
+    {
+      "archivo": "assets-derived/m/items/bag-tote-glitter.webp",
+      "origen": "assets-premium/items/bag-tote-glitter.webp",
+      "sha256_origen": "a2ab2000649c62d14ab0864ebeada2e9e3bf3da64ba8365b9b23c3a92c14bf1a",
+      "sha256": "9754cf406fcec483a079e5b43419d2e4949546505b249da7bdcc39f530c8a6bb",
+      "ancho": 142,
+      "alto": 346,
+      "bytes": 16654
+    },
+    {
+      "archivo": "assets-derived/m/items/belt-brown-gold.webp",
+      "origen": "assets-premium/items/belt-brown-gold.webp",
+      "sha256_origen": "3b2eacd1b034158e117679f178b7a8daefb5c002f6b9ce5045c7c203d4d6b97a",
+      "sha256": "fe30fb7396aec071d8b95f5ab1a9e050983dbcdff035222e2eb96d7b06fe597e",
+      "ancho": 192,
+      "alto": 44,
+      "bytes": 4234
+    },
+    {
+      "archivo": "assets-derived/m/items/belt-studded.webp",
+      "origen": "assets-premium/items/belt-studded.webp",
+      "sha256_origen": "cf9ec2c4b2bb5f87b2a9fc780a0a90529e55965c430702a485427fb1123d50c3",
+      "sha256": "f9180de026800d8f161d404181df58fbbb8666e38927d368f877e3affebe2089",
+      "ancho": 192,
+      "alto": 44,
+      "bytes": 4318
+    },
+    {
+      "archivo": "assets-derived/m/items/bracelet-bangles.webp",
+      "origen": "assets-premium/items/bracelet-bangles.webp",
+      "sha256_origen": "cd59030e4da7b594c2763554217fd58f1ca737d6c7560dcd9ae74f7433bba094",
+      "sha256": "fd683004c8cef76e92af8e8b1b5899dd0224d532511af454aa5d9b4fb924ebaa",
+      "ancho": 332,
+      "alto": 36,
+      "bytes": 4396
+    },
+    {
+      "archivo": "assets-derived/m/items/bracelet-studded.webp",
+      "origen": "assets-premium/items/bracelet-studded.webp",
+      "sha256_origen": "a45a0e2839812ab05d3df0a933ffc35f18e3acdc3b000e029eec878735b71a9c",
+      "sha256": "d30684da3fc026efb7e684a39e8902471043b88293380483d35f84cf38da551f",
+      "ancho": 336,
+      "alto": 30,
+      "bytes": 1922
+    },
+    {
+      "archivo": "assets-derived/m/items/dress-babydoll.webp",
+      "origen": "assets-premium/items/dress-babydoll.webp",
+      "sha256_origen": "82956b1aa6ed665fd983e0b4b24cf39342fe1d98fe5b18fd96229be903e60d94",
+      "sha256": "b557191ec74690065d754f2777cb98f155587e30b733d2ef71abe5d731043d72",
+      "ancho": 326,
+      "alto": 540,
+      "bytes": 47064
+    },
+    {
+      "archivo": "assets-derived/m/items/dress-glitter-mini.webp",
+      "origen": "assets-premium/items/dress-glitter-mini.webp",
+      "sha256_origen": "b545a832f0384b2d99a4f83cc0bb4d6c087f9b1d7b4cb08e2b5992d3aada4edd",
+      "sha256": "601fd6f47e3a78d1006c5ecc5f0e81eaf7582ce635390ee81e47db8e200d9373",
+      "ancho": 312,
+      "alto": 502,
+      "bytes": 64646
+    },
+    {
+      "archivo": "assets-derived/m/items/dress-slip-satin.webp",
+      "origen": "assets-premium/items/dress-slip-satin.webp",
+      "sha256_origen": "83cf866e571f225908f8233be554a5558afddbf431a5902eca3521bbc4ad1572",
+      "sha256": "125bb4c594444cbe44e547c2a600e7933b5e0d32ccbd07f758bfc80158ee17c1",
+      "ancho": 280,
+      "alto": 536,
+      "bytes": 37484
+    },
+    {
+      "archivo": "assets-derived/m/items/dress-star-bodycon.webp",
+      "origen": "assets-premium/items/dress-star-bodycon.webp",
+      "sha256_origen": "9353b03c67ec72502c9ed48cc62b2ad3fbd4152ea92281afca99e6e7970cfefa",
+      "sha256": "819dcea7b62850d488c320ae6e8464e400d8861f6bd2d58aac0475cdcb8524ca",
+      "ancho": 214,
+      "alto": 448,
+      "bytes": 36006
+    },
+    {
+      "archivo": "assets-derived/m/items/earrings-drops.webp",
+      "origen": "assets-premium/items/earrings-drops.webp",
+      "sha256_origen": "ea64ba37b66d7c0729556e3e677fbb85339fa959464a15fb628333e06304c384",
+      "sha256": "b67a785022ec81e1dca6e22ee3c1463c3bc7da12785b1923bce6f67c3acbd88c",
+      "ancho": 360,
+      "alto": 86,
+      "bytes": 4094
+    },
+    {
+      "archivo": "assets-derived/m/items/earrings-hoops-gold.webp",
+      "origen": "assets-premium/items/earrings-hoops-gold.webp",
+      "sha256_origen": "d34be76979d25c1dffd7cd389f0d73174413b3408a049db86f458a4c130d3f7e",
+      "sha256": "3f4f0d1710c0ac9212adff37f7e36e9abc9eb45a0ea6a5c13c04eaedd50505d9",
+      "ancho": 412,
+      "alto": 92,
+      "bytes": 8362
+    },
+    {
+      "archivo": "assets-derived/m/items/earrings-hoops-silver.webp",
+      "origen": "assets-premium/items/earrings-hoops-silver.webp",
+      "sha256_origen": "cc656eb9ecff3e6784f8879d59526294f5f1e92dcb589149aeaf3be119cb259a",
+      "sha256": "9a6d005695dd514da201ce2fa671e3e70c5ad0a71805e7f06ac951c660cfb143",
+      "ancho": 412,
+      "alto": 92,
+      "bytes": 7746
+    },
+    {
+      "archivo": "assets-derived/m/items/earrings-stars.webp",
+      "origen": "assets-premium/items/earrings-stars.webp",
+      "sha256_origen": "b326bb6d4356441c03cd7129fbb4987e881d28e3b035e9c51ecc4b14b89041b6",
+      "sha256": "27ebfe96a4f367d80a80aacc3bbdc58f728f4e89d5c1abe1b69216441afa6ea3",
+      "ancho": 372,
+      "alto": 60,
+      "bytes": 3346
+    },
+    {
+      "archivo": "assets-derived/m/items/glasses-cat-pink-head.webp",
+      "origen": "assets-premium/items/glasses-cat-pink-head.webp",
+      "sha256_origen": "b0d07170c78c93d3aa0068fc988d07891c41e3afdf73da80899c79803c3783b0",
+      "sha256": "f4cb0b3459bed0d8b4eb8c6a4e43824f9f4615bf0a0140797453f6829d28704f",
+      "ancho": 312,
+      "alto": 92,
+      "bytes": 12398
+    },
+    {
+      "archivo": "assets-derived/m/items/glasses-cat-pink.webp",
+      "origen": "assets-premium/items/glasses-cat-pink.webp",
+      "sha256_origen": "d6fbc70cd1e25b60e7ff163eef04c58b16b920da07cecbc21af6fe41ff0242dd",
+      "sha256": "a85e63793625e630b9dc474bfa3dbc56c8679f7ef5fb0f2acc55590e086f0aad",
+      "ancho": 352,
+      "alto": 92,
+      "bytes": 12856
+    },
+    {
+      "archivo": "assets-derived/m/items/glasses-heart.webp",
+      "origen": "assets-premium/items/glasses-heart.webp",
+      "sha256_origen": "78106d8c1b9efdf98a725713b20756ef4bb09118400cbb48eb8f0055ab8ae0c2",
+      "sha256": "5141d625ca6eb51028dba16448ad05fd3328e7e3693639c72e082086540056b1",
+      "ancho": 352,
+      "alto": 102,
+      "bytes": 11838
+    },
+    {
+      "archivo": "assets-derived/m/items/glasses-round-chrome.webp",
+      "origen": "assets-premium/items/glasses-round-chrome.webp",
+      "sha256_origen": "8c29e7803e7903876256308c7313364409bf7ea44b7a4605778affa7d4bae26e",
+      "sha256": "ba5a8c4d9d3c50e61229dc49ce0055fb1cffcdddfad365cd44d41f27cfdf5989",
+      "ancho": 352,
+      "alto": 94,
+      "bytes": 10856
+    },
+    {
+      "archivo": "assets-derived/m/items/hair-clips-gold.webp",
+      "origen": "assets-premium/items/hair-clips-gold.webp",
+      "sha256_origen": "699a6562ed0db753dfc2a11f80505b35cdaf5cbed79f92ad07d816de3b4f18f1",
+      "sha256": "e69579c6b65e5f8da14507b47bd376db0b990112a1d1f66c7d38423451395c49",
+      "ancho": 64,
+      "alto": 62,
+      "bytes": 2972
+    },
+    {
+      "archivo": "assets-derived/m/items/hair-headband-pink.webp",
+      "origen": "assets-premium/items/hair-headband-pink.webp",
+      "sha256_origen": "9571989d44babd91136b5791e6c04dbec1fb11528d2512d8c039f1c83c0051dc",
+      "sha256": "dd98e49e56936f530217fc7a43f30f33809ea9e3ba162a6e17a83ea469889061",
+      "ancho": 352,
+      "alto": 126,
+      "bytes": 9582
+    },
+    {
+      "archivo": "assets-derived/m/items/hair-star-clip.webp",
+      "origen": "assets-premium/items/hair-star-clip.webp",
+      "sha256_origen": "113415fe3a0f58c871fb1a49088eab2c9ef352d0496189b605663f594e2b6792",
+      "sha256": "65dab0441e2f2867a4a46e5a9a584d7b36ebcab193db3c3f84780fc2d6422201",
+      "ancho": 62,
+      "alto": 60,
+      "bytes": 2368
+    },
+    {
+      "archivo": "assets-derived/m/items/jacket-bomber-lilac.webp",
+      "origen": "assets-premium/items/jacket-bomber-lilac.webp",
+      "sha256_origen": "713424d9507131a8fe807d9b06a2c4856a13e64f2f3e27a881950c72a46e60c6",
+      "sha256": "4b88acab58fd92f96fc07556c5de64b0eded64f37a4d54ecbbd46da4e8df32d2",
+      "ancho": 364,
+      "alto": 416,
+      "bytes": 37018
+    },
+    {
+      "archivo": "assets-derived/m/items/jacket-denim.webp",
+      "origen": "assets-premium/items/jacket-denim.webp",
+      "sha256_origen": "2ee47101091fab6b331aaa980115823778c1e5369d35ac3aab02ec4392c1b970",
+      "sha256": "739f2b35cabdc15ef64f6d7e20970403a086462e7f9435376da86b94ccc5e8b3",
+      "ancho": 334,
+      "alto": 418,
+      "bytes": 44216
+    },
+    {
+      "archivo": "assets-derived/m/items/jacket-fur-black.webp",
+      "origen": "assets-premium/items/jacket-fur-black.webp",
+      "sha256_origen": "68dc83d935070ec658a73242d27db1924d0164d7ad11a84af6f4823c4eabf24b",
+      "sha256": "b37c3cd77ced0d8e839d9c06d7002a4dfe355e34e30d53ab244a7d6c1f44fb31",
+      "ancho": 354,
+      "alto": 412,
+      "bytes": 33556
+    },
+    {
+      "archivo": "assets-derived/m/items/jacket-fur-pink.webp",
+      "origen": "assets-premium/items/jacket-fur-pink.webp",
+      "sha256_origen": "c92171f6d166f1dfe85720ec3f89ac7d0aca6491ccf517cd25762b38cb8ce107",
+      "sha256": "5872e38bb64dcf51e0c00a575e510dd57de08efbfbaef2d168d230a10ab9d2a0",
+      "ancho": 352,
+      "alto": 414,
+      "bytes": 44000
+    },
+    {
+      "archivo": "assets-derived/m/items/jacket-moto.webp",
+      "origen": "assets-premium/items/jacket-moto.webp",
+      "sha256_origen": "b05202c6742525772b966763b892355553e8029c86291e2806fef08dd83c852f",
+      "sha256": "e6b812f0866b8fdb15cb03e7f029e1d13ace6151c6ff9a38d6014fd8726753a3",
+      "ancho": 340,
+      "alto": 410,
+      "bytes": 28720
+    },
+    {
+      "archivo": "assets-derived/m/items/necklace-choker.webp",
+      "origen": "assets-premium/items/necklace-choker.webp",
+      "sha256_origen": "8046d213d28ba569aac6111e1e0127ddd9019cec9c4407aa309ec0a1c912fb3a",
+      "sha256": "0f1e559159a4fb553d1e989ac4270b05368acd6d9e5057822b559487da174d42",
+      "ancho": 60,
+      "alto": 30,
+      "bytes": 1314
+    },
+    {
+      "archivo": "assets-derived/m/items/necklace-heart.webp",
+      "origen": "assets-premium/items/necklace-heart.webp",
+      "sha256_origen": "5393570928f228826506dad236d5de9c9f228b1f5f70efdf0295e706e49f2dae",
+      "sha256": "bb107865dacf933983b205bb60b3b16acd4f7b9798f39baee6ac442806bde301",
+      "ancho": 88,
+      "alto": 72,
+      "bytes": 3480
+    },
+    {
+      "archivo": "assets-derived/m/items/necklace-pearls.webp",
+      "origen": "assets-premium/items/necklace-pearls.webp",
+      "sha256_origen": "024d1697a4daa6d72976ec525dd21bbea041d0fdfa83298ddde192bfd9ad7fa8",
+      "sha256": "f7067cf8c125e5b92963ec96f0d1d6439e06a63f162501e7fbdd69808d0462bd",
+      "ancho": 84,
+      "alto": 48,
+      "bytes": 2488
+    },
+    {
+      "archivo": "assets-derived/m/items/pants-cargo-black.webp",
+      "origen": "assets-premium/items/pants-cargo-black.webp",
+      "sha256_origen": "c56fc8bef4ce301cc4115ee6747db65e6cf3b5bc4c23a73846a945cb39dd38e1",
+      "sha256": "b9252ccf344c3ee7e54790de99840490c40b2677154bdeec29517a0696fa9416",
+      "ancho": 256,
+      "alto": 600,
+      "bytes": 47916
+    },
+    {
+      "archivo": "assets-derived/m/items/pants-cargo-denim.webp",
+      "origen": "assets-premium/items/pants-cargo-denim.webp",
+      "sha256_origen": "120e734c13bdde4637344f21fce47cc12343a82d1054f845d71c080fff1fa549",
+      "sha256": "1d47c0300246e88d173f9080b6e3176a41227840e59d6b615cbaadf967f4dde0",
+      "ancho": 256,
+      "alto": 600,
+      "bytes": 53352
+    },
+    {
+      "archivo": "assets-derived/m/items/pants-flare-pink.webp",
+      "origen": "assets-premium/items/pants-flare-pink.webp",
+      "sha256_origen": "8ee7dfd775f70c49c72ed5c963b6433c5addf1a106a6f80e8722bd76d8f6cca9",
+      "sha256": "ee896bc7a0f9e3b084f39f67fa6b814e250b88f52865586e46aaf76740a69945",
+      "ancho": 258,
+      "alto": 600,
+      "bytes": 42966
+    },
+    {
+      "archivo": "assets-derived/m/items/pants-skinny-leather.webp",
+      "origen": "assets-premium/items/pants-skinny-leather.webp",
+      "sha256_origen": "6adaa9e8e3c29fbaa22c639c910dfc253abcd2294fc7ad7b03f640ea6acbaf29",
+      "sha256": "7cb10b5333f38924ce5ed320d8e2ad91113ccc271672083f0821bb7c576684e7",
+      "ancho": 192,
+      "alto": 598,
+      "bytes": 29196
+    },
+    {
+      "archivo": "assets-derived/m/items/pants-straight-light.webp",
+      "origen": "assets-premium/items/pants-straight-light.webp",
+      "sha256_origen": "36e9d9626b281b757ad32e92c0b845b6b448f46e84849ca1d25d2cd4f97bdb73",
+      "sha256": "8f9861ed6c2c610603a8ea89f8611911a2a37ec814eeae29dc836e4452233668",
+      "ancho": 204,
+      "alto": 594,
+      "bytes": 41120
+    },
+    {
+      "archivo": "assets-derived/m/items/shoes-boots-black-warm.webp",
+      "origen": "assets-premium/items/shoes-boots-black-warm.webp",
+      "sha256_origen": "057dadd25bbbbe4244e87107e5c9e154d64585e976932f78d2627a98ef978320",
+      "sha256": "3a0c8a61a38fe7cbf9f3b21c5c65aa18af3a76c7ac336dbac8dca09680b79650",
+      "ancho": 152,
+      "alto": 352,
+      "bytes": 22632
+    },
+    {
+      "archivo": "assets-derived/m/items/shoes-boots-white.webp",
+      "origen": "assets-premium/items/shoes-boots-white.webp",
+      "sha256_origen": "30dc9ebef364cf332e12381f39b6fc4b08d9609f42949846ec87fddf747adbe0",
+      "sha256": "ff63582884982cace89b6ecabfd835fe1d45a72c1e8ae9b5ed3b5ebb3bb56857",
+      "ancho": 152,
+      "alto": 372,
+      "bytes": 21786
+    },
+    {
+      "archivo": "assets-derived/m/items/shoes-heels-chrome.webp",
+      "origen": "assets-premium/items/shoes-heels-chrome.webp",
+      "sha256_origen": "59634289ba7f92c4ce18897976e36e6a855c3e03d6baa5903cf61c3d6e67d4eb",
+      "sha256": "6e887bcd98d1f888ffce47658babcc9b0e6b140e865efd0ff0e6ba6d5937197b",
+      "ancho": 156,
+      "alto": 146,
+      "bytes": 13228
+    },
+    {
+      "archivo": "assets-derived/m/items/shoes-heels-pink.webp",
+      "origen": "assets-premium/items/shoes-heels-pink.webp",
+      "sha256_origen": "45e743fb8e93153ae394a73999194c59cdf43773bc9a8eac55552f775275e3ce",
+      "sha256": "25f16d4c67b76ab5ea3270496e9c8fcb068d86cde53c0586ec8ec49cc35597cb",
+      "ancho": 156,
+      "alto": 146,
+      "bytes": 13846
+    },
+    {
+      "archivo": "assets-derived/m/items/shoes-knee-pink.webp",
+      "origen": "assets-premium/items/shoes-knee-pink.webp",
+      "sha256_origen": "0d60acc04760902e87d3291abc358c56b99af4a24eff1497f43b2bb3c638ae5f",
+      "sha256": "3ecb80cdea876498dc7edce9acf57883ccbebdb7ad54aed845f93d74e727094c",
+      "ancho": 154,
+      "alto": 360,
+      "bytes": 22346
+    },
+    {
+      "archivo": "assets-derived/m/items/shoes-maryjane.webp",
+      "origen": "assets-premium/items/shoes-maryjane.webp",
+      "sha256_origen": "d9be2d878edcf703360cb8610aa91916b0fc3bb1774e382db9b85620df956fd9",
+      "sha256": "972d791c6a3d7742955eff0dda3cefea629b4755949f9fe0f10e48e550af6fcb",
+      "ancho": 160,
+      "alto": 128,
+      "bytes": 10638
+    },
+    {
+      "archivo": "assets-derived/m/items/shoes-platform-black.webp",
+      "origen": "assets-premium/items/shoes-platform-black.webp",
+      "sha256_origen": "72c7bbd49e2b2e801245983ac36f58a941764e2b3f09d95d065b495c03cc8d9d",
+      "sha256": "20b20b4edd04b1de1506560754e1ce366560e294d2b1c8b1f0c6dfd4214aad27",
+      "ancho": 160,
+      "alto": 216,
+      "bytes": 16768
+    },
+    {
+      "archivo": "assets-derived/m/items/shoes-sneaker-chunky.webp",
+      "origen": "assets-premium/items/shoes-sneaker-chunky.webp",
+      "sha256_origen": "63992d0c4ceed9b141a67c01b1b36696f2ce6b1ec1a7ef74a39fa35910513cfd",
+      "sha256": "a13252d461ad79e96bf33141f1dcb699fa6ffaa32b9999ad00d2bbdd9b320f00",
+      "ancho": 160,
+      "alto": 132,
+      "bytes": 11854
+    },
+    {
+      "archivo": "assets-derived/m/items/shoes-sneaker-lilac.webp",
+      "origen": "assets-premium/items/shoes-sneaker-lilac.webp",
+      "sha256_origen": "ced4045a5f358c27680b02e905efbce779686999e4e90ac98923d7fd9afcbd00",
+      "sha256": "0639af2967d145a3cf196ee1f0d5e2a1c44ab5c16ef6f30e5c2487306e3759df",
+      "ancho": 160,
+      "alto": 132,
+      "bytes": 11940
+    },
+    {
+      "archivo": "assets-derived/m/items/skirt-denim-mini.webp",
+      "origen": "assets-premium/items/skirt-denim-mini.webp",
+      "sha256_origen": "73f0e633fb08b97790097427c958f29ffa0f4e6451db9f521aecd3ded0411df5",
+      "sha256": "4f89b897852402bba6d5f32ee10fcb8037ecdd092f86b26eb5a5793a67857c79",
+      "ancho": 220,
+      "alto": 134,
+      "bytes": 16520
+    },
+    {
+      "archivo": "assets-derived/m/items/skirt-olive-utility.webp",
+      "origen": "assets-premium/items/skirt-olive-utility.webp",
+      "sha256_origen": "5eede74914a5ae807521637686004aa5d1632e1617bde9af4e78258d9a227eef",
+      "sha256": "d670fa1183cfff6d3c0d0681a23bd2a2eab7c9e92ca92e43f9168af03c4857aa",
+      "ancho": 216,
+      "alto": 134,
+      "bytes": 13688
+    },
+    {
+      "archivo": "assets-derived/m/items/skirt-plaid.webp",
+      "origen": "assets-premium/items/skirt-plaid.webp",
+      "sha256_origen": "e35ab243be20a56397a59f9daea78e3baa9af661852a7d5d78f74c0c2382495e",
+      "sha256": "a0ca69b9a1b3f30692f84c3cdb89fe7cf8e26f9566248c3b76b72d04b8183145",
+      "ancho": 244,
+      "alto": 144,
+      "bytes": 18602
+    },
+    {
+      "archivo": "assets-derived/m/items/skirt-pleated-pink.webp",
+      "origen": "assets-premium/items/skirt-pleated-pink.webp",
+      "sha256_origen": "8231f0238602d49f792f0db08142c6516c948e448d9e13fc450c22abdc116b38",
+      "sha256": "4375e5fe10e1b17e8864421f4248f7c13ea76f378945335f1505ccaba3f5eece",
+      "ancho": 236,
+      "alto": 140,
+      "bytes": 21650
+    },
+    {
+      "archivo": "assets-derived/m/items/top-baby-tee.webp",
+      "origen": "assets-premium/items/top-baby-tee.webp",
+      "sha256_origen": "d3e7b7a3d6a4836250c2173ac63e6400b682f1815d058afd78f85ec8a8c091fa",
+      "sha256": "9c84d183481635eac577475188b6f8fcaa203a05baf33b59b49e038c936be839",
+      "ancho": 276,
+      "alto": 196,
+      "bytes": 25704
+    },
+    {
+      "archivo": "assets-derived/m/items/top-butterfly-cami.webp",
+      "origen": "assets-premium/items/top-butterfly-cami.webp",
+      "sha256_origen": "ec87a63eba210b71e685b4223f7da5438a2ea9c20759c2c6996fab2fdfa6d6ae",
+      "sha256": "28ba17faac97ffac82e63aeea3b5d1bf20285131c5ce1e1d3694c667956b19d7",
+      "ancho": 210,
+      "alto": 158,
+      "bytes": 16060
+    },
+    {
+      "archivo": "assets-derived/m/items/top-chrome-halter.webp",
+      "origen": "assets-premium/items/top-chrome-halter.webp",
+      "sha256_origen": "4b1df01987437e96cd6a47bef636a806bf636d039cfa964a0392df6fdc4e2714",
+      "sha256": "1904fdcc0a1558425e290de6b8510dc5dbef0f350d956f851909d30c8f12c75a",
+      "ancho": 202,
+      "alto": 226,
+      "bytes": 18450
+    },
+    {
+      "archivo": "assets-derived/m/items/top-heart-cami.webp",
+      "origen": "assets-premium/items/top-heart-cami.webp",
+      "sha256_origen": "f9c84504a5e7c7ac6c019e1705bcf19feafbe992cb26c2bc5132680fa4a1de1f",
+      "sha256": "a77df7f215ad0df452a22b2198ea7eb2f96e34d4a198a602fc5ff228d7b5034a",
+      "ancho": 212,
+      "alto": 152,
+      "bytes": 12168
+    },
+    {
+      "archivo": "assets-derived/m/items/top-knit-long.webp",
+      "origen": "assets-premium/items/top-knit-long.webp",
+      "sha256_origen": "b3794bb18ce4a62e13e6643f622d2a5585ede7aecf95875bfb1ea06ab002c064",
+      "sha256": "539abee6f2fcddc9f99d69d0942b195b10233b40782484d8f601110c3f6f795e",
+      "ancho": 320,
+      "alto": 396,
+      "bytes": 36638
+    },
+    {
+      "archivo": "assets-derived/m/items/top-leopard-corset.webp",
+      "origen": "assets-premium/items/top-leopard-corset.webp",
+      "sha256_origen": "507302719417252d216d27046d7ccc00656eec8d3687a07fd91a470e2f82c1ff",
+      "sha256": "a2739a246c90c250b308a634899f230e58cd2e36dd0cb569b63f1fbf42461e27",
+      "ancho": 200,
+      "alto": 192,
+      "bytes": 22474
+    },
+    {
+      "archivo": "assets-derived/m/items/top-lilac-puff.webp",
+      "origen": "assets-premium/items/top-lilac-puff.webp",
+      "sha256_origen": "922eb9b3588eb946b8bfaef8e7277a6a72c693a3106568bcb6f6b500ebd8ca02",
+      "sha256": "acbf1e9ffcb74d89739f7378462e0ed0557bdc133de13031d5a9e508572b81af",
+      "ancho": 288,
+      "alto": 176,
+      "bytes": 19200
+    },
+    {
+      "archivo": "assets-derived/m/items/top-star-tank.webp",
+      "origen": "assets-premium/items/top-star-tank.webp",
+      "sha256_origen": "bf312ede27b1435289df1b6b7bb29250c058368d4509bfe89fd8df6894ec0921",
+      "sha256": "76456c01c1b2b8a6c68f3ccaa09e3d1d0e75145baee580771372b826bd2983f1",
+      "ancho": 200,
+      "alto": 178,
+      "bytes": 16968
+    },
+    {
+      "archivo": "assets-derived/m/items/variants/dress-babydoll/belt-brown-gold.webp",
+      "origen": "assets-premium/items/variants/dress-babydoll/belt-brown-gold.webp",
+      "sha256_origen": "9b62797c17cc8fcb5df89c9779c1d45d99d349d793d8d39558abcc7b3c552819",
+      "sha256": "2966cfd5d3bf2aa7ef14a8eb6de187b99f00845378f038a4ecd1a126ebad73b0",
+      "ancho": 228,
+      "alto": 44,
+      "bytes": 4750
+    },
+    {
+      "archivo": "assets-derived/m/items/variants/dress-babydoll/belt-studded.webp",
+      "origen": "assets-premium/items/variants/dress-babydoll/belt-studded.webp",
+      "sha256_origen": "e52c4db5d1675bc7a9382d5454d6cb107b5b323acb8c3d444bce254ddbe05482",
+      "sha256": "d864611417ca1674c83f43400e04d44d9d91daae0ee0cecaf10c747b42eafa4b",
+      "ancho": 228,
+      "alto": 44,
+      "bytes": 4956
+    },
+    {
+      "archivo": "assets-derived/m/masks/lia/blush.webp",
+      "origen": "assets-premium/masks/lia/blush.webp",
+      "sha256_origen": "c4a0acd0f4aefd3d1242a20bc4e474235ed97d915d7b8b962fcd6e4f1f69ad23",
+      "sha256": "cf5cf493750ac1dc138b07381c7597a5672be73904eedf262a3dabd28154e370",
+      "ancho": 314,
+      "alto": 112,
+      "bytes": 854
+    },
+    {
+      "archivo": "assets-derived/m/masks/lia/brows.webp",
+      "origen": "assets-premium/masks/lia/brows.webp",
+      "sha256_origen": "ded252fba2fb07f3db52a78c215f33ef31c59e9567f8f093e5e9bda0ce89205e",
+      "sha256": "e88e9bd20b12ca3fae25ce923ac3802f4e54e0102d7a0fbf1e1f3f3aa53aebde",
+      "ancho": 328,
+      "alto": 48,
+      "bytes": 1098
+    },
+    {
+      "archivo": "assets-derived/m/masks/lia/eyeliner-cat.webp",
+      "origen": "assets-premium/masks/lia/eyeliner-cat.webp",
+      "sha256_origen": "f94e60136399a973887d44c216f64379b0ba16d6bd5a35ea5acc0e83dc916088",
+      "sha256": "750f3b26afbba294e72047b0eb1c883642ca8a49f515ac8d195ac13082d878c4",
+      "ancho": 328,
+      "alto": 80,
+      "bytes": 1752
+    },
+    {
+      "archivo": "assets-derived/m/masks/lia/eyeliner-smoky.webp",
+      "origen": "assets-premium/masks/lia/eyeliner-smoky.webp",
+      "sha256_origen": "c2c73ca8c5e19003a2dfe7c9e7a568e1d2b4d43de2eb628c436b3b3d7a1fd0f4",
+      "sha256": "a6bf11985d99613e38b45b37c0b3d956a316ebe489ad7b109b1fea5d88137548",
+      "ancho": 324,
+      "alto": 84,
+      "bytes": 1048
+    },
+    {
+      "archivo": "assets-derived/m/masks/lia/eyeliner-wing.webp",
+      "origen": "assets-premium/masks/lia/eyeliner-wing.webp",
+      "sha256_origen": "bb9153c56d25c03d4cec49610a51ff554c2b94bcbb786e728dc2c76139a3a690",
+      "sha256": "4b70735992ae7891b71189f26e0e20223adab7a61cc9a2a6172969496980020c",
+      "ancho": 316,
+      "alto": 72,
+      "bytes": 1466
+    },
+    {
+      "archivo": "assets-derived/m/masks/lia/eyeshadow.webp",
+      "origen": "assets-premium/masks/lia/eyeshadow.webp",
+      "sha256_origen": "efe571d251d018d9757a7d430f60b8e60e81937a19be73afbe3d69148a5323c8",
+      "sha256": "edd5a803f770171260fd33e36ce1378a65dcbd61d079e6ee05d5d3002d271235",
+      "ancho": 302,
+      "alto": 78,
+      "bytes": 846
+    },
+    {
+      "archivo": "assets-derived/m/masks/lia/gloss.webp",
+      "origen": "assets-premium/masks/lia/gloss.webp",
+      "sha256_origen": "7ea3343134d1ba7b1a03cfedc5235dc16f9d6d21292d00839339918bf316d237",
+      "sha256": "fbfeba3639518c4485584722bf9a5bb91701f6c6449ae34394842b8e1adab642",
+      "ancho": 62,
+      "alto": 56,
+      "bytes": 328
+    },
+    {
+      "archivo": "assets-derived/m/masks/lia/highlighter.webp",
+      "origen": "assets-premium/masks/lia/highlighter.webp",
+      "sha256_origen": "5be2f9560169548860cc3e3dd544ff6bc57967555353bc57530742b9c6c98b48",
+      "sha256": "23014e7179a0261734d5e2c29b6fa06c0708d85b9d6ee8c73d412da2865cf006",
+      "ancho": 284,
+      "alto": 184,
+      "bytes": 762
+    },
+    {
+      "archivo": "assets-derived/m/masks/lia/lashes-drama.webp",
+      "origen": "assets-premium/masks/lia/lashes-drama.webp",
+      "sha256_origen": "05be12b8970d17300e98282e2be9fa7681bade679ad894122faf43af2e11ba16",
+      "sha256": "c24a40e128239dcfcf89e4b41c6fbbf3f7141e45ad47a297cc1d9feccc4b63ac",
+      "ancho": 320,
+      "alto": 52,
+      "bytes": 2272
+    },
+    {
+      "archivo": "assets-derived/m/masks/lia/lashes-natural.webp",
+      "origen": "assets-premium/masks/lia/lashes-natural.webp",
+      "sha256_origen": "f5151eb6d9cf976f52eb154f823f1becc311e8d86b2031b56d273ca116fed9ae",
+      "sha256": "6dc5afb2c892e35158bd1e58a10f5cd73b38cbfb37c193ae659d920404a1f109",
+      "ancho": 300,
+      "alto": 40,
+      "bytes": 910
+    },
+    {
+      "archivo": "assets-derived/m/masks/lia/lashes-volume.webp",
+      "origen": "assets-premium/masks/lia/lashes-volume.webp",
+      "sha256_origen": "6ddf615df251f634733f8a905fd43211ec30a64710eda189fdec70e872722548",
+      "sha256": "5c233ddd9d81b4de34eb46be16979ada31e1332cb881dd8bcaa5eebeac9d44d6",
+      "ancho": 312,
+      "alto": 46,
+      "bytes": 1626
+    },
+    {
+      "archivo": "assets-derived/m/masks/lia/lips.webp",
+      "origen": "assets-premium/masks/lia/lips.webp",
+      "sha256_origen": "4cfd15165ced7163aa2b625076972980c03714923b2e9763b5833b8299e42ac8",
+      "sha256": "eeb13b90fefebd402104b1e21b573f2f8b6e27a79830e96e9b15e9242667dbe6",
+      "ancho": 114,
+      "alto": 78,
+      "bytes": 658
+    },
+    {
+      "archivo": "assets-derived/m/masks/nina/blush.webp",
+      "origen": "assets-premium/masks/nina/blush.webp",
+      "sha256_origen": "3a0d0173f697f9d48b0cad20b47e9f80c9f577eeb35815b21b400f3e9d5a9905",
+      "sha256": "c1d1366ecea972868a04c579ce244ba5c2f89cf3382a820940d11bdc3d3474e1",
+      "ancho": 314,
+      "alto": 112,
+      "bytes": 876
+    },
+    {
+      "archivo": "assets-derived/m/masks/nina/brows.webp",
+      "origen": "assets-premium/masks/nina/brows.webp",
+      "sha256_origen": "e0bb7c34f153b83d46e227ba3307e010ecdf0d584733bd8198b6a275eeb1420d",
+      "sha256": "db9e9e047a3a13a0f3102c99a96e0f9fd26d8d3c87f82b23d498ffeb272e0824",
+      "ancho": 328,
+      "alto": 50,
+      "bytes": 1126
+    },
+    {
+      "archivo": "assets-derived/m/masks/nina/eyeliner-cat.webp",
+      "origen": "assets-premium/masks/nina/eyeliner-cat.webp",
+      "sha256_origen": "e3d10b825f79fb5d1e0cd6e5c2f4c9647db134b0af054ed1456cb437bd6bc638",
+      "sha256": "a268125a03be4c5629875391d2bdde383cecc317ca450d7f359f27657bb2bdde",
+      "ancho": 328,
+      "alto": 82,
+      "bytes": 1844
+    },
+    {
+      "archivo": "assets-derived/m/masks/nina/eyeliner-smoky.webp",
+      "origen": "assets-premium/masks/nina/eyeliner-smoky.webp",
+      "sha256_origen": "0125f7845763486ea974fd7cdfa17d1a32b6fc72a3ce99a1765db813350e0a44",
+      "sha256": "7b8170eaa9f29db5131eb3108e849034c677b0630137315592fbaaa648176f15",
+      "ancho": 324,
+      "alto": 86,
+      "bytes": 1060
+    },
+    {
+      "archivo": "assets-derived/m/masks/nina/eyeliner-wing.webp",
+      "origen": "assets-premium/masks/nina/eyeliner-wing.webp",
+      "sha256_origen": "eee20ba862156b1462a289e377db07121379f995f42b37de5d210ae8c02c496c",
+      "sha256": "1d8e17a817fb40da35b8d7b7d14191c3733931ce398485800c5e2affac123a31",
+      "ancho": 312,
+      "alto": 76,
+      "bytes": 1432
+    },
+    {
+      "archivo": "assets-derived/m/masks/nina/eyeshadow.webp",
+      "origen": "assets-premium/masks/nina/eyeshadow.webp",
+      "sha256_origen": "fb9c654d559c0de7e0803b29ba9d123301e572f754817a9c593283221c9e039a",
+      "sha256": "922f38a4d798381faf0fccc532e9894e85d6b81c560f50742ce2c4058888ccf2",
+      "ancho": 300,
+      "alto": 80,
+      "bytes": 838
+    },
+    {
+      "archivo": "assets-derived/m/masks/nina/gloss.webp",
+      "origen": "assets-premium/masks/nina/gloss.webp",
+      "sha256_origen": "95758e95295ea46a687686796940e0a13e0335b66d779d1bbdabab462d018280",
+      "sha256": "4f4707ded3abe9e61b14e1939cefb0f48310dd61714914c44472376441f0082a",
+      "ancho": 64,
+      "alto": 58,
+      "bytes": 360
+    },
+    {
+      "archivo": "assets-derived/m/masks/nina/highlighter.webp",
+      "origen": "assets-premium/masks/nina/highlighter.webp",
+      "sha256_origen": "d7c169812379b8f13a96a4989c03f2bf7c5ea634e3f9ce014ade4cdc4e7d8c61",
+      "sha256": "56619960ad10069913e6f5974dad6e7739be1de77f8b8fb3aecd5baf8d0503bd",
+      "ancho": 284,
+      "alto": 182,
+      "bytes": 770
+    },
+    {
+      "archivo": "assets-derived/m/masks/nina/lashes-drama.webp",
+      "origen": "assets-premium/masks/nina/lashes-drama.webp",
+      "sha256_origen": "01a4e79b5c00917f88d23904a8131411c97c926e27d5194e1583d0546f7068dd",
+      "sha256": "87312383e54098a492f5d981dae49e62b078c23c516c5cfe91b78078b7af62b5",
+      "ancho": 316,
+      "alto": 52,
+      "bytes": 2234
+    },
+    {
+      "archivo": "assets-derived/m/masks/nina/lashes-natural.webp",
+      "origen": "assets-premium/masks/nina/lashes-natural.webp",
+      "sha256_origen": "acd3285f9cef065a90e7edf3fd8f31d61f5461d1bd17717223cf22c40b996491",
+      "sha256": "59759e7ff845724a0417e2c8b6f4a21bd250beca7d03bfa6e7f2fcb201236c55",
+      "ancho": 300,
+      "alto": 42,
+      "bytes": 896
+    },
+    {
+      "archivo": "assets-derived/m/masks/nina/lashes-volume.webp",
+      "origen": "assets-premium/masks/nina/lashes-volume.webp",
+      "sha256_origen": "a9a7b6a9601330f3980c1e8f0ef418704c516c5b833c2ce536d055277d252578",
+      "sha256": "744bc37164eed48f2ac4a17d3c5778fc31fac7cd8f6742a5f34bb1cb8c4f43d3",
+      "ancho": 308,
+      "alto": 46,
+      "bytes": 1636
+    },
+    {
+      "archivo": "assets-derived/m/masks/nina/lips.webp",
+      "origen": "assets-premium/masks/nina/lips.webp",
+      "sha256_origen": "595b95965e7be40301ff437933ea2ebb2743f4e46c9e54de01ebd0481e78f3b4",
+      "sha256": "9f58eb0fa86d033667912824f8b6bd9c60ca16d00ddc5e89d04ffd6f20d621e5",
+      "ancho": 118,
+      "alto": 82,
+      "bytes": 688
+    },
+    {
+      "archivo": "assets-derived/m/masks/sofi/blush.webp",
+      "origen": "assets-premium/masks/sofi/blush.webp",
+      "sha256_origen": "307aec9194a188153eb1e10827cb291e0765796b7f05c23cded12e9ba4e1402b",
+      "sha256": "a21ccc1a47cacc798c15dbb7bf541007a50a4627cdf67e652c2e752124aed5c8",
+      "ancho": 314,
+      "alto": 112,
+      "bytes": 830
+    },
+    {
+      "archivo": "assets-derived/m/masks/sofi/brows.webp",
+      "origen": "assets-premium/masks/sofi/brows.webp",
+      "sha256_origen": "41802af861db272ac846f4c3b74f768496c28a63dbc639650f5768c48af2d6f7",
+      "sha256": "022629e05ed0978852935b60573d0411ea3d285c2fb121f9f2bb9bdb0345533e",
+      "ancho": 328,
+      "alto": 50,
+      "bytes": 1122
+    },
+    {
+      "archivo": "assets-derived/m/masks/sofi/eyeliner-cat.webp",
+      "origen": "assets-premium/masks/sofi/eyeliner-cat.webp",
+      "sha256_origen": "775fd071e16ae68862c413ceb0b7ee4508449c92260cef646b315622e46fc644",
+      "sha256": "da5c9775f05244e868cfc379b88a6a93bfda828711952ab88d897dffcb620c56",
+      "ancho": 328,
+      "alto": 80,
+      "bytes": 1764
+    },
+    {
+      "archivo": "assets-derived/m/masks/sofi/eyeliner-smoky.webp",
+      "origen": "assets-premium/masks/sofi/eyeliner-smoky.webp",
+      "sha256_origen": "f01556f298328c2fba70a7e004f9c88d138aaf10efb581783ed9ea8a07ee115b",
+      "sha256": "3c319f5de5e134faf37a735c4a5d3120e15033ecb4a5d1cdb122cc009fb529ba",
+      "ancho": 324,
+      "alto": 86,
+      "bytes": 1042
+    },
+    {
+      "archivo": "assets-derived/m/masks/sofi/eyeliner-wing.webp",
+      "origen": "assets-premium/masks/sofi/eyeliner-wing.webp",
+      "sha256_origen": "8b81af63b3b55a42b91904eeaec009fa4cca933a93848325da61a5d30ffa5b9a",
+      "sha256": "95c17a10ac0a92c4afa2bc59360ed2446146ee13d557f40dc547041091716eb8",
+      "ancho": 316,
+      "alto": 76,
+      "bytes": 1484
+    },
+    {
+      "archivo": "assets-derived/m/masks/sofi/eyeshadow.webp",
+      "origen": "assets-premium/masks/sofi/eyeshadow.webp",
+      "sha256_origen": "6442da351e28fa426627a142ee8972eade4417cdea75e39dc9153c59a95167ff",
+      "sha256": "f79b1e5696f3ae98746791c1ce301113056704f6aaa92414742284800a6e6c2f",
+      "ancho": 300,
+      "alto": 78,
+      "bytes": 822
+    },
+    {
+      "archivo": "assets-derived/m/masks/sofi/gloss.webp",
+      "origen": "assets-premium/masks/sofi/gloss.webp",
+      "sha256_origen": "aaabd91d8befd63aed1ed74617b703248b28b5978398b40399b5e0edca89d2d6",
+      "sha256": "b660ba734ae0c1dae4effe120ebe6047211fc630c4b5f1c5def9f8ac06e392eb",
+      "ancho": 66,
+      "alto": 58,
+      "bytes": 354
+    },
+    {
+      "archivo": "assets-derived/m/masks/sofi/highlighter.webp",
+      "origen": "assets-premium/masks/sofi/highlighter.webp",
+      "sha256_origen": "1ce211158b6829566c39b8256e444844cb83d56f1d2acd32d21b853c4902068e",
+      "sha256": "cba20e48aee2a7fdece8f69da09f3d52a605cb1fbdaf7dba76310e66daa65807",
+      "ancho": 284,
+      "alto": 184,
+      "bytes": 784
+    },
+    {
+      "archivo": "assets-derived/m/masks/sofi/lashes-drama.webp",
+      "origen": "assets-premium/masks/sofi/lashes-drama.webp",
+      "sha256_origen": "db40263a668019e3b9dccea29b24cd31b72ff73c2cb9b5519963cc3d6b6fea79",
+      "sha256": "fec4d0d91c5f337fbe68ff05a102cfc7b6b3bb045bdff3db15f8753ed3f0747f",
+      "ancho": 320,
+      "alto": 52,
+      "bytes": 2216
+    },
+    {
+      "archivo": "assets-derived/m/masks/sofi/lashes-natural.webp",
+      "origen": "assets-premium/masks/sofi/lashes-natural.webp",
+      "sha256_origen": "2eefae79859987d3ccc3b7503f114bc3966ea2b1e993193e87fb27ea1a19aa25",
+      "sha256": "1fc68854318ae1a625c1a2ce67f4528a062992f06f5a00bad04b4e11ced6309b",
+      "ancho": 300,
+      "alto": 42,
+      "bytes": 890
+    },
+    {
+      "archivo": "assets-derived/m/masks/sofi/lashes-volume.webp",
+      "origen": "assets-premium/masks/sofi/lashes-volume.webp",
+      "sha256_origen": "a42168138b3cacfedb98d151288bc5953defc47adddb6d441b96f2e515e51e31",
+      "sha256": "34dfa2a023f0823613b955e91bb96a6d5867642e18cf14e7d14d39d931db6509",
+      "ancho": 312,
+      "alto": 46,
+      "bytes": 1612
+    },
+    {
+      "archivo": "assets-derived/m/masks/sofi/lips.webp",
+      "origen": "assets-premium/masks/sofi/lips.webp",
+      "sha256_origen": "2df57f815d5ab7f95b4ce82ee3e5af006365b521e7fae9970f5bffdfdcc48d21",
+      "sha256": "36c4c57fd724c4fdfc98d922e5546738ee04a3056a11dada042177a7ad739dfe",
+      "ancho": 122,
+      "alto": 82,
+      "bytes": 710
+    },
+    {
+      "archivo": "assets-derived/m/masks/vera/blush.webp",
+      "origen": "assets-premium/masks/vera/blush.webp",
+      "sha256_origen": "0cb3e84f13339289edda2a88ef3a0f52d86e85f0e4c2e26fd8f60920006f72e8",
+      "sha256": "59dd30d94e88cbee8e7579f0467e9cfd7d4fb16e757a94fd97e216808dce5dc8",
+      "ancho": 316,
+      "alto": 112,
+      "bytes": 868
+    },
+    {
+      "archivo": "assets-derived/m/masks/vera/brows.webp",
+      "origen": "assets-premium/masks/vera/brows.webp",
+      "sha256_origen": "4f4e4ffdef5e8f4f9daf24486dd9c20b96878f4705812bf95d13ca74842c4440",
+      "sha256": "d3373fdf6c8038109e84f093689ce0bd88a3935900a39e92a209164727a386ef",
+      "ancho": 326,
+      "alto": 52,
+      "bytes": 1140
+    },
+    {
+      "archivo": "assets-derived/m/masks/vera/eyeliner-cat.webp",
+      "origen": "assets-premium/masks/vera/eyeliner-cat.webp",
+      "sha256_origen": "9d206c7b199743168b4beda34b029c8d4a539ce457cc2cb91c20a0690930d435",
+      "sha256": "6a32d78215ca753117fefc4d0140c09b4bd82e5d688c7ce8d1dc7db4d96258e9",
+      "ancho": 324,
+      "alto": 84,
+      "bytes": 1744
+    },
+    {
+      "archivo": "assets-derived/m/masks/vera/eyeliner-smoky.webp",
+      "origen": "assets-premium/masks/vera/eyeliner-smoky.webp",
+      "sha256_origen": "2bf5e09d1a74a96acf100e4fa51db6b155533f8ee1bc438615ce58f456dce1f4",
+      "sha256": "c95fb8f590b5c71b4a73866f88590f71df9b74260d162074e3c1220a036ed471",
+      "ancho": 320,
+      "alto": 88,
+      "bytes": 1100
+    },
+    {
+      "archivo": "assets-derived/m/masks/vera/eyeliner-wing.webp",
+      "origen": "assets-premium/masks/vera/eyeliner-wing.webp",
+      "sha256_origen": "cf39892bc62a3321d07ee02d39d83267de8965448208d49332ff4a47e9eee85d",
+      "sha256": "b1cc5d968a8d2aa5e2a1f2311f44849f7c8e48f14a87d700acaf2f7aa125e658",
+      "ancho": 312,
+      "alto": 80,
+      "bytes": 1430
+    },
+    {
+      "archivo": "assets-derived/m/masks/vera/eyeshadow.webp",
+      "origen": "assets-premium/masks/vera/eyeshadow.webp",
+      "sha256_origen": "2cf761ebfb631548225fc7743d4b30d05fe408d3e22b66d433c0cb2176d6a85b",
+      "sha256": "5ef0e9043bff8dd196c25fd052affcc2fe308cf356218c254ba9b01e7081f86c",
+      "ancho": 296,
+      "alto": 82,
+      "bytes": 802
+    },
+    {
+      "archivo": "assets-derived/m/masks/vera/gloss.webp",
+      "origen": "assets-premium/masks/vera/gloss.webp",
+      "sha256_origen": "e11e6b8b439921e9f8b86d2987d1e93318ff4f020019509f077b107a36c4761e",
+      "sha256": "2a3b3f9aac7db4e4c15e7aebdb7d443cf62ac7bef8a16d9c6889e22827efcf9f",
+      "ancho": 64,
+      "alto": 58,
+      "bytes": 344
+    },
+    {
+      "archivo": "assets-derived/m/masks/vera/highlighter.webp",
+      "origen": "assets-premium/masks/vera/highlighter.webp",
+      "sha256_origen": "c754d8fa69c5466de2f2fb4e6fda732471eed7e015b864a12cbf85d08fb91d83",
+      "sha256": "fb41d81a1047c10fc5d737b2dbdfe51898207fd240602871bb14ca571a40d0e1",
+      "ancho": 284,
+      "alto": 180,
+      "bytes": 796
+    },
+    {
+      "archivo": "assets-derived/m/masks/vera/lashes-drama.webp",
+      "origen": "assets-premium/masks/vera/lashes-drama.webp",
+      "sha256_origen": "36c11064c6487fd8b29bda9db1410f611012ed705638026d3fb20b7765c67aa2",
+      "sha256": "1e75af79dfece792dec951660d6e1688dd058f75c33f03da6d15ec324332eef8",
+      "ancho": 316,
+      "alto": 56,
+      "bytes": 2192
+    },
+    {
+      "archivo": "assets-derived/m/masks/vera/lashes-natural.webp",
+      "origen": "assets-premium/masks/vera/lashes-natural.webp",
+      "sha256_origen": "ad4965aedb4293dfb8a0fa8594e388ab30597a5420f1d0e58da56f42fb589ae9",
+      "sha256": "8817477bc3f4abd60978f4bf7adf0d359229a3792be24e05d47309f2c3f40e91",
+      "ancho": 296,
+      "alto": 44,
+      "bytes": 830
+    },
+    {
+      "archivo": "assets-derived/m/masks/vera/lashes-volume.webp",
+      "origen": "assets-premium/masks/vera/lashes-volume.webp",
+      "sha256_origen": "8163db8fd246d3e4850aef8ca93525b62906af706bb5c5df30c3311287363512",
+      "sha256": "e5617564a288dbee3287a33efafae66f701a340c2e2c894657c9668d3369a195",
+      "ancho": 308,
+      "alto": 50,
+      "bytes": 1610
+    },
+    {
+      "archivo": "assets-derived/m/masks/vera/lips.webp",
+      "origen": "assets-premium/masks/vera/lips.webp",
+      "sha256_origen": "ea79efbc9c8f0657e0e475875933bd0360f6b9333a54f7ea4c5450e4b7f0b3de",
+      "sha256": "25433cc12b74bd1cc9358f21e373b0a8baffbfabb7ed1b205b88e4b4893b4f17",
+      "ancho": 118,
+      "alto": 80,
+      "bytes": 700
+    },
+    {
+      "archivo": "assets-derived/m/nail-designs/chrome.webp",
+      "origen": "assets-premium/nail-designs/chrome.webp",
+      "sha256_origen": "b7c9e8d18aad107d0d2a784ffe3452696f9b7c1a3f8ca43cc77cac7b302dce83",
+      "sha256": "d3a7316577afab346d10acb5b187b02c24b82d5af2fdd9b6a179f124be9a0574",
+      "ancho": 324,
+      "alto": 46,
+      "bytes": 1990
+    },
+    {
+      "archivo": "assets-derived/m/nail-designs/french.webp",
+      "origen": "assets-premium/nail-designs/french.webp",
+      "sha256_origen": "e90ea2a78aed06a5ad96c3e06035ce6bfb88bb62a4d85259d237c2368ea7a4d8",
+      "sha256": "3f38b5c19e038f688e1ec4afe12b78c808d22b4aaf1a1e15ca8558a8ded554b0",
+      "ancho": 324,
+      "alto": 46,
+      "bytes": 1832
+    },
+    {
+      "archivo": "assets-derived/m/nail-designs/glitter.webp",
+      "origen": "assets-premium/nail-designs/glitter.webp",
+      "sha256_origen": "7176b88b82ca33eaedba132d3ef7e60ef740f8a248c2d723b9e350af15acb324",
+      "sha256": "751f2d4e9d51fa1a34bc6b54055eb30eecc009e3dec584b8823f54a63d819571",
+      "ancho": 324,
+      "alto": 46,
+      "bytes": 2248
+    },
+    {
+      "archivo": "assets-derived/m/nail-designs/hearts.webp",
+      "origen": "assets-premium/nail-designs/hearts.webp",
+      "sha256_origen": "ebda19c78705f67277b4c660819833386cab6430823c4e9758d7994dc374cd7d",
+      "sha256": "7545dc77650a3aa958bcd49dfac18acbf1db6fde3aefb2f28d51020565a03594",
+      "ancho": 324,
+      "alto": 46,
+      "bytes": 2210
+    },
+    {
+      "archivo": "assets-derived/m/nail-designs/leopard.webp",
+      "origen": "assets-premium/nail-designs/leopard.webp",
+      "sha256_origen": "1f640370ca956b8dc5084394b3c048e3fb70af6224e96468fe3315a4a92af935",
+      "sha256": "7082468d76fdc658e0e1185fc8286698402422e4213edb698f3e0b52f5b86811",
+      "ancho": 324,
+      "alto": 46,
+      "bytes": 2368
+    },
+    {
+      "archivo": "assets-derived/m/nail-designs/stars.webp",
+      "origen": "assets-premium/nail-designs/stars.webp",
+      "sha256_origen": "d32ce82dc3b879c05e4c790d96513f862e341eb704d65a67960d2a9190c88991",
+      "sha256": "9d3299c91be9c975e7d1cad20fb83c070ad8bf0dbf5c5a30b963438f20ff81c0",
+      "ancho": 324,
+      "alto": 46,
+      "bytes": 1760
+    },
+    {
+      "archivo": "assets-derived/splash/lia.webp",
+      "origen": "render del look inicial de lia (capas originales de assets-premium)",
+      "sha256": "0bb4fcf6514c3b8fb41f96dd78bfa6d9d9f6f7aa885341ef62ba48ef4dd60393",
+      "ancho": 800,
+      "alto": 2060,
+      "bytes": 192008
+    },
+    {
+      "archivo": "assets-derived/splash/nina.webp",
+      "origen": "render del look inicial de nina (capas originales de assets-premium)",
+      "sha256": "b67dcd7425c1aa929321d7400eb980237283e7e114d8b1bd86b656ae3816f8bc",
+      "ancho": 800,
+      "alto": 2060,
+      "bytes": 197216
+    },
+    {
+      "archivo": "assets-derived/splash/sofi.webp",
+      "origen": "render del look inicial de sofi (capas originales de assets-premium)",
+      "sha256": "98e43879c97fd6ae8e5a0d9abb6ad01d3a04789a831eceacffbb1883459cb68f",
+      "ancho": 800,
+      "alto": 2060,
+      "bytes": 176938
+    },
+    {
+      "archivo": "assets-derived/splash/vera.webp",
+      "origen": "render del look inicial de vera (capas originales de assets-premium)",
+      "sha256": "4ba5d9871ad93b4c4dd8fa6f07af46e238f2bf0f29cc5f097cfa08109afcb581",
+      "ancho": 800,
+      "alto": 2060,
+      "bytes": 167574
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/bag-baguette-black.webp",
+      "origen": "assets-premium/items/bag-baguette-black.webp",
+      "sha256_origen": "3d455f26888a5d5e409f81ed98c2a85ec0bd17140d178c246363a9e5197ba6a9",
+      "sha256": "dcfe68f572dec9ae02773e921fdf569d2fa774765542388ee68ce9f2d23ad633",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 10388
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/bag-baguette-cream.webp",
+      "origen": "assets-premium/items/bag-baguette-cream.webp",
+      "sha256_origen": "7b785dacdf7b770a7ee6e2eb7740b8e39d31735ce99ea35f35832870279a617f",
+      "sha256": "1a0b1a0f83770aca1c6c4882b1464fed5ce036f6b23771698721cfed54d8446a",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 10864
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/bag-baguette-pink.webp",
+      "origen": "assets-premium/items/bag-baguette-pink.webp",
+      "sha256_origen": "34cfc85bdc6661c930f7df9cc325a027e6d76eac87817a2d6027aab354c85c80",
+      "sha256": "35398c847382d7759edf56734452eb146b96ce2eb6a57d76a8326974d0a3bda1",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 10306
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/bag-heart-chrome.webp",
+      "origen": "assets-premium/items/bag-heart-chrome.webp",
+      "sha256_origen": "32bf602a86389b78496e36114d9380ba6e042a920bf02d1932e114e9d068601e",
+      "sha256": "a66fa6bc6bb131e53f19bf2558824f92bfba416a0e49b890c9e854be4d6f785d",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 11198
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/bag-tote-glitter.webp",
+      "origen": "assets-premium/items/bag-tote-glitter.webp",
+      "sha256_origen": "a2ab2000649c62d14ab0864ebeada2e9e3bf3da64ba8365b9b23c3a92c14bf1a",
+      "sha256": "56c4a2501d30e63b7501b5af43c592d410a2b3337d7a66f681ff45a56913d8c2",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 13990
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/belt-brown-gold.webp",
+      "origen": "assets-premium/items/belt-brown-gold.webp",
+      "sha256_origen": "3b2eacd1b034158e117679f178b7a8daefb5c002f6b9ce5045c7c203d4d6b97a",
+      "sha256": "052d658aba0a1553cc21ab59f6ac2159b2bc89b24f3e5535b24340610e449de3",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 6148
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/belt-studded.webp",
+      "origen": "assets-premium/items/belt-studded.webp",
+      "sha256_origen": "cf9ec2c4b2bb5f87b2a9fc780a0a90529e55965c430702a485427fb1123d50c3",
+      "sha256": "8cb8c5691e7f1d7fa2a81d45e18ea64c45804614905587d4cd1ef52bada6f925",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 6270
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/bracelet-bangles.webp",
+      "origen": "assets-premium/items/bracelet-bangles.webp",
+      "sha256_origen": "cd59030e4da7b594c2763554217fd58f1ca737d6c7560dcd9ae74f7433bba094",
+      "sha256": "4c54937679308dad56aea28ef3c363db0a51c30461b4d530c0cea6d280dbe24d",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 9384
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/bracelet-studded.webp",
+      "origen": "assets-premium/items/bracelet-studded.webp",
+      "sha256_origen": "a45a0e2839812ab05d3df0a933ffc35f18e3acdc3b000e029eec878735b71a9c",
+      "sha256": "f8007d687a3fff22f77440f713003089c3d297f5d14532bf59b9ee4edbed960d",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 3774
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/dress-babydoll.webp",
+      "origen": "assets-premium/items/dress-babydoll.webp",
+      "sha256_origen": "82956b1aa6ed665fd983e0b4b24cf39342fe1d98fe5b18fd96229be903e60d94",
+      "sha256": "71118ae0793ae44db0b351ba9f9a67763e9c350a0741173dc4c1d16bc6cfe19d",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 19704
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/dress-glitter-mini.webp",
+      "origen": "assets-premium/items/dress-glitter-mini.webp",
+      "sha256_origen": "b545a832f0384b2d99a4f83cc0bb4d6c087f9b1d7b4cb08e2b5992d3aada4edd",
+      "sha256": "74be2c9b2dc948416c7df031a453b2aca6f16fd2dc11c8496202872978089cd6",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 24160
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/dress-slip-satin.webp",
+      "origen": "assets-premium/items/dress-slip-satin.webp",
+      "sha256_origen": "83cf866e571f225908f8233be554a5558afddbf431a5902eca3521bbc4ad1572",
+      "sha256": "1a69413fe6ab6db4bd66f577d1f1d87a221462be392f77229e76c89ec9c07bba",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 16404
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/dress-star-bodycon.webp",
+      "origen": "assets-premium/items/dress-star-bodycon.webp",
+      "sha256_origen": "9353b03c67ec72502c9ed48cc62b2ad3fbd4152ea92281afca99e6e7970cfefa",
+      "sha256": "d0a27108c01bb7b4c67fdb51fa5f6ff117eca3673b53ea6f35963afcb8d125d5",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 13748
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/earrings-drops.webp",
+      "origen": "assets-premium/items/earrings-drops.webp",
+      "sha256_origen": "ea64ba37b66d7c0729556e3e677fbb85339fa959464a15fb628333e06304c384",
+      "sha256": "997ec42105f204737ecb5e14d43e20d04ace3c8ba22620f7fb7735e15fd29ce0",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 5366
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/earrings-hoops-gold.webp",
+      "origen": "assets-premium/items/earrings-hoops-gold.webp",
+      "sha256_origen": "d34be76979d25c1dffd7cd389f0d73174413b3408a049db86f458a4c130d3f7e",
+      "sha256": "19fd776e0b56727e65e29ccab20f343aa70f5b98641ec684cfdef4f0a181d2e0",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 10936
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/earrings-hoops-silver.webp",
+      "origen": "assets-premium/items/earrings-hoops-silver.webp",
+      "sha256_origen": "cc656eb9ecff3e6784f8879d59526294f5f1e92dcb589149aeaf3be119cb259a",
+      "sha256": "ee20231dc4a8b3a7405b6ec2e94d34bbc36e7967dd46fafe050fe9bfe5cd40c1",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 9764
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/earrings-stars.webp",
+      "origen": "assets-premium/items/earrings-stars.webp",
+      "sha256_origen": "b326bb6d4356441c03cd7129fbb4987e881d28e3b035e9c51ecc4b14b89041b6",
+      "sha256": "d5ada96c785ab9749e1867747bee5f855e5e0995f34fcacff8b16dbb743fdb2e",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 5200
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/glasses-cat-pink-head.webp",
+      "origen": "assets-premium/items/glasses-cat-pink-head.webp",
+      "sha256_origen": "b0d07170c78c93d3aa0068fc988d07891c41e3afdf73da80899c79803c3783b0",
+      "sha256": "6e5755f04cf24e95a76ad982d70ff580aff004ad7691af1311e3aa9fbae38fe6",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 10830
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/glasses-cat-pink.webp",
+      "origen": "assets-premium/items/glasses-cat-pink.webp",
+      "sha256_origen": "d6fbc70cd1e25b60e7ff163eef04c58b16b920da07cecbc21af6fe41ff0242dd",
+      "sha256": "511118c5c633a4f21c54368743c514a5d6e0f2bb62a0bd2d9ff4ed40c9cb80c9",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 11218
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/glasses-heart.webp",
+      "origen": "assets-premium/items/glasses-heart.webp",
+      "sha256_origen": "78106d8c1b9efdf98a725713b20756ef4bb09118400cbb48eb8f0055ab8ae0c2",
+      "sha256": "63694e93d18c2ea8800c8b7763f9ba956e8a82c0cc993becb7ac1d0698d4360d",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 12056
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/glasses-round-chrome.webp",
+      "origen": "assets-premium/items/glasses-round-chrome.webp",
+      "sha256_origen": "8c29e7803e7903876256308c7313364409bf7ea44b7a4605778affa7d4bae26e",
+      "sha256": "4de15e2fa1c810b0cc29d0ab545cc54180155c0c388fe39407f612325e2a15a6",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 11072
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/hair-clips-gold.webp",
+      "origen": "assets-premium/items/hair-clips-gold.webp",
+      "sha256_origen": "699a6562ed0db753dfc2a11f80505b35cdaf5cbed79f92ad07d816de3b4f18f1",
+      "sha256": "96abee36d0c968b923a79dc430d251145c76415e0405207a44d279e91598e037",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 3726
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/hair-headband-pink.webp",
+      "origen": "assets-premium/items/hair-headband-pink.webp",
+      "sha256_origen": "9571989d44babd91136b5791e6c04dbec1fb11528d2512d8c039f1c83c0051dc",
+      "sha256": "2d7c65ba6585ebbd60cf830930429d0a18f53bbf4d87439ac4e81255691f7e51",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 7890
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/hair-star-clip.webp",
+      "origen": "assets-premium/items/hair-star-clip.webp",
+      "sha256_origen": "113415fe3a0f58c871fb1a49088eab2c9ef352d0496189b605663f594e2b6792",
+      "sha256": "c8138032d33a26d79f0008a9f76853572e7d049faad7aedfead259465b85e33c",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 2886
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/jacket-bomber-lilac.webp",
+      "origen": "assets-premium/items/jacket-bomber-lilac.webp",
+      "sha256_origen": "713424d9507131a8fe807d9b06a2c4856a13e64f2f3e27a881950c72a46e60c6",
+      "sha256": "6e0616bb0eb36537d34420f28648234c668ffed80f680534c56514035fdc2099",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 24412
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/jacket-denim.webp",
+      "origen": "assets-premium/items/jacket-denim.webp",
+      "sha256_origen": "2ee47101091fab6b331aaa980115823778c1e5369d35ac3aab02ec4392c1b970",
+      "sha256": "8b0df1cd28a70e6e99a2611a28d742300cc2c4f22bf6c3d53f582095d0802b1a",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 27446
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/jacket-fur-black.webp",
+      "origen": "assets-premium/items/jacket-fur-black.webp",
+      "sha256_origen": "68dc83d935070ec658a73242d27db1924d0164d7ad11a84af6f4823c4eabf24b",
+      "sha256": "a1dd4e051afb73905a07b9dae17ada0d22de983ae8bd30468b01227743dc75de",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 20502
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/jacket-fur-pink.webp",
+      "origen": "assets-premium/items/jacket-fur-pink.webp",
+      "sha256_origen": "c92171f6d166f1dfe85720ec3f89ac7d0aca6491ccf517cd25762b38cb8ce107",
+      "sha256": "b872f0bfce6b10af98d9f7bdc55fa4f9bce0b3f0f8314d890ce97c07d3064bce",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 26596
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/jacket-moto.webp",
+      "origen": "assets-premium/items/jacket-moto.webp",
+      "sha256_origen": "b05202c6742525772b966763b892355553e8029c86291e2806fef08dd83c852f",
+      "sha256": "27a664dce74361264bb27e653a206de451e4625d3bc39320b4340eb0923b57ac",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 18548
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/necklace-choker.webp",
+      "origen": "assets-premium/items/necklace-choker.webp",
+      "sha256_origen": "8046d213d28ba569aac6111e1e0127ddd9019cec9c4407aa309ec0a1c912fb3a",
+      "sha256": "a82929ba4de057ce4f8209513218f0ef7110ca7208807f5ef9b9ccbe3edbed5b",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 2618
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/necklace-heart.webp",
+      "origen": "assets-premium/items/necklace-heart.webp",
+      "sha256_origen": "5393570928f228826506dad236d5de9c9f228b1f5f70efdf0295e706e49f2dae",
+      "sha256": "4a3d7750a6d8f0458a65ffdca86537eb3db49a79b19719183e2278aab229d1e6",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 9978
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/necklace-pearls.webp",
+      "origen": "assets-premium/items/necklace-pearls.webp",
+      "sha256_origen": "024d1697a4daa6d72976ec525dd21bbea041d0fdfa83298ddde192bfd9ad7fa8",
+      "sha256": "09b0f3c76db8b715f999a3235cb4e85d92230b1d6dcdc53d768dc82ba49262e3",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 5814
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/pants-cargo-black.webp",
+      "origen": "assets-premium/items/pants-cargo-black.webp",
+      "sha256_origen": "c56fc8bef4ce301cc4115ee6747db65e6cf3b5bc4c23a73846a945cb39dd38e1",
+      "sha256": "916f2577c07222f7b5dc4b64da1e35540edf44d27f71fd2d1dbc7e5107c9ac63",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 16526
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/pants-cargo-denim.webp",
+      "origen": "assets-premium/items/pants-cargo-denim.webp",
+      "sha256_origen": "120e734c13bdde4637344f21fce47cc12343a82d1054f845d71c080fff1fa549",
+      "sha256": "f9567e704ab3f7e30f322626a99fe3b9da4d401af69ae34c74f7fe56f97aa3f3",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 18196
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/pants-flare-pink.webp",
+      "origen": "assets-premium/items/pants-flare-pink.webp",
+      "sha256_origen": "8ee7dfd775f70c49c72ed5c963b6433c5addf1a106a6f80e8722bd76d8f6cca9",
+      "sha256": "bc6c448f7871841379c21dee6f4ffe24093b427bb1d2f463bbdf43cf389dcedc",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 16332
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/pants-skinny-leather.webp",
+      "origen": "assets-premium/items/pants-skinny-leather.webp",
+      "sha256_origen": "6adaa9e8e3c29fbaa22c639c910dfc253abcd2294fc7ad7b03f640ea6acbaf29",
+      "sha256": "97249964f5398ca11a057c97056b717e2333726710fa006445fc9ba2367fa269",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 12652
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/pants-straight-light.webp",
+      "origen": "assets-premium/items/pants-straight-light.webp",
+      "sha256_origen": "36e9d9626b281b757ad32e92c0b845b6b448f46e84849ca1d25d2cd4f97bdb73",
+      "sha256": "a65c996da366b1a4827ec51a180ae8bd7f97add1a891639b16c0abd32937758e",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 15020
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/shoes-boots-black-warm.webp",
+      "origen": "assets-premium/items/shoes-boots-black-warm.webp",
+      "sha256_origen": "057dadd25bbbbe4244e87107e5c9e154d64585e976932f78d2627a98ef978320",
+      "sha256": "519c29b58f627e90ecd0da87e310902996e7d2a6609ae4291219c3d4158585f9",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 16514
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/shoes-boots-white.webp",
+      "origen": "assets-premium/items/shoes-boots-white.webp",
+      "sha256_origen": "30dc9ebef364cf332e12381f39b6fc4b08d9609f42949846ec87fddf747adbe0",
+      "sha256": "b17273253da99ae66f7e37a72a01472f95aed680f5d56bc3f2fe777adcdb8d93",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 15754
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/shoes-heels-chrome.webp",
+      "origen": "assets-premium/items/shoes-heels-chrome.webp",
+      "sha256_origen": "59634289ba7f92c4ce18897976e36e6a855c3e03d6baa5903cf61c3d6e67d4eb",
+      "sha256": "d76ba530a0357b1fdf32d9fc2b3cdfd30adcc8e73868045a3f532c8bbcfe2cb5",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 10336
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/shoes-heels-pink.webp",
+      "origen": "assets-premium/items/shoes-heels-pink.webp",
+      "sha256_origen": "45e743fb8e93153ae394a73999194c59cdf43773bc9a8eac55552f775275e3ce",
+      "sha256": "8906ff8a2e4ce402a5054081c7ba62bef3b5473adc7e7beb4fe216e4f59adbb1",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 10994
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/shoes-knee-pink.webp",
+      "origen": "assets-premium/items/shoes-knee-pink.webp",
+      "sha256_origen": "0d60acc04760902e87d3291abc358c56b99af4a24eff1497f43b2bb3c638ae5f",
+      "sha256": "840977917dbbab8c2a41c7072ac360b7df7d58995c80d24d0ad903f57741d188",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 16546
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/shoes-maryjane.webp",
+      "origen": "assets-premium/items/shoes-maryjane.webp",
+      "sha256_origen": "d9be2d878edcf703360cb8610aa91916b0fc3bb1774e382db9b85620df956fd9",
+      "sha256": "dd59cae65cebdacc41ba7f346c90334aafd7989879e51de7cda09a513bafb63e",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 8340
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/shoes-platform-black.webp",
+      "origen": "assets-premium/items/shoes-platform-black.webp",
+      "sha256_origen": "72c7bbd49e2b2e801245983ac36f58a941764e2b3f09d95d065b495c03cc8d9d",
+      "sha256": "c4da3b7ef6d949904dff0e5fe183b8ad2e7451dc8e5bb08588d24d1b3fca51ef",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 12672
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/shoes-sneaker-chunky.webp",
+      "origen": "assets-premium/items/shoes-sneaker-chunky.webp",
+      "sha256_origen": "63992d0c4ceed9b141a67c01b1b36696f2ce6b1ec1a7ef74a39fa35910513cfd",
+      "sha256": "4bffd64d9fbac7f80ce664ad86b720bd48533cfc372a26e2ee9e5a1483407524",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 8960
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/shoes-sneaker-lilac.webp",
+      "origen": "assets-premium/items/shoes-sneaker-lilac.webp",
+      "sha256_origen": "ced4045a5f358c27680b02e905efbce779686999e4e90ac98923d7fd9afcbd00",
+      "sha256": "30be62b76d2c5956e24926bc8f65159e88359b8863429d166df508f22a83aabd",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 9118
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/skirt-denim-mini.webp",
+      "origen": "assets-premium/items/skirt-denim-mini.webp",
+      "sha256_origen": "73f0e633fb08b97790097427c958f29ffa0f4e6451db9f521aecd3ded0411df5",
+      "sha256": "2bd6fe4b16e45743d5d1838301fb91702cb0c2ef69120e3aebfc9a41527f86c8",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 5600
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/skirt-olive-utility.webp",
+      "origen": "assets-premium/items/skirt-olive-utility.webp",
+      "sha256_origen": "5eede74914a5ae807521637686004aa5d1632e1617bde9af4e78258d9a227eef",
+      "sha256": "a8be996b54222165b0052be27924103309345b7b049f926176a6c9f59621fe65",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 4754
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/skirt-plaid.webp",
+      "origen": "assets-premium/items/skirt-plaid.webp",
+      "sha256_origen": "e35ab243be20a56397a59f9daea78e3baa9af661852a7d5d78f74c0c2382495e",
+      "sha256": "be4001361652df97a6636df48d8221ccf2893708eb5046a047c1768f02e2ecdf",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 6600
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/skirt-pleated-pink.webp",
+      "origen": "assets-premium/items/skirt-pleated-pink.webp",
+      "sha256_origen": "8231f0238602d49f792f0db08142c6516c948e448d9e13fc450c22abdc116b38",
+      "sha256": "5a4b2aa897c35dadd2fd796b145bfad5e25df340bf75b98abd1e86fb98b8ad53",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 7224
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/top-baby-tee.webp",
+      "origen": "assets-premium/items/top-baby-tee.webp",
+      "sha256_origen": "d3e7b7a3d6a4836250c2173ac63e6400b682f1815d058afd78f85ec8a8c091fa",
+      "sha256": "d92f1ff7ef69945d59db6533689e08e87fd5d7cb290a890392af80a368685666",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 34342
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/top-butterfly-cami.webp",
+      "origen": "assets-premium/items/top-butterfly-cami.webp",
+      "sha256_origen": "ec87a63eba210b71e685b4223f7da5438a2ea9c20759c2c6996fab2fdfa6d6ae",
+      "sha256": "c354db74f64b24f698ba8c30e88c34bad04d8002a00fff7dd9dad8e6bad2e1aa",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 23504
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/top-chrome-halter.webp",
+      "origen": "assets-premium/items/top-chrome-halter.webp",
+      "sha256_origen": "4b1df01987437e96cd6a47bef636a806bf636d039cfa964a0392df6fdc4e2714",
+      "sha256": "4dbded54631788a11bf2e9181a01008eb64e467e70af6b878998410b04e680f7",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 24216
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/top-heart-cami.webp",
+      "origen": "assets-premium/items/top-heart-cami.webp",
+      "sha256_origen": "f9c84504a5e7c7ac6c019e1705bcf19feafbe992cb26c2bc5132680fa4a1de1f",
+      "sha256": "ec01be8a787fe9316b320fc8a759b8acf54c7abdbe65a1985e100f30a7d57fa2",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 16566
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/top-knit-long.webp",
+      "origen": "assets-premium/items/top-knit-long.webp",
+      "sha256_origen": "b3794bb18ce4a62e13e6643f622d2a5585ede7aecf95875bfb1ea06ab002c064",
+      "sha256": "059f99e77d8926c41948c5b9ffd6f0f976a8086a61c632a108a9261707c9d8ee",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 32330
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/top-leopard-corset.webp",
+      "origen": "assets-premium/items/top-leopard-corset.webp",
+      "sha256_origen": "507302719417252d216d27046d7ccc00656eec8d3687a07fd91a470e2f82c1ff",
+      "sha256": "721168e3c8f8d97269b2392933325c9f352f7f192f68b1303821b3c23a4fa4ae",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 31300
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/top-lilac-puff.webp",
+      "origen": "assets-premium/items/top-lilac-puff.webp",
+      "sha256_origen": "922eb9b3588eb946b8bfaef8e7277a6a72c693a3106568bcb6f6b500ebd8ca02",
+      "sha256": "6e7641308176121afb0f16a942c221f156f1c87ace49d124cd9cea8b51b4961e",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 23856
+    },
+    {
+      "archivo": "assets-derived/thumbs/items/top-star-tank.webp",
+      "origen": "assets-premium/items/top-star-tank.webp",
+      "sha256_origen": "bf312ede27b1435289df1b6b7bb29250c058368d4509bfe89fd8df6894ec0921",
+      "sha256": "6f2456dbf2b9988d40231daed3e7286ff25eeaf4f6749164796464987ec83fed",
+      "ancho": 320,
+      "alto": 320,
+      "bytes": 23596
+    }
+  ]
+}

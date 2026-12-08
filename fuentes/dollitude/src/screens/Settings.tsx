@@ -6,7 +6,7 @@ import { Modal, ScreenHeader, Slider, useToast } from '../components/ui';
 import { ALL_PRODUCTS_COUNT } from '../state/game';
 import { useGame } from '../state/store';
 import { Scene } from '../components/Scene';
-import { premium } from '../engine/premium';
+import { original } from '../engine/premium';
 import { inventoryStatus } from '../engine/inventory';
 
 function Toggle({ label, checked, onChange, desc }: { label: string; checked: boolean; onChange: (v: boolean) => void; desc?: string }) {
@@ -113,7 +113,7 @@ export function SettingsScreen() {
 }
 
 function AssetStatus() {
-  const st = inventoryStatus(premium);
+  const st = inventoryStatus(original);
   const pct = st.required ? Math.round((st.present / st.required) * 100) : 0;
   return (
     <section className="glass card" aria-label="Recursos gráficos">

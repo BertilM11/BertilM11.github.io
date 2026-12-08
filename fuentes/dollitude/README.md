@@ -70,6 +70,22 @@ Toda la dirección artística está aprobada. Las huellas SHA-256 de los 158 rec
 
 El motor dibuja los recursos PNG/WebP de `assets-premium/` por capas. Si falta alguno, usa el arte vectorial provisional como respaldo. Inventario exacto en [ASSETS_REQUIRED.md](ASSETS_REQUIRED.md) (`npm run assets:inventory`). Cambios en [CHANGELOG.md](CHANGELOG.md).
 
+### Móviles (1.0.1): recursos derivados y perfiles de calidad
+
+En iPhone y iPad, WebKit cierra la pestaña si las imágenes decodificadas superan su límite de memoria. Cada capa original de 1600 × 4000 ocupa 24,4 MiB en RGBA. Por eso el juego usa **recursos derivados**, generados a partir de los originales, que no se modifican nunca:
+
+```bash
+npm run assets:derive   # recortes, variantes al 40 %, primeros planos y miniaturas → assets-derived/
+npm run assets:splash   # muñecas de la portada prerenderizadas (requiere: npx playwright install chromium)
+```
+
+- **Perfil «móvil»** (pantallas táctiles): capas ligeras para el cuerpo entero y recortes a resolución original para los primeros planos de rostro y manos.
+- **Perfil «escritorio»:** los originales, sin cambios.
+- Para probar un perfil concreto: `?perfil=movil` o `?perfil=escritorio`.
+- `assets-derived/MANIFEST.json` registra el original y la huella de cada derivado.
+
+Detalles y mediciones en [docs/MOVIL_1.0.1.md](docs/MOVIL_1.0.1.md).
+
 ### Documentación del arte y de la interfaz
 
 - Personajes: [docs/BASE_PERSONAJES.md](docs/BASE_PERSONAJES.md), [docs/REVISIONES_ARTE.md](docs/REVISIONES_ARTE.md)

@@ -3,7 +3,7 @@ import { HAIR_COLOR_BY_ID, HAIR_STYLE_BY_ID } from '../data/beauty';
 import { ITEM_BY_ID } from '../data/catalog';
 import type { Character, CharacterLook, ClothingItem, MakeupType, Slot } from '../data/types';
 import { K, makeupMaskName, type Registry } from './assets';
-import { premium } from './premium';
+import { registryFor, type Detail } from './premium';
 import { Basics, BodyBase, HeadBase, Hands } from './Body';
 import { ItemLayer } from './clothes';
 import { Face } from './Face';
@@ -46,8 +46,11 @@ interface DollProps {
   title?: string;
   /** Respiración suave e iluminación de contorno. */
   animated?: boolean;
-  /** Registro de recursos (se puede inyectar en pruebas). */
+  /** Registro de recursos (se puede inyectar en pruebas). Por defecto, el del perfil actual. */
   registry?: Registry;
+  /** Detalle: «close» para primeros planos grandes (rostro y manos a resolución original
+   *  también en móviles), «thumb» para miniaturas. Por defecto según el perfil. */
+  detail?: Detail;
   /** Para el estudio de maquillaje: zona tocada. */
   onZonePointer?: (zone: string, e: RPointerEvent<SVGSVGElement>) => void;
 }
@@ -57,7 +60,8 @@ function itemOf(look: CharacterLook, slot: Slot): ClothingItem | undefined {
   return id ? ITEM_BY_ID[id] : undefined;
 }
 
-export function Doll({ character, look, view = 'full', className, title, animated, registry = premium, onZonePointer }: DollProps) {
+export function Doll({ character, look, view = 'full', className, title, animated, registry: injected, detail = 'auto', onZonePointer }: DollProps) {
+  const registry = injected ?? registryFor(view, detail);
   const uid = 'd' + useId().replace(/[^a-zA-Z0-9]/g, '');
   const cid = character.id;
   const face = character.face;

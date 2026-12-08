@@ -154,7 +154,7 @@ export function Shop({ initialStore }: { initialStore?: StoreId }) {
       ) : (
         <div className="game-body">
           <Stage className="fitting" sparkleKey={fitting ? fitting.kind + fitting.id : ''} label="Probador">
-            <Doll character={character} look={preview} view={handsView ? 'hands' : faceView ? 'face' : 'full'} className={closeView ? 'face-doll' : 'stage-doll'} animated={!closeView} />
+            <Doll character={character} look={preview} view={handsView ? 'hands' : faceView ? 'face' : 'full'} className={closeView ? 'face-doll' : 'stage-doll'} detail={closeView ? 'close' : 'auto'} animated={!closeView} />
             <div className="fitting-info glass">
               {fittingEntry && fitting ? (
                 <>
