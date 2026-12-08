@@ -31,7 +31,7 @@ npm run preview      # sirve dist/ para probarla
 El juego vive en la subcarpeta `/dollitude/` del sitio `BertilM11.github.io`:
 
 ```bash
-npm run publish:site   # compila con base /dollitude/ y copia dist/ a ../../dollitude/
+npm run publish:site   # compila con base /dollitude/ y publica en ../../dollitude/ (conserva los archivos de la versión anterior)
 ```
 
 Luego se sube el cambio del repositorio del sitio con una rama y un pull request.
@@ -51,6 +51,14 @@ src/
 tests/         pruebas funcionales
 docs/          documentación técnica
 ```
+
+## Versiones y respaldos
+
+| Versión | Contenido | Respaldo |
+|---|---|---|
+| 1.0.0 | Primera edición premium completa | rama `respaldo/dollitude-v1.0.0` |
+| 1.0.1 | Compatibilidad móvil (recursos derivados); probada en iPhone físico | rama `respaldo/dollitude-v1.0.1` (estable) |
+| 1.0.2 | Actualizaciones fiables del service worker y recuperación automática; publicada, a la espera de la prueba en iPhone físico | rama `respaldo/dollitude-v1.0.2` |
 
 ## Edición premium 1.0.0 (base oficial)
 
@@ -84,7 +92,7 @@ npm run assets:splash   # muñecas de la portada prerenderizadas (requiere: npx 
 - Para probar un perfil concreto: `?perfil=movil` o `?perfil=escritorio`.
 - `assets-derived/MANIFEST.json` registra el original y la huella de cada derivado.
 
-Detalles y mediciones en [docs/MOVIL_1.0.1.md](docs/MOVIL_1.0.1.md).
+Detalles y mediciones en [docs/MOVIL_1.0.1.md](docs/MOVIL_1.0.1.md). Actualizaciones del service worker y recuperación automática (1.0.2): [docs/ACTUALIZACIONES_1.0.2.md](docs/ACTUALIZACIONES_1.0.2.md).
 
 ### Documentación del arte y de la interfaz
 

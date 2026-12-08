@@ -1,6 +1,6 @@
 # DOLLITUDE 1.0.1 — Compatibilidad con dispositivos móviles
 
-Rama `hotfix/dollitude-v1.0.1-mobile`, creada desde la base oficial 1.0.0 (`1b83ea2`), que no se modifica. **Pendiente de prueba en un iPhone físico; no fusionar antes.**
+Rama `hotfix/dollitude-v1.0.1-mobile`, creada desde la base oficial 1.0.0 (`1b83ea2`), que no se modifica. Fusionada en el PR #17 (`7a8c75f`) y publicada el 7 dic 2026. Respaldo: rama `respaldo/dollitude-v1.0.1`.
 
 ## 1. Síntoma
 
@@ -95,10 +95,24 @@ Por encima de 40 dB la diferencia no se ve. En todos los casos, menos del 0,03 %
 | Sin conexión tras actualizar | El vestidor carga sus 22 de 22 capas |
 | Sesión prolongada (Chromium, 6 vueltas por todas las pantallas) | Sin errores ni cierres. Proceso de la página en la portada: 755 MiB (1.0.0) → 240 MiB (1.0.1); tras varias vueltas, ambos se estabilizan cerca de 860–930 MiB por las cachés de Chromium |
 | WebKit (Playwright en GitHub Actions; iPhone 13, iPad Pro 11 y Safari de escritorio) | **Correcto**: todas las pantallas y 15 vueltas sin errores ni cierres. En iPhone y iPad, ninguna capa original: entre 14 y 46 MiB por pantalla |
-| **iPhone físico: Safari, Chrome, PWA instalada; iPad; Android** | **Pendiente: no se puede hacer desde este entorno** |
+| **iPhone físico: Safari, Chrome y PWA instalada** | **Verificado por Bertil (7 dic 2026)**: abre correctamente en los tres. En Chrome normal seguía fallando la versión antigua guardada; funcionó en incógnito y después de borrar solo la caché de Chrome (ver apartado 7) |
+| iPad y Android físicos | Pendiente |
 
 ## 6. Cómo probar en el iPhone
 
 1. Abre `https://bertilm11.github.io/dollitude/` solo después de fusionar y publicar. Antes, el sitio sigue sirviendo la 1.0.0.
 2. Si la 1.0.0 quedó instalada, el primer arranque puede abrir aún la versión vieja mientras el service worker descarga la nueva. Cierra la pestaña o la PWA y vuelve a abrirla.
 3. Si el cierre se repite, en Ajustes → Safari → Avanzado → Datos de sitios web, borra solo `bertilm11.github.io`. Esto borra también la partida guardada en ese navegador.
+
+## 7. Resultado en el iPhone físico (7 dic 2026)
+
+Prueba de Bertil con la 1.0.1 publicada:
+
+| Navegador | Resultado |
+|---|---|
+| Safari | Abre correctamente |
+| PWA instalada | Abre correctamente |
+| Chrome (incógnito) | Abre correctamente |
+| Chrome (sesión normal) | Fallaba hasta borrar **solo la caché** de Chrome; después abre correctamente |
+
+**Lectura:** la 1.0.1 funciona en iPhone. El fallo de Chrome normal no lo produce la 1.0.1, sino la copia **antigua (1.0.0)** que el navegador seguía sirviendo desde su caché: el service worker y la caché HTTP. Esa copia se cerraba al arrancar, antes de que el service worker terminara de descargar la 1.0.1, así que no podía actualizarse sola. Eso se investiga y se corrige en la 1.0.2 (`docs/ACTUALIZACIONES_1.0.2.md`).

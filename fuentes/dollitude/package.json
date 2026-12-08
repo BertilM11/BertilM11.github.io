@@ -1,17 +1,17 @@
 {
   "name": "dollitude",
   "private": true,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "lint": "oxlint src tests scripts",
+    "lint": "oxlint src tests scripts sw",
     "typecheck": "tsc -b",
     "test": "vitest run",
     "build:pages": "BASE_PATH=/dollitude/ npm run build",
     "preview": "vite preview",
-    "publish:site": "BASE_PATH=/dollitude/ vite build && rm -rf ../../dollitude && cp -r dist ../../dollitude",
+    "publish:site": "node scripts/publish-site.mjs",
     "assets:inventory": "tsx scripts/assets-inventory.ts",
     "assets:derive": "node scripts/derive-assets.mjs",
     "assets:splash": "node scripts/render-splash.mjs"
