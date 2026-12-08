@@ -94,7 +94,7 @@ Por encima de 40 dB la diferencia no se ve. En todos los casos, menos del 0,03 %
 | Actualización con la 1.0.1 abierta | Recarga automática una vez |
 | Sin conexión tras actualizar | El vestidor carga sus 22 de 22 capas |
 | Sesión prolongada (Chromium, 6 vueltas por todas las pantallas) | Sin errores ni cierres. Proceso de la página en la portada: 755 MiB (1.0.0) → 240 MiB (1.0.1); tras varias vueltas, ambos se estabilizan cerca de 860–930 MiB por las cachés de Chromium |
-| WebKit (Playwright, iPhone 13, iPad Pro 11 y Safari de escritorio) | Se ejecuta en GitHub Actions con el PR |
+| WebKit (Playwright en GitHub Actions; iPhone 13, iPad Pro 11 y Safari de escritorio) | **Correcto**: todas las pantallas y 15 vueltas sin errores ni cierres. En iPhone y iPad, ninguna capa original: entre 14 y 46 MiB por pantalla |
 | **iPhone físico: Safari, Chrome, PWA instalada; iPad; Android** | **Pendiente: no se puede hacer desde este entorno** |
 
 ## 6. Cómo probar en el iPhone
