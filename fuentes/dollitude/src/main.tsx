@@ -16,7 +16,7 @@ const BASE = import.meta.env.BASE_URL;
 const SCOPE = new URL(BASE, window.location.href).href;
 
 // recuperación automática si los últimos arranques no llegaron a funcionar (ver src/pwa.ts)
-if (bootGuard(SCOPE)) {
+bootGuard(SCOPE, () => {
   registerServiceWorker(BASE);
   markBootOk();
   createRoot(document.getElementById('root')!).render(
@@ -26,4 +26,4 @@ if (bootGuard(SCOPE)) {
       </GameProvider>
     </StrictMode>,
   );
-}
+});

@@ -19,6 +19,12 @@ export const MAX_FAILED_BOOTS = 2;
 export const BOOT_OK_MS = 8000;
 /** Los intentos más antiguos que esto no cuentan (el usuario volvió otro día). */
 export const BOOT_WINDOW_MS = 5 * 60 * 1000;
+/** Como mucho una recuperación cada 30 minutos: nunca un ciclo de recargas. */
+export const RECOVERY_COOLDOWN_MS = 30 * 60 * 1000;
+/** Como mucho una recarga por cambio de versión cada 30 segundos. */
+export const SW_RELOAD_COOLDOWN_MS = 30 * 1000;
+const RECOVERY_KEY = 'dollitude:recuperacion';
+const SW_RELOAD_KEY = 'dollitude:recarga-sw';
 const UPDATE_EVERY_MS = 60 * 60 * 1000;
 const UPDATE_ON_SHOW_MS = 10 * 60 * 1000;
 
@@ -28,10 +34,26 @@ export interface BootRecord {
 }
 
 /** Decide si hay que recuperar, a partir del registro guardado (función pura, con pruebas). */
-export function nextBoot(prev: BootRecord | null, now: number): { recover: boolean; record: BootRecord } {
+export function nextBoot(prev: BootRecord | null, now: number, lastRecovery = Number.NEGATIVE_INFINITY): { recover: boolean; record: BootRecord } {
   const recent = prev && now - prev.t < BOOT_WINDOW_MS ? prev.n : 0;
-  if (recent >= MAX_FAILED_BOOTS) return { recover: true, record: { n: 0, t: now } };
+  // tras una recuperación reciente no se vuelve a recuperar: se sigue contando sin recargar
+  if (recent >= MAX_FAILED_BOOTS && now - lastRecovery >= RECOVERY_COOLDOWN_MS) return { recover: true, record: { n: 0, t: now } };
   return { recover: false, record: { n: recent + 1, t: now } };
+}
+
+/** ¿Hay red de verdad? (navigator.onLine puede mentir): pide el index sin caché con 4 s de límite. */
+export async function networkReachable(url: string, timeoutMs = 4000): Promise<boolean> {
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) return false;
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), timeoutMs);
+  try {
+    const res = await fetch(url, { cache: 'no-store', signal: ctrl.signal });
+    return res.ok;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(t);
+  }
 }
 
 /** ¿Es una caché de DOLLITUDE? Las de otros proyectos del dominio quedan fuera. */
@@ -56,8 +78,29 @@ const write = (r: BootRecord | null) => {
   }
 };
 
-/** Quita el service worker y las cachés de DOLLITUDE (y nada más) y recarga desde la red. */
-export async function recover(scope: string): Promise<void> {
+const readNum = (store: Storage | undefined, key: string): number => {
+  try {
+    return Number(store?.getItem(key) ?? 0) || 0;
+  } catch {
+    return 0;
+  }
+};
+const writeNum = (store: Storage | undefined, key: string, v: number) => {
+  try {
+    store?.setItem(key, String(v));
+  } catch {
+    /* sin almacenamiento */
+  }
+};
+
+/**
+ * Quita el service worker y las cachés de DOLLITUDE (y nada más) y recarga desde la red.
+ * SOLO si hay conexión: sin red, borrar la caché dejaría el juego sin poder abrir.
+ * Devuelve false (sin tocar nada) si no hay red.
+ */
+export async function recover(scope: string, go: (url: string) => void = (u) => window.location.replace(u)): Promise<boolean> {
+  if (!(await networkReachable(`${scope}?sonda=${Date.now()}`))) return false;
+  writeNum(globalThis.localStorage, RECOVERY_KEY, Date.now());
   try {
     if ('serviceWorker' in navigator) {
       const regs = await navigator.serviceWorker.getRegistrations();
@@ -70,17 +113,22 @@ export async function recover(scope: string): Promise<void> {
   } finally {
     const url = new URL(window.location.href);
     url.searchParams.set('recuperacion', String(Date.now())); // URL nueva: sin caché HTTP
-    window.location.replace(url.toString());
+    go(url.toString());
   }
+  return true;
 }
 
-/** Se llama antes de pintar nada. Devuelve false si la página se va a recargar para recuperarse. */
-export function bootGuard(scope: string): boolean {
-  const { recover: must, record } = nextBoot(read(), Date.now());
+/** Se llama antes de pintar nada; `start` arranca la app salvo que la página se recargue para recuperarse. */
+export function bootGuard(scope: string, start: () => void): void {
+  const last = readNum(globalThis.localStorage, RECOVERY_KEY);
+  const { recover: must, record } = nextBoot(read(), Date.now(), last > 0 ? last : Number.NEGATIVE_INFINITY);
   write(record);
   if (must) {
-    void recover(scope);
-    return false;
+    // sin red, recover() no toca nada y el juego arranca normalmente desde la caché
+    void recover(scope).then((done) => {
+      if (!done) start();
+    });
+    return;
   }
   // limpia el parámetro de recuperación de la barra de direcciones
   const url = new URL(window.location.href);
@@ -88,7 +136,7 @@ export function bootGuard(scope: string): boolean {
     url.searchParams.delete('recuperacion');
     window.history.replaceState(null, '', url.toString());
   }
-  return true;
+  start();
 }
 
 /** La app arrancó bien: se borra el contador tras unos segundos sin cierres. */
@@ -103,6 +151,10 @@ export function registerServiceWorker(base: string): void {
   let reloading = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
     if (!hadController || reloading) return;
+    // nunca dos recargas por cambio de versión en menos de 30 s (sin ciclos)
+    const now = Date.now();
+    if (now - readNum(globalThis.sessionStorage, SW_RELOAD_KEY) < SW_RELOAD_COOLDOWN_MS) return;
+    writeNum(globalThis.sessionStorage, SW_RELOAD_KEY, now);
     reloading = true;
     window.location.reload();
   });
