@@ -14,6 +14,30 @@ export async function loadGame(): Promise<GameState> {
   }
 }
 
+/** Tiempo máximo de espera de IndexedDB antes de abrir la portada (WebKit puede tardar o
+ *  quedarse sin responder tras un cierre de la pestaña). */
+export const LOAD_TIMEOUT_MS = 6000;
+
+/**
+ * Carga con tiempo de espera. Si IndexedDB no responde a tiempo, el juego arranca con el
+ * estado inicial pero SIN guardar (`loaded: false`), para no sobrescribir la partida
+ * guardada; `late` entrega la partida real si IndexedDB responde más tarde.
+ */
+export function loadGameWithTimeout(ms = LOAD_TIMEOUT_MS): { first: Promise<{ state: GameState; loaded: boolean }>; late: Promise<GameState | null> } {
+  let raw: Promise<GameState | null>;
+  try {
+    raw = get(SAVE_KEY).then(
+      (v) => migrate(v),
+      () => null,
+    );
+  } catch {
+    raw = Promise.resolve(null);
+  }
+  const timeout = new Promise<null>((r) => setTimeout(() => r(null), ms));
+  const first = Promise.race([raw.then((s) => (s ? { state: s, loaded: true } : { state: createInitialState(), loaded: false })), timeout.then(() => ({ state: createInitialState(), loaded: false }))]);
+  return { first, late: raw };
+}
+
 export async function saveGame(state: GameState): Promise<void> {
   // el historial de deshacer es de la sesión; no se guarda
   await set(SAVE_KEY, { ...state, makeupHistory: {} });
@@ -34,13 +58,28 @@ export function GameProvider({ children, initial }: { children: ReactNode; initi
   const [saveStatus, setSaveStatus] = useState<Ctx['saveStatus']>('idle');
   const first = useRef(true);
 
+  // false mientras no se haya leído la partida guardada: así nunca se sobrescribe
+  const canSave = useRef(!!initial);
+
   useEffect(() => {
     if (initial) return;
     let alive = true;
-    loadGame().then((s) => {
+    const { first, late } = loadGameWithTimeout();
+    first.then(({ state: s, loaded }) => {
       if (!alive) return;
       dispatch({ type: 'hydrate', state: s });
+      canSave.current = loaded;
       setReady(true);
+      if (!loaded) {
+        setSaveStatus('error');
+        // IndexedDB respondió tarde: se recupera la partida real y se vuelve a guardar
+        late.then((real) => {
+          if (!alive || !real) return;
+          dispatch({ type: 'hydrate', state: real });
+          canSave.current = true;
+          setSaveStatus('idle');
+        });
+      }
     });
     return () => {
       alive = false;
@@ -49,7 +88,7 @@ export function GameProvider({ children, initial }: { children: ReactNode; initi
 
   // guardado automático (con retardo para no escribir en cada toque)
   useEffect(() => {
-    if (!ready) return;
+    if (!ready || !canSave.current) return;
     if (first.current) {
       first.current = false;
       return;

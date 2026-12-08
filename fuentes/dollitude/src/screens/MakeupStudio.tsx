@@ -108,15 +108,15 @@ export function MakeupStudio() {
           <div className="stage-light" aria-hidden="true" />
           {toolType === 'nails' && !compare ? (
             premium.has(K.hands(character.id)) ? (
-              <Doll character={character} look={look} view="hands" className="face-doll" title={`Manos de ${character.name}`} onZonePointer={applyAt} />
+              <Doll character={character} look={look} view="hands" className="face-doll" detail="close" title={`Manos de ${character.name}`} onZonePointer={applyAt} />
             ) : (
               <NailsView character={character} makeup={look.makeup} onNail={(e) => applyAt('nails', e)} />
             )
           ) : compare ? (
             <div className="compare">
-              <Doll character={character} look={look} view="face" className="face-doll" />
+              <Doll character={character} look={look} view="face" className="face-doll" detail="close" />
               <div className="compare-before" style={{ clipPath: `inset(0 ${(1 - split) * 100}% 0 0)` }}>
-                <Doll character={character} look={{ ...look, makeup: before }} view="face" className="face-doll" />
+                <Doll character={character} look={{ ...look, makeup: before }} view="face" className="face-doll" detail="close" />
               </div>
               <div className="compare-line" style={{ left: `${split * 100}%` }} />
               <span className="compare-tag left">Antes</span>
@@ -124,7 +124,7 @@ export function MakeupStudio() {
               <input className="compare-range" type="range" min={0} max={100} value={split * 100} onChange={(e) => setSplit(Number(e.target.value) / 100)} aria-label="Deslizar comparación" />
             </div>
           ) : (
-            <Doll character={character} look={look} view="face" className="face-doll" onZonePointer={applyAt} />
+            <Doll character={character} look={look} view="face" className="face-doll" detail="close" onZonePointer={applyAt} />
           )}
           {bursts.map((b) => (
             <span key={b.id} className="burst" style={{ left: b.x, top: b.y, ['--c' as string]: b.color }} />

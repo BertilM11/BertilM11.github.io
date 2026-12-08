@@ -188,6 +188,7 @@
 .home-doll,
 .face-doll,
 .splash-doll svg,
+.splash-doll .splash-static,
 .char-doll svg {
   filter: drop-shadow(0 0 1.2px rgba(255, 225, 242, 0.85)) drop-shadow(-5px -2px 12px rgba(255, 140, 200, 0.35)) drop-shadow(0 22px 20px rgba(0, 0, 0, 0.5));
 }
