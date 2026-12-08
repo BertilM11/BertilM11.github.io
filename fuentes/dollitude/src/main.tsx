@@ -10,23 +10,20 @@ import './styles/game.css';
 import App from './App';
 import { GameProvider } from './state/store';
 
-/* Al publicarse una versión nueva, el service worker (autoUpdate) toma el control de esta
-   página. Para no mezclar versiones (la página antigua pediría imágenes con nombres que ya
-   no existen), se recarga una sola vez. La partida ya está guardada en IndexedDB. */
-if ('serviceWorker' in navigator) {
-  const hadController = !!navigator.serviceWorker.controller;
-  let reloading = false;
-  navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (!hadController || reloading) return;
-    reloading = true;
-    window.location.reload();
-  });
-}
+import { bootGuard, markBootOk, registerServiceWorker } from './pwa';
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <GameProvider>
-      <App />
-    </GameProvider>
-  </StrictMode>,
-);
+const BASE = import.meta.env.BASE_URL;
+const SCOPE = new URL(BASE, window.location.href).href;
+
+// recuperación automática si los últimos arranques no llegaron a funcionar (ver src/pwa.ts)
+if (bootGuard(SCOPE)) {
+  registerServiceWorker(BASE);
+  markBootOk();
+  createRoot(document.getElementById('root')!).render(
+    <StrictMode>
+      <GameProvider>
+        <App />
+      </GameProvider>
+    </StrictMode>,
+  );
+}
