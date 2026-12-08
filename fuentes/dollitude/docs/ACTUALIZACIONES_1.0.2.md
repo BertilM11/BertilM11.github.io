@@ -1,6 +1,6 @@
 # DOLLITUDE 1.0.2 — Actualizaciones fiables del service worker
 
-Rama `hotfix/dollitude-v1.0.2-sw`, creada desde la 1.0.1 (`7a8c75f`). La 1.0.1 queda como respaldo estable en la rama `respaldo/dollitude-v1.0.1`. **Pendiente de revisión; sin fusionar.**
+Rama `hotfix/dollitude-v1.0.2-sw`, creada desde la 1.0.1 (`7a8c75f`). Aprobada el 7 dic 2026 y fusionada en el PR #18. Respaldos: `respaldo/dollitude-v1.0.1` (estable) y `respaldo/dollitude-v1.0.2`. **Aprobación definitiva pendiente de la prueba en el iPhone físico.**
 
 Sin cambios de interfaz, personajes, recursos gráficos ni mecánicas: solo cambian el service worker, su registro y el script de publicación.
 
@@ -27,6 +27,13 @@ En el iPhone físico, la 1.0.1 abrió bien en Safari, en la PWA y en Chrome en i
 | **Recuperación automática de arranque**: si la app empieza a cargar 3 veces seguidas (en menos de 5 min) sin llegar a 8 s funcionando, quita **solo** su service worker y sus cachés y recarga desde la red | `src/pwa.ts`, `src/main.tsx` | El usuario no queda atrapado en una versión que se cierra |
 | La publicación conserva los archivos de la versión inmediatamente anterior | `scripts/publish-site.mjs` | Un `index.html` viejo en caché (hasta 10 min) sigue funcionando |
 
+**Protecciones añadidas en la revisión previa a la fusión:**
+- **Sin conexión no se borra nada.** Antes de limpiar, la recuperación comprueba que hay red: `navigator.onLine` y una petición real del index sin caché, con 4 s de límite. Sin red, el juego arranca normalmente desde la caché.
+- **Sin ciclos de recarga:**
+  - como mucho una recuperación cada 30 minutos;
+  - como mucho una recarga por cambio de versión cada 30 segundos (marca en `sessionStorage`);
+  - si la app sigue sin arrancar tras recuperarse, deja de recargar.
+
 **Qué no se toca nunca:**
 - IndexedDB: partida, inventario y favoritos.
 - `localStorage` de otros proyectos.
@@ -48,11 +55,13 @@ Navegador Chromium con emulación de iPhone y servidor local, cambiando la versi
 | Simulación de bloqueo (dos arranques fallidos guardados) | Recuperación automática: se borran solo las cachés de DOLLITUDE (3 → 2) y se mantienen la partida, los favoritos y los datos de Casino del Caos. El service worker se reinstala y la URL queda limpia |
 | Sin conexión tras la actualización | El juego abre y el vestidor carga sus 22 de 22 capas |
 | Publicación | Se conservó el script de la 1.0.1 (`index-C2qnBS1S.js`) junto a los de la 1.0.2 |
-| Pruebas automáticas | 53/53 (50 anteriores + 3 de recuperación); lint y TypeScript correctos |
-| WebKit (GitHub Actions) | Se ejecuta en el PR |
+| Bloqueo simulado **sin conexión** | No se borra ninguna caché (2 → 2) y hay una sola carga. El juego abre desde la caché y el vestidor carga sus 22 de 22 capas |
+| Bloqueos repetidos justo después de una recuperación | Ninguna recarga adicional (una sola carga en cada intento) |
+| Pruebas automáticas | 57/57 (50 anteriores + 7 de recuperación: conteo, ventana de tiempo, cachés propias, enfriamiento, sin red, red caída y limpieza exclusiva); lint y TypeScript correctos |
+| WebKit (GitHub Actions; iPhone 13, iPad Pro 11 y Safari) | Correcto, sin errores |
 | iPhone, iPad y Android físicos | Pendiente |
 
-## 5. Cómo comprobarlo en el iPhone (tras fusionar)
+## 5. Cómo comprobarlo en el iPhone
 
 1. Abre el juego como siempre (Safari, Chrome o la PWA). En Configuración debe aparecer **v1.0.2**. Viniendo de la 1.0.1 puede hacer falta una recarga, porque esa transición la decide el código de la 1.0.1.
 2. A partir de ahí, cada versión nueva debería aparecer en la primera apertura con conexión, sin borrar nada.

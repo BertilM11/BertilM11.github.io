@@ -1,12 +1,12 @@
 # Cambios
 
-## 1.0.2 — Actualizaciones fiables del service worker (rama `hotfix/dollitude-v1.0.2-sw`, pendiente de revisión)
+## 1.0.2 — Actualizaciones fiables del service worker (PR #18, publicada el 7 de diciembre de 2026; pendiente de la prueba en el iPhone físico)
 
 - La página (`index.html`) se pide primero a la red, sin la caché HTTP; sin conexión se usa la copia precacheada. Las versiones nuevas llegan en la primera visita.
 - El service worker se registra con `updateViaCache: 'none'` y busca actualizaciones al abrir, al volver a la app y cada hora.
-- **Recuperación automática:** si la app no logra arrancar 3 veces seguidas, quita solo su service worker y sus cachés y recarga desde la red. No toca la partida, el inventario, los favoritos ni los datos de otros proyectos del dominio.
+- **Recuperación automática:** si la app no logra arrancar 3 veces seguidas, quita solo su service worker y sus cachés y recarga desde la red. Solo actúa **con conexión** y como mucho una vez cada 30 minutos, así que nunca entra en un ciclo de recargas. No toca la partida, el inventario, los favoritos ni los datos de otros proyectos del dominio.
 - La publicación conserva los archivos de la versión anterior para los `index.html` en caché (GitHub Pages: hasta 10 min).
-- 3 pruebas nuevas (53 en total). Sin cambios de interfaz, personajes, recursos gráficos ni mecánicas. Detalle en `docs/ACTUALIZACIONES_1.0.2.md`.
+- 7 pruebas nuevas (57 en total). Sin cambios de interfaz, personajes, recursos gráficos ni mecánicas. Detalle en `docs/ACTUALIZACIONES_1.0.2.md`.
 
 ## 1.0.1 — Compatibilidad con dispositivos móviles (PR #17, publicada el 7 de diciembre de 2026)
 

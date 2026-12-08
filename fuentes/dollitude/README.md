@@ -52,6 +52,14 @@ tests/         pruebas funcionales
 docs/          documentación técnica
 ```
 
+## Versiones y respaldos
+
+| Versión | Contenido | Respaldo |
+|---|---|---|
+| 1.0.0 | Primera edición premium completa | rama `respaldo/dollitude-v1.0.0` |
+| 1.0.1 | Compatibilidad móvil (recursos derivados); probada en iPhone físico | rama `respaldo/dollitude-v1.0.1` (estable) |
+| 1.0.2 | Actualizaciones fiables del service worker y recuperación automática; publicada, a la espera de la prueba en iPhone físico | rama `respaldo/dollitude-v1.0.2` |
+
 ## Edición premium 1.0.0 (base oficial)
 
 La versión **1.0.0**, del 7 de diciembre de 2026, es la **primera edición premium completa** y la base oficial de DOLLITUDE. Etiqueta Git: `dollitude-v1.0.0`.
