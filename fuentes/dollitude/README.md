@@ -31,7 +31,7 @@ npm run preview      # sirve dist/ para probarla
 El juego vive en la subcarpeta `/dollitude/` del sitio `BertilM11.github.io`:
 
 ```bash
-npm run publish:site   # compila con base /dollitude/ y copia dist/ a ../../dollitude/
+npm run publish:site   # compila con base /dollitude/ y publica en ../../dollitude/ (conserva los archivos de la versión anterior)
 ```
 
 Luego se sube el cambio del repositorio del sitio con una rama y un pull request.
@@ -84,7 +84,7 @@ npm run assets:splash   # muñecas de la portada prerenderizadas (requiere: npx 
 - Para probar un perfil concreto: `?perfil=movil` o `?perfil=escritorio`.
 - `assets-derived/MANIFEST.json` registra el original y la huella de cada derivado.
 
-Detalles y mediciones en [docs/MOVIL_1.0.1.md](docs/MOVIL_1.0.1.md).
+Detalles y mediciones en [docs/MOVIL_1.0.1.md](docs/MOVIL_1.0.1.md). Actualizaciones del service worker y recuperación automática (1.0.2): [docs/ACTUALIZACIONES_1.0.2.md](docs/ACTUALIZACIONES_1.0.2.md).
 
 ### Documentación del arte y de la interfaz
 
