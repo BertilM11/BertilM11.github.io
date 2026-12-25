@@ -1,6 +1,8 @@
-# DOLLITUDE · Fashion Studio
+# DANITUDE — Fashion Studio
 
-Juego personal de moda con estética glam Y2K: **vestidor**, **estudio de maquillaje** y **centro de compras** para cuatro muñecas fashion originales (Nina, Lia, Vera y Sofi).
+> Antes **DOLLITUDE** (hasta 1.0.2). Desde 1.1.0 el juego se llama DANITUDE — Fashion Studio; la dirección (`/dollitude/`), el nombre del paquete y las claves de guardado no cambian, para conservar las instalaciones y las partidas.
+
+Juego personal de moda con estética glam Y2K: **vestidor**, **estudio de maquillaje** y **centro de compras** para cuatro muñecas fashion originales (Nina, Lia, Sophie y Darlin).
 
 - React 19 + TypeScript + Vite, PWA instalable (iOS, Android y escritorio).
 - Funciona sin conexión después de la primera carga (service worker de Workbox).
@@ -23,6 +25,7 @@ npm test             # pruebas funcionales (Vitest + Testing Library)
 npm run lint         # análisis estático (oxlint)
 npm run typecheck    # comprobación de TypeScript
 npm run build        # compilación de producción en dist/
+node scripts/webkit-eyes.mjs   # capas de maquillaje de ojos en WebKit (tras npm run build; también en la CI)
 npm run preview      # sirve dist/ para probarla
 ```
 
@@ -66,7 +69,7 @@ La versión **1.0.0**, del 7 de diciembre de 2026, es la **primera edición prem
 
 | Contenido | Cantidad |
 |---|---|
-| Muñecas (Nina, Lia, Vera y Sofi) | 4 |
+| Muñecas (Nina, Lia, Sophie y Darlin) | 4 |
 | Artículos de moda: blusas, pantalones y faldas, vestidos, chaquetas, calzado y accesorios | 58 |
 | Peinados premium | 10 |
 | Tintes de cabello | 8 |
@@ -113,3 +116,16 @@ Más detalles en [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md), [docs/PRUEBAS.md]
 ## Referencias visuales
 
 Las imágenes de referencia de dirección artística **no** forman parte del repositorio (ver `.gitignore`: carpetas `referencias/` y `references/`). Ninguna imagen de referencia se usa como personaje o interfaz del juego.
+
+## Nombres de las muñecas (1.1.0)
+
+Solo cambian los nombres visibles; los identificadores internos, el arte y los conjuntos son los mismos.
+
+| Identificador interno | Nombre visible |
+| --- | --- |
+| `nina` | Nina |
+| `lia` | Lia |
+| `vera` | Sophie |
+| `sofi` | Darlin |
+
+Por eso las carpetas de recursos siguen llamándose `vera/` y `sofi/`.

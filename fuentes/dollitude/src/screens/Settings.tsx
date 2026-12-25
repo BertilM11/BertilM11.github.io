@@ -80,7 +80,7 @@ export function SettingsScreen() {
             <b>Computadora:</b> en Chrome o Edge, el icono de instalar en la barra de direcciones.
           </p>
           <p className="muted">Después de la primera carga funciona sin conexión. Sin cuentas, anuncios ni compras reales.</p>
-          <p className="muted">DOLLITUDE v{__APP_VERSION__} · uso personal · personajes y gráficos originales.</p>
+          <p className="muted">DANITUDE — Fashion Studio v{__APP_VERSION__} · uso personal · personajes y gráficos originales.</p>
         </section>
       </div>
       {confirmReset && (

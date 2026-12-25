@@ -33,7 +33,7 @@ export interface InventoryEntry {
 export const DOLL_SIZE = '1600 × 4000 px (lienzo completo 2:5)';
 const SCENE_SIZE = '2560 × 1440 px (16:9)';
 const THUMB_SIZE = '512 × 512 px';
-const ALL = 'Las 4 muñecas (Nina, Lia, Vera, Sofi)';
+const ALL = 'Las 4 muñecas (Nina, Lia, Sophie, Darlin)';
 
 const SLOT_DEPTH: Record<Slot, number> = {
   top: DEPTH.top,

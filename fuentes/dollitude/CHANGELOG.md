@@ -1,5 +1,18 @@
 # Cambios
 
+## 1.1.0 — DANITUDE — Fashion Studio (rama `feature/danitude-v1.1.0`, pendiente de aprobación; no publicada)
+
+- **Nuevo nombre:** DOLLITUDE pasa a llamarse **DANITUDE — Fashion Studio** en la portada (logotipo con la misma tipografía, colores y efectos), Ajustes, título de la página, metadatos, manifiesto de la PWA y documentación.
+  - Se conservan la dirección `/dollitude/`, el ámbito y las cachés del service worker y las claves de guardado (`dollitude:save` y las de `localStorage`), así que las instalaciones y partidas de 1.0.2 siguen funcionando.
+- **Nombres de las muñecas:** Vera → **Sophie** y Sofi → **Darlin** (Nina y Lia no cambian). Solo el nombre visible: identificadores (`vera`, `sofi`), arte y conjuntos iguales.
+- **Maquillaje de ojos en capas:** sombra, delineador y pestañas se pueden usar a la vez.
+  - El estado ya guardaba cada categoría por separado; el fallo estaba en el dibujo. La sombra usaba `mix-blend-mode: multiply`, y en el iPhone dejaba de verse al añadir el delineador.
+  - Ahora se pinta en modo normal con su color ya multiplicado por el tono del párpado de cada muñeca. En pantalla da el mismo color que antes (diferencia de 1 a 4 niveles de 255) y no depende de cómo el navegador combine los modos de fusión.
+  - Orden de dibujo: sombra, rubor, iluminador, cejas, labial, gloss, delineador, pestañas. Cada capa tiene su propia máscara e intensidad.
+  - Comparar, Deshacer, Quitar, Limpiar todo, Look original, guardado y favoritos conservan todas las capas.
+- **Pruebas:** 15 pruebas de regresión nuevas (72 en total) y `scripts/webkit-eyes.mjs` en la CI. Este script aplica sombra, delineador (ala, cat-eye y ahumado) y pestañas en las cuatro muñecas, en iPhone 13 y Safari de escritorio, y mide en capturas que la sombra se siga viendo.
+- Sin cambios en el arte premium, las proporciones, el diseño de las muñecas, las optimizaciones móviles ni el sistema de actualización de 1.0.2.
+
 ## 1.0.2 — Actualizaciones fiables del service worker (PR #18, publicada el 7 de diciembre de 2026; pendiente de la prueba en el iPhone físico)
 
 - La página (`index.html`) se pide primero a la red, sin la caché HTTP; sin conexión se usa la copia precacheada. Las versiones nuevas llegan en la primera visita.

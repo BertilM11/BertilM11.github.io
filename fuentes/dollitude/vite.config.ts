@@ -20,8 +20,8 @@ export default defineConfig({
       injectRegister: false,
       includeAssets: ['favicon.svg', 'icons/apple-touch-icon.png'],
       manifest: {
-        name: 'DOLLITUDE Fashion Studio',
-        short_name: 'Dollitude',
+        name: 'DANITUDE — Fashion Studio',
+        short_name: 'Danitude',
         description: 'Viste, maquilla y compra para cuatro muñecas fashion Y2K.',
         lang: 'es',
         start_url: '.',
