@@ -59,14 +59,21 @@ try {
     if (perfil === 'prerender') {
       for (let i = 0; i < 5; i++) {
         if (i) await p.reload();
-        const ok = await p
-          .waitForFunction(() => {
-            const imgs = [...document.querySelectorAll('.splash-doll')];
-            return imgs.length === 4 && imgs.every((d) => !d.hidden && d.getBoundingClientRect().height > 50 && d.querySelector('img')?.complete && d.querySelector('img').naturalWidth > 0);
-          }, null, { timeout: 20000 })
-          .then(() => true, () => false);
+        const cond = () => {
+          const ds = [...document.querySelectorAll('.splash-doll')];
+          return ds.length === 4 && ds.every((d) => !d.hidden && d.getBoundingClientRect().height > 50 && d.querySelector('img')?.complete && d.querySelector('img').naturalWidth > 0);
+        };
+        let why = '';
+        let ok = false;
+        // la recarga única del service worker (1.0.1) puede cortar la espera: se reintenta
+        for (let t = 0; t < 3 && !ok; t++) {
+          ok = await p.waitForFunction(cond, null, { timeout: 15000 }).then(() => true, (e) => ((why = e.message.split('\n')[0]), false));
+        }
+        const estado = await p
+          .evaluate(() => [...document.querySelectorAll('.splash-doll')].map((d) => `${d.hidden ? 'oculta' : 'visible'} ${Math.round(d.getBoundingClientRect().height)}px ${d.querySelector('img')?.complete ? 'completa' : 'cargando'} ${d.querySelector('img')?.naturalWidth}`).join(', '))
+          .catch(() => '?');
         if (ok) portadas++;
-        else fail(`${name} · portada`, `carga ${i + 1}: no se ven las cuatro muñecas`);
+        else fail(`${name} · portada`, `carga ${i + 1}: no se ven las cuatro muñecas (${why}) [${estado}]`);
       }
       await p.waitForFunction(() => !document.querySelector('.btn-play')?.disabled, null, { timeout: 60000 });
     }
