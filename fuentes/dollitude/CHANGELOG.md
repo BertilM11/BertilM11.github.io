@@ -1,5 +1,18 @@
 # Cambios
 
+## 1.1.1 — Portada: las cuatro muñecas siempre visibles (rama `fix/danitude-v1.1.1-portada`)
+
+- **Problema (video del iPhone, 25 dic 2026):** en la portada, a veces se veían las cuatro muñecas, a veces solo algunas y a veces ninguna. Ya pasaba antes de 1.1.0: la portada no cambió en esa versión.
+- **Causa principal (reproducida en WebKit y Chromium):** la recuperación automática de 1.0.2 solo daba por bueno un arranque tras 8 s seguidos con la app abierta.
+  - Abrir el juego y salir en pocos segundos varias veces seguidas (volver al sitio, cambiar de app) contaba como cierres.
+  - Al tercer arranque se activaba la recuperación: borraba la caché y el service worker y recargaba. Las muñecas tenían que descargarse otra vez, mientras se volvían a bajar los 41 MB del modo sin conexión.
+  - **Corrección:** salir de la página (`pagehide` o pasar a segundo plano) ya no cuenta como arranque fallido. Un cierre real de WebKit no dispara esos eventos, así que la recuperación sigue actuando cuando de verdad hace falta.
+- **Causa secundaria (Safari):** la sombra de cada muñeca (tres `drop-shadow`) estaba en la misma caja cuya imagen se balancea sin parar, y la imagen se decodificaba en segundo plano.
+  - **Corrección:** las cuatro imágenes se decodifican antes de mostrarse y aparecen juntas, con la misma animación de entrada. Si una falla, se vuelve a pedir una vez sin la caché. Si tardan más de 4 s, se muestran igualmente.
+  - La sombra va ahora en la imagen y el balanceo en la caja. El aspecto es idéntico: la comparación píxel a píxel con 1.1.0 da cero diferencias.
+- **Pruebas:** 6 pruebas nuevas (78 en total), entre ellas una para abrir y salir varias veces sin que se active la recuperación. La prueba de humo en WebKit recarga la portada 5 veces seguidas y exige las cuatro muñecas en cada carga; con 1.1.0 fallaba en la tercera.
+- Sin cambios en recursos, personajes, maquillaje, partidas ni en la recuperación ante cierres reales.
+
 ## 1.1.0 — DANITUDE — Fashion Studio (PR #20, aprobada y publicada el 25 de diciembre de 2026; la corrección de los ojos queda pendiente de la prueba en el iPhone físico)
 
 - **Nuevo nombre:** DOLLITUDE pasa a llamarse **DANITUDE — Fashion Studio** en la portada (logotipo con la misma tipografía, colores y efectos), Ajustes, título de la página, metadatos, manifiesto de la PWA y documentación.

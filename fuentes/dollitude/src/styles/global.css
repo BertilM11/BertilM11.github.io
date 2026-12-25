@@ -361,6 +361,10 @@ h3 {
 .splash-doll .splash-static {
   width: 100%;
   height: 100%;
+}
+/* la sombra va en la imagen (no en la caja que se balancea): 1.1.1 */
+.splash-doll svg,
+.splash-doll .splash-img {
   filter: drop-shadow(0 16px 30px rgba(0, 0, 0, 0.5));
 }
 /* muñeca prerenderizada: misma caja y proporción que el SVG (viewBox 400 × 1030, meet) */

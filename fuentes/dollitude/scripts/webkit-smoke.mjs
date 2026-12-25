@@ -54,6 +54,37 @@ try {
     await p.goto(URL);
     await p.waitForFunction(() => !document.querySelector('.btn-play')?.disabled, null, { timeout: 60000 });
     const perfil = await p.evaluate(() => (document.querySelector('.splash-img') ? 'prerender' : 'svg'));
+    // 1.1.1: la portada muestra siempre las cuatro muñecas (en iPhone a veces faltaban)
+    let portadas = 0;
+    if (perfil === 'prerender') {
+      for (let i = 0; i < 5; i++) {
+        if (i) await p.reload();
+        const cond = () => {
+          const ds = [...document.querySelectorAll('.splash-doll')];
+          return ds.length === 4 && ds.every((d) => !d.hidden && d.getBoundingClientRect().height > 50 && d.querySelector('img')?.complete && d.querySelector('img').naturalWidth > 0);
+        };
+        let why = '';
+        let ok = false;
+        // la recarga única del service worker (1.0.1) puede cortar la espera: se reintenta
+        for (let t = 0; t < 3 && !ok; t++) {
+          ok = await p.waitForFunction(cond, null, { timeout: 15000 }).then(() => true, (e) => ((why = e.message.split('\n')[0]), false));
+        }
+        const estado = await p
+          .evaluate(() => [...document.querySelectorAll('.splash-doll')].map((d) => `${d.hidden ? 'oculta' : 'visible'} ${Math.round(d.getBoundingClientRect().height)}px ${d.querySelector('img')?.complete ? 'completa' : 'cargando'} ${d.querySelector('img')?.naturalWidth}`).join(', '))
+          .catch(() => '?');
+        if (!ok) {
+          const pagina = await p
+            .evaluate(() => `${location.pathname}${location.search} ${document.readyState} raíz=${document.getElementById('root')?.childElementCount ?? '-'} splash=${document.querySelectorAll('.splash').length} sw=${!!navigator.serviceWorker?.controller} texto="${document.body.innerText.replace(/\s+/g, ' ').slice(0, 120)}"`)
+            .catch((e) => e.message.slice(0, 100));
+          why += ` · ${pagina}`;
+          const shot = await p.screenshot({ type: 'jpeg', quality: 50, scale: 'css' }).catch(() => null);
+          if (shot) console.log(`PORTADAIMG ${name.replace(/ /g, '_')}_${i + 1} ${shot.toString('base64')}`);
+        }
+        if (ok) portadas++;
+        else fail(`${name} · portada`, `carga ${i + 1}: no se ven las cuatro muñecas (${why}) [${estado}]`);
+      }
+      await p.waitForFunction(() => !document.querySelector('.btn-play')?.disabled, null, { timeout: 60000 });
+    }
     log.push(await visit('portada', async () => {}));
     log.push(await visit('menú', () => p.getByRole('button', { name: /JUGAR/ }).click()));
     log.push(await visit('personajes', () => click(p.getByRole('button', { name: /Personajes/ }))));
@@ -82,7 +113,7 @@ try {
     }
     if (crashed) fail(name, 'la página se cerró (crash)');
     if (errors.length) fail(name, `errores de JavaScript: ${errors.join(' | ')}`);
-    if (!crashed && !errors.length) notice(`WebKit ${name}`, `portada=${perfil}; ${log.join('; ')}; 15 vueltas sin errores`);
+    if (!crashed && !errors.length) notice(`WebKit ${name}`, `portada=${perfil} (4 muñecas en ${portadas}/5 cargas); ${log.join('; ')}; 15 vueltas sin errores`);
     await ctx.close();
   }
 } finally {
