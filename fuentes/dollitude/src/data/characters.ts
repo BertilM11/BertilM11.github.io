@@ -96,7 +96,7 @@ export const CHARACTERS: Character[] = [
   },
   {
     id: 'vera',
-    name: 'Vera',
+    name: 'Sophie',
     style: 'Rock Fashion',
     personality: 'Creativa, directa y fan de los conciertos. Mezcla cuero, cadenas y estrellas sin pedir permiso.',
     tagline: 'Si brilla, que sea en negro.',
@@ -137,7 +137,7 @@ export const CHARACTERS: Character[] = [
   },
   {
     id: 'sofi',
-    name: 'Sofi',
+    name: 'Darlin',
     style: 'Street Luxury',
     personality: 'Relajada, original y con un ojo increíble para combinar estampados. Su firma: leopardo y peluche.',
     tagline: 'Calle con corona.',

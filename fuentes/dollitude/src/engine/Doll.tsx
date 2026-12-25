@@ -24,8 +24,11 @@ const VIEWBOX: Record<DollView, string> = {
 };
 
 /** Modo de fusión e intensidad de cada cosmético sobre su máscara. */
-const MAKEUP_PAINT: Record<Exclude<MakeupType, 'nails'>, { blend: MakeupBlend; base: number; gain: number; white?: boolean; extra?: { blend: MakeupBlend; base: number; gain: number } }> = {
-  eyeshadow: { blend: 'multiply', base: 0.15, gain: 0.8 },
+const MAKEUP_PAINT: Record<Exclude<MakeupType, 'nails'>, { blend: MakeupBlend; base: number; gain: number; white?: boolean; skinTint?: boolean; extra?: { blend: MakeupBlend; base: number; gain: number } }> = {
+  // 1.1.0: la sombra ya no depende de «mix-blend-mode» (en iPhone desaparecía al añadir el
+  // delineador). Se pinta en modo normal con el color ya multiplicado por el tono del párpado,
+  // que da el mismo resultado que «multiplicar» sobre la piel y se apila siempre por orden.
+  eyeshadow: { blend: 'normal', base: 0.15, gain: 0.8, skinTint: true },
   blush: { blend: 'multiply', base: 0.12, gain: 0.6 },
   highlighter: { blend: 'screen', base: 0.2, gain: 0.75 },
   // normal para que también se vean colores más claros que la ceja (rubio)
@@ -36,6 +39,16 @@ const MAKEUP_PAINT: Record<Exclude<MakeupType, 'nails'>, { blend: MakeupBlend; b
   eyeliner: { blend: 'normal', base: 0.4, gain: 0.6 },
   lashes: { blend: 'normal', base: 0.6, gain: 0.4 },
 };
+/** Tono medio de la piel del párpado de cada cabeza premium (bajo la máscara de sombra, ajustado
+ *  para igualar en pantalla la sombra de 1.0.2; los recursos no cambian). */
+const LID_SKIN: Record<string, string> = { nina: '#ab6c55', lia: '#ba8870', vera: '#b07a62', sofi: '#895237' };
+
+/** Color resultante de multiplicar dos colores (#rrggbb). */
+export function multiplyHex(a: string, b: string): string {
+  const ch = (h: string, i: number) => parseInt(h.slice(1 + i * 2, 3 + i * 2), 16);
+  return `#${[0, 1, 2].map((i) => Math.round((ch(a, i) * ch(b, i)) / 255).toString(16).padStart(2, '0')).join('')}`;
+}
+
 const MAKEUP_ORDER: Array<Exclude<MakeupType, 'nails'>> = ['eyeshadow', 'blush', 'highlighter', 'brows', 'lipstick', 'gloss', 'eyeliner', 'lashes'];
 
 interface DollProps {
@@ -145,7 +158,14 @@ export function Doll({ character, look, view = 'full', className, title, animate
           const cfg = MAKEUP_PAINT[type];
           return (
             <g key={type}>
-              <MaskedPaint uid={uid} mask={mask} color={cfg.white ? '#ffffff' : m.color} opacity={cfg.base + m.intensity * cfg.gain} blend={cfg.blend} />
+              <MaskedPaint
+                uid={uid}
+                mask={mask}
+                color={cfg.white ? '#ffffff' : cfg.skinTint ? multiplyHex(LID_SKIN[cid] ?? face.skin, m.color) : m.color}
+                opacity={cfg.base + m.intensity * cfg.gain}
+                blend={cfg.blend}
+                layer={`makeup-${type}`}
+              />
               {cfg.extra && <MaskedPaint uid={`${uid}x`} mask={mask} color={m.color} opacity={cfg.extra.base + m.intensity * cfg.extra.gain} blend={cfg.extra.blend} />}
             </g>
           );

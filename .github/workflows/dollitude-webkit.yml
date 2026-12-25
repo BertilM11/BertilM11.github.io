@@ -41,3 +41,8 @@ jobs:
         run: node scripts/webkit-smoke.mjs
         env:
           BASE_PATH: /dollitude/
+      - name: Capas de maquillaje de ojos en WebKit
+        if: always()
+        run: node scripts/webkit-eyes.mjs
+        env:
+          BASE_PATH: /dollitude/

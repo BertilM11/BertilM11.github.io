@@ -1,10 +1,10 @@
-/** Logotipo DOLLITUDE (tipografía con acabado cromado rosa). */
+/** Logotipo DANITUDE (antes DOLLITUDE; misma tipografía con acabado cromado rosa). */
 export function Logo({ size = 'lg', subtitle = 'Fashion Studio' }: { size?: 'sm' | 'md' | 'lg'; subtitle?: string }) {
   return (
     <div className={`logo logo-${size}`}>
       <span className="logo-swoosh" aria-hidden="true" />
-      <h1 className="logo-word" data-text="Dollitude">
-        Dollitude
+      <h1 className="logo-word" data-text="Danitude">
+        Danitude
       </h1>
       <span className="logo-sub">{subtitle}</span>
       <svg className="logo-star" viewBox="0 0 24 24" aria-hidden="true">
