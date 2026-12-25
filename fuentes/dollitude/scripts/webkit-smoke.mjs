@@ -72,6 +72,14 @@ try {
         const estado = await p
           .evaluate(() => [...document.querySelectorAll('.splash-doll')].map((d) => `${d.hidden ? 'oculta' : 'visible'} ${Math.round(d.getBoundingClientRect().height)}px ${d.querySelector('img')?.complete ? 'completa' : 'cargando'} ${d.querySelector('img')?.naturalWidth}`).join(', '))
           .catch(() => '?');
+        if (!ok) {
+          const pagina = await p
+            .evaluate(() => `${location.pathname}${location.search} ${document.readyState} raíz=${document.getElementById('root')?.childElementCount ?? '-'} splash=${document.querySelectorAll('.splash').length} sw=${!!navigator.serviceWorker?.controller} texto="${document.body.innerText.replace(/\s+/g, ' ').slice(0, 120)}"`)
+            .catch((e) => e.message.slice(0, 100));
+          why += ` · ${pagina}`;
+          const shot = await p.screenshot({ type: 'jpeg', quality: 50, scale: 'css' }).catch(() => null);
+          if (shot) console.log(`PORTADAIMG ${name.replace(/ /g, '_')}_${i + 1} ${shot.toString('base64')}`);
+        }
         if (ok) portadas++;
         else fail(`${name} · portada`, `carga ${i + 1}: no se ven las cuatro muñecas (${why}) [${estado}]`);
       }
