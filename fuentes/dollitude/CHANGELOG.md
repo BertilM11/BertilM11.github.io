@@ -1,6 +1,6 @@
 # Cambios
 
-## 1.1.0 — DANITUDE — Fashion Studio (rama `feature/danitude-v1.1.0`, pendiente de aprobación; no publicada)
+## 1.1.0 — DANITUDE — Fashion Studio (PR #20, aprobada y publicada el 25 de diciembre de 2026; la corrección de los ojos queda pendiente de la prueba en el iPhone físico)
 
 - **Nuevo nombre:** DOLLITUDE pasa a llamarse **DANITUDE — Fashion Studio** en la portada (logotipo con la misma tipografía, colores y efectos), Ajustes, título de la página, metadatos, manifiesto de la PWA y documentación.
   - Se conservan la dirección `/dollitude/`, el ámbito y las cachés del service worker y las claves de guardado (`dollitude:save` y las de `localStorage`), así que las instalaciones y partidas de 1.0.2 siguen funcionando.

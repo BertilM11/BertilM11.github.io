@@ -1,6 +1,6 @@
 # DANITUDE — Fashion Studio 1.1.0
 
-Rama `feature/danitude-v1.1.0`, a partir de la 1.0.2 estable (`217b0d8`). **No fusionada ni publicada:** espera la aprobación de Bertil.
+Rama `feature/danitude-v1.1.0`, a partir de la 1.0.2 estable (`217b0d8`). Identidad y nombres aprobados por Bertil el 25 de diciembre de 2026; fusionada (PR #20) y publicada ese día. Respaldo: rama `respaldo/danitude-v1.1.0`. La corrección del maquillaje de ojos **no se da por cerrada** hasta que Bertil la confirme en su iPhone físico.
 
 ## 1. Nueva identidad
 
