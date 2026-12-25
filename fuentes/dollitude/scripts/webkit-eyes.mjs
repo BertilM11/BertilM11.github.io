@@ -5,7 +5,7 @@
  * Aplica sombra, después delineador y después pestañas, y mide el color del párpado en una
  * captura real. Si la sombra desaparece al añadir el delineador (fallo de 1.0.2 en iPhone),
  * el tono rosado del párpado cae y la prueba falla. Publica en el job las medidas y una
- * miniatura de los ojos (anotación ::notice con JPEG en base64).
+ * tira de miniaturas de los ojos (líneas EYESIMG del registro, JPEG en base64).
  *
  * Uso: npm run build && node scripts/webkit-eyes.mjs   (lo ejecuta la CI).
  */
@@ -73,9 +73,7 @@ try {
       await click(p.getByRole('button', { name: 'Volver al inicio' }));
       await W(300);
       await click(p.getByRole('button', { name: 'Maquillaje', exact: true }));
-      await W(1500);
-      await click(p.getByRole('button', { name: 'Limpiar todo' }));
-      await W(400);
+      await W(3000);
       const eye = async () => p.locator('.face-stage [data-zone="eyes"] ellipse').first().boundingBox();
       const tap = async (tool, prod) => {
         await click(p.getByRole('button', { name: tool, exact: true }));
@@ -93,32 +91,57 @@ try {
         if (process.env.EYES_DEBUG) await sharp(png).toFile(`${process.env.EYES_DEBUG}/${name.replace(/ /g, '_')}_${Date.now()}.png`);
         // párpado móvil, por encima de la línea del delineado
         const meta = await sharp(png).metadata();
-        const lid = await sharp(png).extract({ left: Math.round(meta.width * 0.4), top: Math.round(meta.height * 0.57), width: Math.round(meta.width * 0.25), height: Math.round(meta.height * 0.06) }).png().toBuffer().then((b) => sharp(b).stats());
+        const lid = await sharp(png).extract({ left: Math.round(meta.width * 0.3), top: Math.round(meta.height * 0.5), width: Math.round(meta.width * 0.4), height: Math.round(meta.height * 0.15) }).png().toBuffer().then((b) => sharp(b).stats());
         const [r, g, bl] = lid.channels.map((c) => c.mean);
         return { png, rgb: [r, g, bl] };
       };
+      const clear = async () => {
+        await click(p.getByRole('button', { name: 'Limpiar todo' }));
+        await W(500);
+      };
+      const d = (a, b) => Math.hypot(...a.rgb.map((v, i) => v - b.rgb[i]));
+      const r1 = (x) => Math.round(x * 10) / 10;
+      await clear();
       const base = await shot();
       await tap('Sombras', 'Sombra Rosa');
-      const s1 = await shot();
-      await tap('Delineador', 'Delineado Ala');
-      const s2 = await shot();
-      await tap('Pestañas', 'Pestañas Volumen');
-      const s3 = await shot();
-      const capas = await p.evaluate(() => document.querySelectorAll('[data-layer="makeup"] rect[mask], g[data-layer] rect[mask]').length);
-      const d = (a, b) => Math.hypot(...a.rgb.map((v, i) => v - b.rgb[i]));
-      const sombra = d(s1, base);
-      const r1 = (x) => Math.round(x * 10) / 10;
-      // la sombra debe seguir visible en el párpado tras delineador y pestañas
-      const ok = sombra >= 2 && d(s2, base) >= sombra * 0.6 && d(s3, base) >= sombra * 0.6;
-      results[doll] = { sombra: r1(sombra), con_delineador: r1(d(s2, base)), con_pestanas: r1(d(s3, base)), capas, ok };
-      if (doll === 'Nina' || doll === 'Lia') {
-        const tiles = await Promise.all([base, s1, s2, s3].map((s) => sharp(s.png).resize(150).toBuffer()));
+      const S = await shot();
+      const sombra = d(S, base);
+      const res = { sombra: r1(sombra) };
+      let ok = sombra >= 2;
+      const strips = [base, S];
+      for (const [liner, label] of [['Delineado Ala', 'ala'], ['Delineado Cat-Eye', 'cat'], ['Delineado Ahumado', 'ahumado']]) {
+        // referencia: el delineador solo, sin sombra
+        await clear();
+        await tap('Delineador', liner);
+        const L = await shot();
+        // fallo de 1.0.2: sombra → delineador dejaba el párpado como si no hubiera sombra
+        await clear();
+        await tap('Sombras', 'Sombra Rosa');
+        await tap('Delineador', liner);
+        const SL = await shot();
+        await tap('Pestañas', 'Pestañas Drama');
+        const SLP = await shot();
+        await tap('Pestañas', 'Pestañas Drama');
+        const masks = await p.evaluate(() => [...document.querySelectorAll('.face-stage mask')].map((m) => m.id.replace(/^.*-mask-/, '')));
+        const capas = masks.length;
+        // la sombra sigue aportando color sobre el delineador (al menos un 35 % de su efecto)
+        const kept = d(SL, L) / sombra;
+        const pass = kept >= 0.35 && d(SLP, L) / sombra >= 0.3 && capas >= 3;
+        res[label] = { sombra_conservada: r1(kept * 100) + '%', capas: masks.join('+'), ok: pass };
+        ok = ok && pass;
+        strips.push(L, SL, SLP);
+      }
+      res.ok = ok;
+      results[doll] = res;
+      if (doll === 'Nina' || doll === 'Darlin' || doll === 'Sofi') {
+        const tiles = await Promise.all(strips.map((s) => sharp(s.png).resize(110).toBuffer()));
         const h = (await sharp(tiles[0]).metadata()).height;
-        const strip = await sharp({ create: { width: 150 * 4 + 6, height: h, channels: 3, background: '#ffffff' } })
-          .composite(tiles.map((t, i) => ({ input: t, left: i * 152, top: 0 })))
-          .jpeg({ quality: 70 })
+        const strip = await sharp({ create: { width: 112 * tiles.length, height: h, channels: 3, background: '#ffffff' } })
+          .composite(tiles.map((t, i) => ({ input: t, left: i * 112, top: 0 })))
+          .jpeg({ quality: 62 })
           .toBuffer();
-        out('notice', `IMG ${ENGINE} ${name} ${doll}`, strip.toString('base64'));
+        // la imagen va al registro del job (las anotaciones admiten solo 4 KB)
+        console.log(`EYESIMG ${ENGINE}|${name}|${doll} ${strip.toString('base64')}`);
       }
       await click(p.getByRole('button', { name: 'Volver al inicio' }));
       await W(400);
