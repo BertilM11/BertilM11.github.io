@@ -1,6 +1,6 @@
 /** Regresión 1.0.2: recuperación automática de arranques fallidos sin tocar datos ajenos. */
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { BOOT_WINDOW_MS, MAX_FAILED_BOOTS, RECOVERY_COOLDOWN_MS, isOwnCache, networkReachable, nextBoot, recover } from '../src/pwa';
+import { BOOT_KEY, BOOT_OK_MS, BOOT_WINDOW_MS, MAX_FAILED_BOOTS, RECOVERY_COOLDOWN_MS, bootGuard, isOwnCache, markBootOk, networkReachable, nextBoot, recover } from '../src/pwa';
 
 const SCOPE = 'https://bertilm11.github.io/dollitude/';
 
@@ -83,3 +83,44 @@ describe('sin ciclos ni borrados sin conexión', () => {
   });
 });
 
+
+describe('salir de la app no es un arranque fallido (1.1.1)', () => {
+  afterEach(() => {
+    localStorage.clear();
+    vi.useRealTimers();
+    Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => 'visible' });
+  });
+  const boot = () => {
+    const start = vi.fn();
+    bootGuard(SCOPE, start);
+    return start;
+  };
+  const hide = () => {
+    Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => 'hidden' });
+    document.dispatchEvent(new Event('visibilitychange'));
+    Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => 'visible' });
+  };
+
+  it('abrir y salir muchas veces en pocos segundos nunca activa la recuperación', () => {
+    const fetchSpy = vi.fn();
+    vi.stubGlobal('fetch', fetchSpy);
+    for (let i = 0; i < 6; i++) {
+      const start = boot();
+      expect(start).toHaveBeenCalled(); // arranca normal, sin recuperar
+      markBootOk();
+      i % 2 ? hide() : window.dispatchEvent(new Event('pagehide'));
+      expect(localStorage.getItem(BOOT_KEY)).toBeNull();
+    }
+    expect(fetchSpy).not.toHaveBeenCalled(); // nunca sondeó la red para recuperar
+    vi.unstubAllGlobals();
+  });
+
+  it('un cierre real (sin pagehide) sigue contando y a los 8 s el arranque queda bueno', () => {
+    vi.useFakeTimers();
+    boot();
+    markBootOk();
+    expect(JSON.parse(localStorage.getItem(BOOT_KEY)!).n).toBe(1);
+    vi.advanceTimersByTime(BOOT_OK_MS);
+    expect(localStorage.getItem(BOOT_KEY)).toBeNull();
+  });
+});

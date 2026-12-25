@@ -7,7 +7,7 @@
  *    abierta días) y cada hora con la app visible.
  * 3. Cuando una versión nueva toma el control, recarga UNA vez (la partida ya está guardada).
  * 4. Recuperación de arranque: si la app empieza a cargar varias veces seguidas sin llegar a
- *    funcionar (p. ej. una versión antigua que se cierra al abrir), quita SOLO el service worker
+ *    funcionar (y sin que el usuario haya salido de ella; 1.1.1) (p. ej. una versión antigua que se cierra al abrir), quita SOLO el service worker
  *    y las cachés de DOLLITUDE y recarga desde la red. Nunca toca IndexedDB (partida,
  *    inventario, favoritos) ni los datos de otros proyectos del dominio.
  */
@@ -139,9 +139,29 @@ export function bootGuard(scope: string, start: () => void): void {
   start();
 }
 
-/** La app arrancó bien: se borra el contador tras unos segundos sin cierres. */
+/**
+ * La app arrancó bien: se borra el contador tras unos segundos sin cierres, o en cuanto el
+ * usuario sale de la página (cambia de app, vuelve al sitio, cierra la pestaña).
+ *
+ * 1.1.1: antes solo contaba el tiempo, así que abrir y salir varias veces en pocos segundos
+ * (como en el video del iPhone) parecía una serie de cierres. Al tercer arranque se activaba
+ * la recuperación, que borraba la caché y el service worker. La portada tenía que volver a
+ * descargarse y las muñecas no aparecían. Un cierre real (WebKit mata la pestaña) no dispara
+ * `pagehide` ni `visibilitychange`, así que la recuperación sigue funcionando cuando hace falta.
+ */
 export function markBootOk(): void {
-  window.setTimeout(() => write(null), BOOT_OK_MS);
+  const ok = () => {
+    window.clearTimeout(timer);
+    window.removeEventListener('pagehide', ok);
+    document.removeEventListener('visibilitychange', onHide);
+    write(null);
+  };
+  const onHide = () => {
+    if (document.visibilityState === 'hidden') ok();
+  };
+  const timer = window.setTimeout(ok, BOOT_OK_MS);
+  window.addEventListener('pagehide', ok);
+  document.addEventListener('visibilitychange', onHide);
 }
 
 /** Registra el service worker y programa las comprobaciones de versión. */
