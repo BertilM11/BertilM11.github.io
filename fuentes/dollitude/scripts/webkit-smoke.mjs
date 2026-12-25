@@ -54,6 +54,22 @@ try {
     await p.goto(URL);
     await p.waitForFunction(() => !document.querySelector('.btn-play')?.disabled, null, { timeout: 60000 });
     const perfil = await p.evaluate(() => (document.querySelector('.splash-img') ? 'prerender' : 'svg'));
+    // 1.1.1: la portada muestra siempre las cuatro muñecas (en iPhone a veces faltaban)
+    let portadas = 0;
+    if (perfil === 'prerender') {
+      for (let i = 0; i < 5; i++) {
+        if (i) await p.reload();
+        const ok = await p
+          .waitForFunction(() => {
+            const imgs = [...document.querySelectorAll('.splash-doll')];
+            return imgs.length === 4 && imgs.every((d) => !d.hidden && d.getBoundingClientRect().height > 50 && d.querySelector('img')?.complete && d.querySelector('img').naturalWidth > 0);
+          }, null, { timeout: 20000 })
+          .then(() => true, () => false);
+        if (ok) portadas++;
+        else fail(`${name} · portada`, `carga ${i + 1}: no se ven las cuatro muñecas`);
+      }
+      await p.waitForFunction(() => !document.querySelector('.btn-play')?.disabled, null, { timeout: 60000 });
+    }
     log.push(await visit('portada', async () => {}));
     log.push(await visit('menú', () => p.getByRole('button', { name: /JUGAR/ }).click()));
     log.push(await visit('personajes', () => click(p.getByRole('button', { name: /Personajes/ }))));
@@ -82,7 +98,7 @@ try {
     }
     if (crashed) fail(name, 'la página se cerró (crash)');
     if (errors.length) fail(name, `errores de JavaScript: ${errors.join(' | ')}`);
-    if (!crashed && !errors.length) notice(`WebKit ${name}`, `portada=${perfil}; ${log.join('; ')}; 15 vueltas sin errores`);
+    if (!crashed && !errors.length) notice(`WebKit ${name}`, `portada=${perfil} (4 muñecas en ${portadas}/5 cargas); ${log.join('; ')}; 15 vueltas sin errores`);
     await ctx.close();
   }
 } finally {

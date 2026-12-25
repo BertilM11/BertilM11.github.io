@@ -188,7 +188,7 @@
 .home-doll,
 .face-doll,
 .splash-doll svg,
-.splash-doll .splash-static,
+.splash-doll .splash-img,
 .char-doll svg {
   filter: drop-shadow(0 0 1.2px rgba(255, 225, 242, 0.85)) drop-shadow(-5px -2px 12px rgba(255, 140, 200, 0.35)) drop-shadow(0 22px 20px rgba(0, 0, 0, 0.5));
 }
@@ -202,6 +202,13 @@
     transform: translateY(-0.4%) rotate(0.35deg);
   }
 }
+/* portada prerenderizada: se balancea la caja completa (la imagen con su sombra se mueve
+   como una sola textura, sin volver a calcular el filtro); mismo movimiento que .doll-body */
+.splash-sway {
+  transform-origin: 50% 98%;
+  animation: idle 4.6s ease-in-out infinite;
+}
+[data-motion='reduced'] .splash-sway,
 [data-motion='reduced'] .doll-animated .doll-body,
 [data-motion='reduced'] .stage-light {
   animation: none;

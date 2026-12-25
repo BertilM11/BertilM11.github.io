@@ -1,5 +1,19 @@
 # Cambios
 
+## 1.1.1 — Portada: las cuatro muñecas siempre visibles (rama `fix/danitude-v1.1.1-portada`)
+
+- **Problema (video del iPhone, 25 dic 2026):** en la portada, a veces se veían las cuatro muñecas, a veces solo algunas y a veces ninguna. Ya pasaba antes de 1.1.0: la portada no cambió en esa versión.
+- **Causas probables:**
+  - Cada muñeca prerenderizada llevaba la sombra (tres `drop-shadow`) en la misma caja cuya imagen se balancea sin parar, así que Safari tenía que volver a calcular el filtro en cada fotograma.
+  - Además, las imágenes se decodificaban en segundo plano (`decoding="async"`). Si Safari no llegaba a dibujar alguna, quedaba en blanco.
+- **Corrección:**
+  - Las cuatro imágenes se cargan y decodifican antes de mostrarse, y aparecen juntas con la misma animación de entrada.
+  - Si una falla, se vuelve a pedir una vez sin la caché. Si tardan más de 4 s, se muestran igualmente.
+  - La sombra va ahora en la imagen y el balanceo en la caja: Safari mueve una textura ya dibujada.
+  - El aspecto es idéntico: la comparación píxel a píxel con 1.1.0 da cero diferencias.
+- **Pruebas:** 4 pruebas nuevas (76 en total). La prueba de humo en WebKit recarga la portada 5 veces y exige las cuatro muñecas visibles en cada carga.
+- Sin cambios en recursos, personajes, maquillaje, partidas ni sistema de actualización.
+
 ## 1.1.0 — DANITUDE — Fashion Studio (PR #20, aprobada y publicada el 25 de diciembre de 2026; la corrección de los ojos queda pendiente de la prueba en el iPhone físico)
 
 - **Nuevo nombre:** DOLLITUDE pasa a llamarse **DANITUDE — Fashion Studio** en la portada (logotipo con la misma tipografía, colores y efectos), Ajustes, título de la página, metadatos, manifiesto de la PWA y documentación.
