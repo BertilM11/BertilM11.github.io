@@ -1,5 +1,14 @@
 # Cambios
 
+## 1.1.3 — Nuevos nombres de las muñecas (rama `feature/danitude-v1.1.3-nombres`)
+
+- Por petición de Bertil (31 dic 2026), solo cambian los nombres visibles:
+  - Nina (`nina`) pasa a llamarse **Darlin**;
+  - Sophie (`vera`) pasa a llamarse **Daniela**;
+  - Darlin (`sofi`) pasa a llamarse **Kattie**;
+  - Lia no cambia.
+- Los identificadores internos, el arte, los conjuntos y las partidas son los mismos: cada muñeca conserva su ropa, su maquillaje y sus favoritos.
+
 ## 1.1.2 — Maquillaje más claro en el celular (rama `fix/danitude-v1.1.2-maquillaje`)
 
 - **Problema (video del iPhone, 30 dic 2026):** el maquillaje «se quitaba».

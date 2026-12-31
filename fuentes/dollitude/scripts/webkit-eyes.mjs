@@ -60,7 +60,7 @@ try {
     await click(p.getByRole('button', { name: 'Volver al inicio' }));
     await W(300);
     const results = {};
-    for (const doll of ['Nina', 'Lia', 'Vera', 'Sofi', 'Sophie', 'Darlin']) {
+    for (const doll of ['Nina', 'Darlin', 'Lia', 'Vera', 'Sofi', 'Sophie', 'Daniela', 'Kattie']) {
       const card = p.locator('.char-card', { hasText: doll });
       await click(p.getByRole('button', { name: /Personajes/ }));
       await W(400);
@@ -136,7 +136,7 @@ try {
       }
       res.ok = ok;
       results[doll] = res;
-      if (doll === 'Nina' || doll === 'Darlin' || doll === 'Sofi') {
+      if (['Nina', 'Darlin', 'Sofi', 'Kattie'].includes(doll)) {
         const tiles = await Promise.all(strips.map((s) => sharp(s.png).resize(110).toBuffer()));
         const h = (await sharp(tiles[0]).metadata()).height;
         const strip = await sharp({ create: { width: 112 * tiles.length, height: h, channels: 3, background: '#ffffff' } })
