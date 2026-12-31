@@ -13,7 +13,7 @@ function mk(entries: Array<[string, number]>): MakeupState {
 export const CHARACTERS: Character[] = [
   {
     id: 'nina',
-    name: 'Nina',
+    name: 'Darlin',
     style: 'Glam Y2K',
     personality: 'Segura, carismática y siempre lista para la foto. Ama el brillo, el rosa y los peinados con volumen.',
     tagline: 'Más brillo, menos drama.',
@@ -96,7 +96,7 @@ export const CHARACTERS: Character[] = [
   },
   {
     id: 'vera',
-    name: 'Sophie',
+    name: 'Daniela',
     style: 'Rock Fashion',
     personality: 'Creativa, directa y fan de los conciertos. Mezcla cuero, cadenas y estrellas sin pedir permiso.',
     tagline: 'Si brilla, que sea en negro.',
@@ -137,7 +137,7 @@ export const CHARACTERS: Character[] = [
   },
   {
     id: 'sofi',
-    name: 'Darlin',
+    name: 'Kattie',
     style: 'Street Luxury',
     personality: 'Relajada, original y con un ojo increíble para combinar estampados. Su firma: leopardo y peluche.',
     tagline: 'Calle con corona.',
