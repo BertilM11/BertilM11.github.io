@@ -17,4 +17,6 @@ canal privado».
 - Los textos que se escriben (nombres de equipos) se escapan antes de mostrarse.
 - DANITUDE (antes Dollitude): no usa red, cuentas ni servidores; guarda la partida solo en el dispositivo (IndexedDB) y
   tiene una política de seguridad de contenido (CSP) que solo permite cargar archivos del propio sitio.
+- Revisar hojas: no usa red, cuentas ni servidores, y no guarda nada. Los PDF y el Excel se leen en el navegador; la CSP bloquea
+  cualquier conexión (`connect-src 'none'`) y los textos de los archivos se muestran como texto, nunca como HTML.
 - El código se revisa con CodeQL en cada cambio y cada lunes; GitHub bloquea la subida de secretos.
