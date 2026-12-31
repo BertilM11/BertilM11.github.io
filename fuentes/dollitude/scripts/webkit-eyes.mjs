@@ -97,6 +97,9 @@ try {
       };
       const clear = async () => {
         await click(p.getByRole('button', { name: 'Limpiar todo' }));
+        await W(200);
+        const ok = p.getByRole('button', { name: 'Quitar todo' });
+        if (await ok.count()) await click(ok); // 1.1.2: Limpiar todo pide confirmación
         await W(500);
       };
       const d = (a, b) => Math.hypot(...a.rgb.map((v, i) => v - b.rgb[i]));

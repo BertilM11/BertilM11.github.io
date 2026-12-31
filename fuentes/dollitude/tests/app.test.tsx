@@ -69,20 +69,39 @@ describe('flujo del juego', () => {
     expect(probador()).toBe('60 584 116 116');
   });
 
-  it('maquillaje: aplicar en la zona correcta, deshacer y limpiar', async () => {
+  it('maquillaje: elegir aplica, tocar la zona intensifica, deshacer y limpiar con confirmación (1.1.2)', async () => {
     const user = await start();
     await user.click(screen.getByRole('button', { name: 'Maquillaje' }));
+    // Limpiar todo pide confirmación; Cancelar no borra nada
+    expect(screen.getByRole('slider')).not.toBeDisabled();
     await user.click(screen.getByRole('button', { name: /Limpiar todo/ }));
-    const slider = screen.getByRole('slider');
-    expect(slider).toBeDisabled();
+    expect(screen.getByRole('dialog', { name: '¿Quitar todo el maquillaje?' })).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Cancelar' }));
+    expect(screen.queryByRole('dialog')).toBeNull();
+    expect(screen.getByRole('slider')).not.toBeDisabled();
+    await user.click(screen.getByRole('button', { name: /Limpiar todo/ }));
+    await user.click(screen.getByRole('button', { name: 'Quitar todo' }));
+    expect(screen.getByRole('slider')).toBeDisabled();
+    // elegir el producto ya lo aplica
     await user.click(screen.getByRole('button', { name: /Labial Cereza/ }));
+    expect(screen.getByRole('slider')).not.toBeDisabled();
+    expect(screen.getByRole('slider')).toHaveValue('55');
+    // tocar los labios lo intensifica
     const lips = document.querySelector('[data-zone="lips"] path, [data-zone="lips"] ellipse')!;
     act(() => {
       fireEvent.pointerDown(lips, { button: 0, clientX: 5, clientY: 5 });
     });
-    expect(screen.getByRole('slider')).not.toBeDisabled();
+    expect(screen.getByRole('slider')).toHaveValue('70');
+    // cambiar de labial conserva la intensidad
+    await user.click(screen.getByRole('button', { name: /Labial Bubblegum/ }));
+    expect(screen.getByRole('slider')).toHaveValue('70');
+    await user.click(screen.getByRole('button', { name: /Deshacer/ }));
+    await user.click(screen.getByRole('button', { name: /Deshacer/ }));
     expect(screen.getByRole('slider')).toHaveValue('55');
     await user.click(screen.getByRole('button', { name: /Deshacer/ }));
     expect(screen.getByRole('slider')).toBeDisabled();
+    // y Deshacer recupera lo que quitó Limpiar todo
+    await user.click(screen.getByRole('button', { name: /Deshacer/ }));
+    expect(screen.getByRole('slider')).not.toBeDisabled();
   });
 });

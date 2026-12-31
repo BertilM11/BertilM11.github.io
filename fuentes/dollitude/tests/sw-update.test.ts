@@ -108,7 +108,8 @@ describe('salir de la app no es un arranque fallido (1.1.1)', () => {
       const start = boot();
       expect(start).toHaveBeenCalled(); // arranca normal, sin recuperar
       markBootOk();
-      i % 2 ? hide() : window.dispatchEvent(new Event('pagehide'));
+      if (i % 2) hide();
+      else window.dispatchEvent(new Event('pagehide'));
       expect(localStorage.getItem(BOOT_KEY)).toBeNull();
     }
     expect(fetchSpy).not.toHaveBeenCalled(); // nunca sondeó la red para recuperar

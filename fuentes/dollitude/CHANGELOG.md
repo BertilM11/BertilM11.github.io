@@ -1,5 +1,18 @@
 # Cambios
 
+## 1.1.2 — Maquillaje más claro en el celular (rama `fix/danitude-v1.1.2-maquillaje`)
+
+- **Problema (video del iPhone, 30 dic 2026):** el maquillaje «se quitaba».
+  - En el video se ve que la sombra, el delineador y las pestañas ya conviven bien.
+  - Lo que borraba todo era el botón de la papelera («Limpiar todo»): en el celular solo mostraba un icono y no pedía confirmación.
+  - Después, al elegir sombras, rubor o gloss no pasaba nada, porque elegir solo seleccionaba el producto: había que tocar la cara.
+- **Cambios aprobados por Bertil:**
+  - **Limpiar todo pide confirmación** («¿Quitar todo el maquillaje?», con Cancelar y Quitar todo). Se puede deshacer, y el aviso lo recuerda.
+  - **Elegir un producto lo aplica al momento** en su zona, como en la tienda. Si ya había uno de la misma categoría, se sustituye conservando su intensidad. Tocar o deslizar sobre la cara sigue intensificando.
+  - **En el celular los botones muestran su nombre** bajo el icono: Deshacer, Quitar, Limpiar y Original.
+- **Pruebas:** la prueba de la app cubre la confirmación (Cancelar no borra nada), elegir para aplicar, intensificar tocando, cambiar de producto conservando la intensidad y deshacer cada paso. Son 78 pruebas.
+- Sin cambios en recursos, capas de maquillaje, partidas ni portada.
+
 ## 1.1.1 — Portada: las cuatro muñecas siempre visibles (rama `fix/danitude-v1.1.1-portada`)
 
 - **Problema (video del iPhone, 25 dic 2026):** en la portada, a veces se veían las cuatro muñecas, a veces solo algunas y a veces ninguna. Ya pasaba antes de 1.1.0: la portada no cambió en esa versión.
