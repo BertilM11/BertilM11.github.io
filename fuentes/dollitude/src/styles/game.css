@@ -841,6 +841,17 @@ code {
     justify-content: center;
     padding: 8px;
   }
+  /* 1.1.2: en el celular los botones del maquillaje muestran su nombre bajo el icono */
+  .tool-actions .pill-btn {
+    flex-direction: column;
+    gap: 2px;
+    padding: 5px 4px;
+  }
+  .tool-actions .lbl {
+    display: inline;
+    font-size: 10px;
+    line-height: 1.1;
+  }
   .stage-hint {
     display: none;
   }

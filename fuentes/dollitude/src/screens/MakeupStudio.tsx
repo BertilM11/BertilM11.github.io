@@ -4,7 +4,7 @@ import { sfx } from '../audio/sfx';
 import { Icon } from '../components/Icon';
 import { NailDesign, ProductSwatch } from '../components/Thumbs';
 import { nailStrength } from '../engine/nails';
-import { ScreenHeader, Slider, useToast } from '../components/ui';
+import { Modal, ScreenHeader, Slider, useToast } from '../components/ui';
 import { Scene } from '../components/Scene';
 import { Sheet } from '../components/Stage';
 import { MAKEUP_BY_ID, MAKEUP_PRODUCTS, MAKEUP_TOOLS } from '../data/beauty';
@@ -46,6 +46,7 @@ export function MakeupStudio() {
   const [compare, setCompare] = useState(false);
   const [split, setSplit] = useState(0.5);
   const [bursts, setBursts] = useState<Burst[]>([]);
+  const [confirmClear, setConfirmClear] = useState(false);
   const stageRef = useRef<HTMLDivElement>(null);
   const lastHint = useRef(0);
 
@@ -88,6 +89,29 @@ export function MakeupStudio() {
     dispatch({ type: 'applyMakeup', productId: product.id, intensity });
     sfx.play('brush');
     if (down) burst(e, product.color);
+  };
+
+  /**
+   * 1.1.2: elegir un producto lo aplica al momento en su zona (como en la tienda), sin tener
+   * que tocar la cara. Si ya hay uno de la misma categoría, se sustituye y conserva su
+   * intensidad. Tocar o deslizar sobre la cara sigue intensificando.
+   */
+  const pickProduct = (id: string) => {
+    setSelected((s) => ({ ...s, [toolType]: id }));
+    if (compare || layer?.productId === id) {
+      sfx.play('tap');
+      return;
+    }
+    dispatch({ type: 'makeupCheckpoint' });
+    dispatch({ type: 'applyMakeup', productId: id, intensity: layer ? layer.intensity : 0.55 });
+    sfx.play('brush');
+  };
+
+  const clearAll = () => {
+    setConfirmClear(false);
+    dispatch({ type: 'clearMakeup' });
+    sfx.play('whoosh');
+    toast('Rostro limpio · puedes deshacerlo');
   };
 
   return (
@@ -154,7 +178,7 @@ export function MakeupStudio() {
                 key={p.id}
                
                 className={`item-card ${productId === p.id ? 'on' : ''} ${layer?.productId === p.id ? 'applied' : ''}`}
-                onClick={() => (sfx.play('tap'), setSelected((s) => ({ ...s, [toolType]: p.id })))}
+                onClick={() => pickProduct(p.id)}
                 aria-pressed={productId === p.id}
                 title={p.name}
               >
@@ -182,7 +206,7 @@ export function MakeupStudio() {
               <button className="pill-btn" aria-label={`Quitar ${tool.label.toLowerCase()}`} title={`Quitar ${tool.label.toLowerCase()}`} disabled={!layer} onClick={() => (dispatch({ type: 'removeMakeup', makeupType: toolType }), sfx.play('unequip'))}>
                 <Icon name="minus" size={16} /> <span className="lbl">Quitar</span>
               </button>
-              <button className="pill-btn" aria-label="Limpiar todo" title="Limpiar todo" onClick={() => (dispatch({ type: 'clearMakeup' }), sfx.play('whoosh'), toast('Rostro limpio'))}>
+              <button className="pill-btn" aria-label="Limpiar todo" title="Limpiar todo" onClick={() => (sfx.play('tap'), setConfirmClear(true))}>
                 <Icon name="trash" size={16} /> <span className="lbl">Limpiar</span>
               </button>
               <button className="pill-btn" aria-label="Look original" title="Look original" onClick={() => (dispatch({ type: 'resetMakeup' }), sfx.play('sparkle'))}>
@@ -192,6 +216,24 @@ export function MakeupStudio() {
           </div>
         </Sheet>
       </div>
+      {confirmClear && (
+        <Modal
+          title="¿Quitar todo el maquillaje?"
+          onClose={() => setConfirmClear(false)}
+          actions={
+            <>
+              <button className="btn ghost" onClick={() => setConfirmClear(false)}>
+                Cancelar
+              </button>
+              <button className="btn primary" onClick={clearAll}>
+                Quitar todo
+              </button>
+            </>
+          }
+        >
+          <p>Se quitarán todos los productos del rostro de {character.name}. Si te arrepientes, usa Deshacer.</p>
+        </Modal>
+      )}
     </div>
   );
 }
